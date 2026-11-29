@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-11-29T01:55:09.064078Z",
+  "generated_at_utc": "2026-11-29T09:59:05.305351Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -65,15 +65,15 @@
       "leg": 12,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 27
+      "daily_waivers_last_ran": 28
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1353413006104485888",
-    "shard": 620,
-    "season": "2026",
-    "season_type": "regular",
     "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 620,
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -204,23 +204,18 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "last_message_id": "1432518135889551384",
-    "last_author_avatar": "d55d1f7075eda01948318de4af616075",
-    "last_author_display_name": "Nolan0921",
-    "last_author_id": "1218752951078637568",
-    "last_author_is_bot": false,
+    "last_message_id": "1432586078979633152",
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1795901447798,
-    "draft_id": "1353413007752839168",
+    "last_message_time": 1795917646692,
     "last_pinned_message_id": "1431736394375503872",
+    "draft_id": "1353413007752839168",
     "last_read_id": null,
     "previous_league_id": null,
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -247,13 +242,18 @@
       "BN",
       "BN"
     ],
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "nfl_state": {
     "week": 12,
+    "leg": 12,
     "season_type": "regular",
     "season": "2026",
-    "leg": 12,
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
@@ -872,14 +872,6 @@
       ],
       "bench": [
         {
-          "player_id": "11292",
-          "name": "Tommy DeVito",
-          "position": "QB",
-          "team": "NE",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11624",
           "name": "Xavier Worthy",
           "position": "WR",
@@ -908,6 +900,14 @@
           "name": "Oronde Gadsden",
           "position": "TE",
           "team": "LAC",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "12496",
+          "name": "Tai Felton",
+          "position": "WR",
+          "team": "MIN",
           "status": "Active",
           "injury_status": null
         },
@@ -1038,14 +1038,6 @@
           "injury_status": null
         },
         {
-          "player_id": "11292",
-          "name": "Tommy DeVito",
-          "position": "QB",
-          "team": "NE",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11566",
           "name": "Jayden Daniels",
           "position": "QB",
@@ -1090,6 +1082,14 @@
           "name": "Oronde Gadsden",
           "position": "TE",
           "team": "LAC",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "12496",
+          "name": "Tai Felton",
+          "position": "WR",
+          "team": "MIN",
           "status": "Active",
           "injury_status": null
         },
@@ -1273,7 +1273,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 110,
-        "waiver_position": 8,
+        "waiver_position": 10,
         "wins": 5
       },
       "metadata": {
@@ -1790,7 +1790,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 137,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 8
       },
       "metadata": {
@@ -2785,7 +2785,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 5
       },
       "metadata": {
@@ -7050,6 +7050,47 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1432250192337313792",
+      "type": "waiver",
+      "status": "complete",
+      "week": 12,
+      "created_utc": "2026-11-28T03:46:05.077000Z",
+      "teams": [
+        "tony pollard he’s the man"
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "12496",
+            "name": "Tai Felton",
+            "position": "WR",
+            "team": "MIN",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 2,
+          "team": "tony pollard he’s the man"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11292",
+            "name": "Tommy DeVito",
+            "position": "QB",
+            "team": "NE",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 2,
+          "team": "tony pollard he’s the man"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 0
+    },
     {
       "transaction_id": "1432170557004058624",
       "type": "waiver",
@@ -19050,9 +19091,9 @@
   "free_agent_summary": {
     "total": 2530,
     "by_position": {
-      "QB": 291,
+      "QB": 292,
       "RB": 554,
-      "WR": 1140,
+      "WR": 1139,
       "TE": 545
     },
     "note": "Unrostered QB/RB/WR/TE players from Sleeper's current NFL player database."
@@ -19813,6 +19854,18 @@
       "years_exp": 0,
       "depth_chart_position": "QB",
       "depth_chart_order": 4
+    },
+    {
+      "player_id": "11292",
+      "name": "Tommy DeVito",
+      "position": "QB",
+      "team": "NE",
+      "status": "Active",
+      "injury_status": null,
+      "age": 28,
+      "years_exp": 3,
+      "depth_chart_position": "QB",
+      "depth_chart_order": 1
     },
     {
       "player_id": "7610",
@@ -31453,18 +31506,6 @@
       "years_exp": 10,
       "depth_chart_position": null,
       "depth_chart_order": null
-    },
-    {
-      "player_id": "12496",
-      "name": "Tai Felton",
-      "position": "WR",
-      "team": "MIN",
-      "status": "Active",
-      "injury_status": null,
-      "age": 23,
-      "years_exp": 1,
-      "depth_chart_position": "LWR",
-      "depth_chart_order": 3
     },
     {
       "player_id": "8250",
