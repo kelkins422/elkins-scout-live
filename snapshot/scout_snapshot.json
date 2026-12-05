@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-05T13:48:45.828990Z",
+  "generated_at_utc": "2026-12-05T21:47:06.189697Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -70,10 +70,11 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1353413006104485888",
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
+    "last_message_id": "1434394292004073472",
     "shard": 620,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -204,7 +205,6 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "last_message_id": "1434394292004073472",
     "last_author_avatar": "0386d3a727fa280267a0c477696b9f29",
     "last_author_display_name": "brettstalvey2528",
     "last_author_id": "474981049038794752",
@@ -213,9 +213,12 @@
     "last_message_text_map": null,
     "last_message_time": 1796348758273,
     "last_pinned_message_id": "1434369333265461248",
-    "last_read_id": null,
     "draft_id": "1353413007752839168",
+    "last_read_id": null,
     "previous_league_id": null,
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -242,9 +245,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -1016,8 +1016,8 @@
           "name": "Romeo Doubs",
           "position": "WR",
           "team": "NE",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "status": "Active",
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8161",
@@ -1186,8 +1186,8 @@
           "name": "Romeo Doubs",
           "position": "WR",
           "team": "NE",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "status": "Active",
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8132",
@@ -2904,8 +2904,8 @@
           "name": "Jalen McMillan",
           "position": "WR",
           "team": "TB",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "status": "Active",
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11635",
@@ -3062,8 +3062,8 @@
           "name": "Jalen McMillan",
           "position": "WR",
           "team": "TB",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "status": "Active",
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11635",
@@ -3354,7 +3354,7 @@
           "position": "TE",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9500",
@@ -3517,8 +3517,8 @@
           "name": "Brenen Thompson",
           "position": "WR",
           "team": "LAC",
-          "status": "Active",
-          "injury_status": "Out"
+          "status": "Inactive",
+          "injury_status": "IR"
         }
       ],
       "injured_reserve": [
@@ -3618,7 +3618,7 @@
           "position": "TE",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12507",
@@ -3697,8 +3697,8 @@
           "name": "Brenen Thompson",
           "position": "WR",
           "team": "LAC",
-          "status": "Active",
-          "injury_status": "Out"
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "13394",
@@ -3904,7 +3904,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "13322",
@@ -4126,7 +4126,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "13322",
@@ -4890,7 +4890,7 @@
           "position": "WR",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6806",
@@ -4956,7 +4956,7 @@
           "position": "WR",
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "IR"
         },
         {
           "player_id": "13270",
@@ -4974,7 +4974,7 @@
           "position": "RB",
           "team": "DEN",
           "status": "Inactive",
-          "injury_status": "IR"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13287",
@@ -5040,7 +5040,7 @@
           "position": "RB",
           "team": "DEN",
           "status": "Inactive",
-          "injury_status": "IR"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12499",
@@ -5088,7 +5088,7 @@
           "position": "WR",
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "IR"
         },
         {
           "player_id": "13270",
@@ -5136,7 +5136,7 @@
           "position": "WR",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4663",
@@ -16204,8 +16204,8 @@
             "name": "Brenen Thompson",
             "position": "WR",
             "team": "LAC",
-            "status": "Active",
-            "injury_status": "Out"
+            "status": "Inactive",
+            "injury_status": "IR"
           },
           "roster_id": 7,
           "team": "Josh Cameron lover"
@@ -16233,8 +16233,8 @@
             "name": "Brenen Thompson",
             "position": "WR",
             "team": "LAC",
-            "status": "Active",
-            "injury_status": "Out"
+            "status": "Inactive",
+            "injury_status": "IR"
           },
           "roster_id": 7,
           "team": "Josh Cameron lover"
@@ -17181,7 +17181,7 @@
             "position": "TE",
             "team": "CLE",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": null
           }
         },
         {
@@ -17265,7 +17265,7 @@
             "position": "RB",
             "team": "SEA",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           }
         },
         {
@@ -17321,7 +17321,7 @@
             "position": "RB",
             "team": "DEN",
             "status": "Inactive",
-            "injury_status": "IR"
+            "injury_status": "Questionable"
           }
         },
         {
@@ -18202,8 +18202,8 @@
             "name": "Romeo Doubs",
             "position": "WR",
             "team": "NE",
-            "status": "Inactive",
-            "injury_status": "IR"
+            "status": "Active",
+            "injury_status": "Questionable"
           }
         },
         {
@@ -18524,8 +18524,8 @@
             "name": "Jalen McMillan",
             "position": "WR",
             "team": "TB",
-            "status": "Inactive",
-            "injury_status": "IR"
+            "status": "Active",
+            "injury_status": "Questionable"
           }
         },
         {
@@ -19155,7 +19155,7 @@
             "position": "WR",
             "team": "TEN",
             "status": "Active",
-            "injury_status": "Out"
+            "injury_status": "IR"
           }
         },
         {
@@ -19841,7 +19841,7 @@
             "position": "WR",
             "team": "SEA",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": null
           }
         },
         {
@@ -19854,8 +19854,8 @@
             "name": "Brenen Thompson",
             "position": "WR",
             "team": "LAC",
-            "status": "Active",
-            "injury_status": "Out"
+            "status": "Inactive",
+            "injury_status": "IR"
           }
         },
         {
@@ -31041,8 +31041,8 @@
       "name": "Dyami Brown",
       "position": "WR",
       "team": "WAS",
-      "status": "Inactive",
-      "injury_status": "IR",
+      "status": "Active",
+      "injury_status": null,
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "RWR",
@@ -31070,7 +31070,7 @@
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "5744",
@@ -31597,8 +31597,8 @@
       "injury_status": null,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RWR",
+      "depth_chart_order": 8
     },
     {
       "player_id": "6677",
@@ -31717,8 +31717,8 @@
       "injury_status": null,
       "age": 25,
       "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RWR",
+      "depth_chart_order": 9
     },
     {
       "player_id": "7670",
@@ -32030,7 +32030,7 @@
       "age": 33,
       "years_exp": 9,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "11617",
@@ -44161,8 +44161,8 @@
       "injury_status": null,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "TE",
+      "depth_chart_order": 5
     },
     {
       "player_id": "13407",
@@ -45650,7 +45650,7 @@
       "age": 27,
       "years_exp": 2,
       "depth_chart_position": "TE",
-      "depth_chart_order": 7
+      "depth_chart_order": 6
     },
     {
       "player_id": "11716",
@@ -45805,8 +45805,8 @@
       "injury_status": null,
       "age": 27,
       "years_exp": 4,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "TE",
+      "depth_chart_order": 3
     },
     {
       "player_id": "4384",
