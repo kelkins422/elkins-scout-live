@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-05T21:47:06.189697Z",
+  "generated_at_utc": "2026-12-06T03:03:26.823407Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -65,16 +65,11 @@
       "leg": 13,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 4
+      "daily_waivers_last_ran": 5
     },
     "avatar": null,
-    "company_id": null,
     "league_id": "1353413006104485888",
-    "last_message_id": "1434394292004073472",
-    "shard": 620,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
+    "company_id": null,
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -205,20 +200,22 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "last_author_avatar": "0386d3a727fa280267a0c477696b9f29",
-    "last_author_display_name": "brettstalvey2528",
-    "last_author_id": "474981049038794752",
-    "last_author_is_bot": false,
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 620,
+    "sport": "nfl",
+    "last_message_id": "1435122762686402560",
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796348758273,
+    "last_message_time": 1796522439218,
     "last_pinned_message_id": "1434369333265461248",
     "draft_id": "1353413007752839168",
     "last_read_id": null,
     "previous_league_id": null,
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -245,6 +242,9 @@
       "BN",
       "BN"
     ],
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -432,14 +432,6 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "5012",
-          "name": "Mark Andrews",
-          "position": "TE",
-          "team": "BAL",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "5022",
           "name": "Dallas Goedert",
           "position": "TE",
@@ -452,6 +444,14 @@
           "name": "A.J. Brown",
           "position": "WR",
           "team": "NE",
+          "status": "Inactive",
+          "injury_status": "IR"
+        },
+        {
+          "player_id": "9225",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
           "status": "Inactive",
           "injury_status": "IR"
         },
@@ -662,14 +662,6 @@
           "injury_status": null
         },
         {
-          "player_id": "5012",
-          "name": "Mark Andrews",
-          "position": "TE",
-          "team": "BAL",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "5022",
           "name": "Dallas Goedert",
           "position": "TE",
@@ -726,6 +718,14 @@
           "injury_status": null
         },
         {
+          "player_id": "9225",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
+          "status": "Inactive",
+          "injury_status": "IR"
+        },
+        {
           "player_id": "9484",
           "name": "Tucker Kraft",
           "position": "TE",
@@ -753,7 +753,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 2,
+        "waiver_position": 10,
         "wins": 6
       },
       "metadata": {
@@ -1273,7 +1273,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 110,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 5
       },
       "metadata": {
@@ -1790,7 +1790,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 141,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 9
       },
       "metadata": {
@@ -2339,7 +2339,7 @@
           "position": "QB",
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4034",
@@ -2517,7 +2517,7 @@
           "position": "TE",
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "9479",
@@ -2739,7 +2739,7 @@
           "position": "TE",
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "8183",
@@ -2747,7 +2747,7 @@
           "position": "QB",
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8210",
@@ -2785,7 +2785,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 5,
+        "waiver_position": 4,
         "wins": 5
       },
       "metadata": {
@@ -3269,7 +3269,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 40,
-        "waiver_position": 3,
+        "waiver_position": 2,
         "wins": 8
       },
       "metadata": {
@@ -3776,7 +3776,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 148,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 4
       },
       "metadata": {
@@ -4260,7 +4260,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 134,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 8
       },
       "metadata": {
@@ -4727,7 +4727,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 26,
-        "waiver_position": 4,
+        "waiver_position": 3,
         "wins": 5
       },
       "metadata": {
@@ -4955,7 +4955,7 @@
           "name": "Chimere Dike",
           "position": "WR",
           "team": "TEN",
-          "status": "Active",
+          "status": "Inactive",
           "injury_status": "IR"
         },
         {
@@ -4973,7 +4973,7 @@
           "name": "RJ Harvey",
           "position": "RB",
           "team": "DEN",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "Questionable"
         },
         {
@@ -5039,7 +5039,7 @@
           "name": "RJ Harvey",
           "position": "RB",
           "team": "DEN",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "Questionable"
         },
         {
@@ -5087,7 +5087,7 @@
           "name": "Chimere Dike",
           "position": "WR",
           "team": "TEN",
-          "status": "Active",
+          "status": "Inactive",
           "injury_status": "IR"
         },
         {
@@ -5230,7 +5230,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 2
       },
       "metadata": {
@@ -7082,6 +7082,47 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1434944084899811328",
+      "type": "waiver",
+      "status": "complete",
+      "week": 13,
+      "created_utc": "2026-12-05T14:10:39.114000Z",
+      "teams": [
+        "Jeantrification"
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "9225",
+            "name": "Tank Bigsby",
+            "position": "RB",
+            "team": "PHI",
+            "status": "Inactive",
+            "injury_status": "IR"
+          },
+          "roster_id": 1,
+          "team": "Jeantrification"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "5012",
+            "name": "Mark Andrews",
+            "position": "TE",
+            "team": "BAL",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 1,
+          "team": "Jeantrification"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 0
+    },
     {
       "transaction_id": "1434272442703974400",
       "type": "trade",
@@ -17223,7 +17264,7 @@
             "position": "QB",
             "team": "SF",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": null
           }
         },
         {
@@ -17320,7 +17361,7 @@
             "name": "RJ Harvey",
             "position": "RB",
             "team": "DEN",
-            "status": "Inactive",
+            "status": "Active",
             "injury_status": "Questionable"
           }
         },
@@ -17573,7 +17614,7 @@
             "position": "TE",
             "team": "DAL",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           }
         },
         {
@@ -19154,7 +19195,7 @@
             "name": "Chimere Dike",
             "position": "WR",
             "team": "TEN",
-            "status": "Active",
+            "status": "Inactive",
             "injury_status": "IR"
           }
         },
@@ -20061,9 +20102,9 @@
     "total": 2533,
     "by_position": {
       "QB": 290,
-      "RB": 558,
+      "RB": 557,
       "WR": 1140,
-      "TE": 545
+      "TE": 546
     },
     "note": "Unrostered QB/RB/WR/TE players from Sleeper's current NFL player database."
   },
@@ -20114,7 +20155,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "QB",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "13295",
@@ -20363,7 +20404,7 @@
       "team": "HOU",
       "status": "Inactive",
       "injury_status": "IR",
-      "age": 25,
+      "age": 26,
       "years_exp": 1,
       "depth_chart_position": "QB",
       "depth_chart_order": 3
@@ -20749,8 +20790,8 @@
       "injury_status": null,
       "age": 28,
       "years_exp": 3,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "QB",
+      "depth_chart_order": 3
     },
     {
       "player_id": "8002",
@@ -23557,8 +23598,8 @@
       "injury_status": null,
       "age": 28,
       "years_exp": 6,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RB",
+      "depth_chart_order": 3
     },
     {
       "player_id": "7093",
@@ -23605,8 +23646,8 @@
       "injury_status": null,
       "age": 23,
       "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RB",
+      "depth_chart_order": 8
     },
     {
       "player_id": "2359",
@@ -23690,7 +23731,7 @@
       "age": 28,
       "years_exp": 3,
       "depth_chart_position": "RB",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "12171",
@@ -23990,7 +24031,7 @@
       "age": 26,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 6
+      "depth_chart_order": 5
     },
     {
       "player_id": "4914",
@@ -24050,7 +24091,7 @@
       "age": 26,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 6
+      "depth_chart_order": 5
     },
     {
       "player_id": "11571",
@@ -24122,7 +24163,7 @@
       "age": 26,
       "years_exp": 1,
       "depth_chart_position": "RB",
-      "depth_chart_order": 8
+      "depth_chart_order": 7
     },
     {
       "player_id": "11237",
@@ -24158,7 +24199,7 @@
       "age": 31,
       "years_exp": 9,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "7537",
@@ -24265,8 +24306,8 @@
       "injury_status": null,
       "age": 27,
       "years_exp": 4,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RB",
+      "depth_chart_order": 3
     },
     {
       "player_id": "12467",
@@ -24313,8 +24354,8 @@
       "injury_status": null,
       "age": 25,
       "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RB",
+      "depth_chart_order": 5
     },
     {
       "player_id": "8254",
@@ -24422,7 +24463,7 @@
       "age": 28,
       "years_exp": 5,
       "depth_chart_position": "RB",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "11647",
@@ -24589,8 +24630,8 @@
       "injury_status": null,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RB",
+      "depth_chart_order": 3
     },
     {
       "player_id": "8116",
@@ -24674,7 +24715,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "RB",
-      "depth_chart_order": 7
+      "depth_chart_order": 6
     },
     {
       "player_id": "13418",
@@ -24761,18 +24802,6 @@
       "depth_chart_order": 3
     },
     {
-      "player_id": "9225",
-      "name": "Tank Bigsby",
-      "position": "RB",
-      "team": "PHI",
-      "status": "Inactive",
-      "injury_status": "IR",
-      "age": 24,
-      "years_exp": 3,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 4
-    },
-    {
       "player_id": "4349",
       "name": "Taquan Mizzell",
       "position": "RB",
@@ -24842,7 +24871,7 @@
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "8230",
@@ -24878,7 +24907,7 @@
       "age": 26,
       "years_exp": 4,
       "depth_chart_position": "RB",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "8207",
@@ -24902,7 +24931,7 @@
       "age": 27,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "3309",
@@ -30622,7 +30651,7 @@
       "position": "WR",
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "age": 22,
       "years_exp": 0,
       "depth_chart_position": "RWR",
@@ -30722,7 +30751,7 @@
       "age": 30,
       "years_exp": 8,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 7
+      "depth_chart_order": 6
     },
     {
       "player_id": "7039",
@@ -31046,7 +31075,7 @@
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 4
     },
     {
       "player_id": "11474",
@@ -31538,7 +31567,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": null,
-      "depth_chart_order": 8
+      "depth_chart_order": 7
     },
     {
       "player_id": "13392",
@@ -31642,7 +31671,7 @@
       "position": "WR",
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "age": 25,
       "years_exp": 3,
       "depth_chart_position": "LWR",
@@ -31765,8 +31794,8 @@
       "injury_status": null,
       "age": 29,
       "years_exp": 6,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RWR",
+      "depth_chart_order": 5
     },
     {
       "player_id": "6866",
@@ -31838,7 +31867,7 @@
       "age": 24,
       "years_exp": 2,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "12971",
@@ -32018,7 +32047,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 7
+      "depth_chart_order": 6
     },
     {
       "player_id": "4177",
@@ -32233,8 +32262,8 @@
       "injury_status": null,
       "age": 25,
       "years_exp": 0,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "SWR",
+      "depth_chart_order": 9
     },
     {
       "player_id": "7496",
@@ -32329,8 +32358,8 @@
       "injury_status": null,
       "age": 33,
       "years_exp": 11,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RWR",
+      "depth_chart_order": 5
     },
     {
       "player_id": "12267",
@@ -32341,8 +32370,8 @@
       "injury_status": null,
       "age": 26,
       "years_exp": 2,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "TE",
+      "depth_chart_order": 5
     },
     {
       "player_id": "12907",
@@ -32569,8 +32598,8 @@
       "injury_status": null,
       "age": 25,
       "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RWR",
+      "depth_chart_order": 5
     },
     {
       "player_id": "6465",
@@ -32726,7 +32755,7 @@
       "age": 29,
       "years_exp": 4,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "13343",
@@ -44699,7 +44728,7 @@
       "team": "BUF",
       "status": "Active",
       "injury_status": null,
-      "age": 25,
+      "age": 26,
       "years_exp": 1,
       "depth_chart_position": "TE",
       "depth_chart_order": 4
@@ -44738,7 +44767,7 @@
       "age": 27,
       "years_exp": 4,
       "depth_chart_position": "TE",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "8170",
@@ -44750,7 +44779,7 @@
       "age": 27,
       "years_exp": 4,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "11595",
@@ -44774,7 +44803,7 @@
       "age": 22,
       "years_exp": 0,
       "depth_chart_position": "TE",
-      "depth_chart_order": 6
+      "depth_chart_order": 5
     },
     {
       "player_id": "8219",
@@ -45134,7 +45163,19 @@
       "age": 28,
       "years_exp": 3,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
+    },
+    {
+      "player_id": "5012",
+      "name": "Mark Andrews",
+      "position": "TE",
+      "team": "BAL",
+      "status": "Active",
+      "injury_status": null,
+      "age": 31,
+      "years_exp": 8,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 1
     },
     {
       "player_id": "13013",
@@ -45650,7 +45691,7 @@
       "age": 27,
       "years_exp": 2,
       "depth_chart_position": "TE",
-      "depth_chart_order": 6
+      "depth_chart_order": 7
     },
     {
       "player_id": "11716",
