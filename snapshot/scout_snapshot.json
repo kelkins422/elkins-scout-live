@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-06T03:03:26.823407Z",
+  "generated_at_utc": "2026-12-06T11:57:25.634220Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -68,8 +68,8 @@
       "daily_waivers_last_ran": 5
     },
     "avatar": null,
-    "league_id": "1353413006104485888",
     "company_id": null,
+    "league_id": "1353413006104485888",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -204,17 +204,17 @@
     "season_type": "regular",
     "shard": 620,
     "sport": "nfl",
-    "last_message_id": "1435122762686402560",
-    "last_author_avatar": null,
-    "last_author_display_name": "sys",
-    "last_author_id": "166666666666666666",
-    "last_author_is_bot": true,
+    "last_message_id": "1435202976951074816",
+    "last_author_avatar": "e7c7ad51367a2c3817e0fabb1564f219",
+    "last_author_display_name": "sleezycreesey69",
+    "last_author_id": "825521088418144256",
+    "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796522439218,
+    "last_message_time": 1796541563788,
     "last_pinned_message_id": "1434369333265461248",
-    "draft_id": "1353413007752839168",
     "last_read_id": null,
+    "draft_id": "1353413007752839168",
     "previous_league_id": null,
     "roster_positions": [
       "QB",
@@ -242,9 +242,9 @@
       "BN",
       "BN"
     ],
+    "group_id": null,
     "bracket_id": null,
     "bracket_overrides_id": null,
-    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -846,14 +846,6 @@
           "injury_status": null
         },
         {
-          "player_id": "10229",
-          "name": "Rashee Rice",
-          "position": "WR",
-          "team": "KC",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "8135",
           "name": "Treylon Burks",
           "position": "WR",
@@ -982,6 +974,14 @@
           "team": "LAC",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "9756",
+          "name": "Jordan Addison",
+          "position": "WR",
+          "team": "MIN",
+          "status": "Active",
+          "injury_status": "Questionable"
         }
       ],
       "taxi": [
@@ -1029,14 +1029,6 @@
         }
       ],
       "all_players": [
-        {
-          "player_id": "10229",
-          "name": "Rashee Rice",
-          "position": "WR",
-          "team": "KC",
-          "status": "Active",
-          "injury_status": null
-        },
         {
           "player_id": "11566",
           "name": "Jayden Daniels",
@@ -1260,6 +1252,14 @@
           "team": "LAC",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "9756",
+          "name": "Jordan Addison",
+          "position": "WR",
+          "team": "MIN",
+          "status": "Active",
+          "injury_status": "Questionable"
         }
       ],
       "settings": {
@@ -4300,14 +4300,6 @@
           "injury_status": null
         },
         {
-          "player_id": "9756",
-          "name": "Jordan Addison",
-          "position": "WR",
-          "team": "MIN",
-          "status": "Active",
-          "injury_status": "Questionable"
-        },
-        {
           "player_id": "13279",
           "name": "Carnell Tate",
           "position": "WR",
@@ -4357,6 +4349,14 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "10229",
+          "name": "Rashee Rice",
+          "position": "WR",
+          "team": "KC",
+          "status": "Active",
+          "injury_status": null
+        },
         {
           "player_id": "11435",
           "name": "Emanuel Wilson",
@@ -4499,6 +4499,14 @@
         }
       ],
       "all_players": [
+        {
+          "player_id": "10229",
+          "name": "Rashee Rice",
+          "position": "WR",
+          "team": "KC",
+          "status": "Active",
+          "injury_status": null
+        },
         {
           "player_id": "11435",
           "name": "Emanuel Wilson",
@@ -4698,14 +4706,6 @@
           "team": "SEA",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "9756",
-          "name": "Jordan Addison",
-          "position": "WR",
-          "team": "MIN",
-          "status": "Active",
-          "injury_status": "Questionable"
         },
         {
           "player_id": "9758",
@@ -6325,10 +6325,10 @@
       "round": 3,
       "original_roster_id": 9,
       "original_team": "Bower of London",
-      "current_roster_id": 9,
-      "current_team": "Bower of London",
+      "current_roster_id": 2,
+      "current_team": "tony pollard he’s the man",
       "previous_roster_id": 9,
-      "is_traded": false
+      "is_traded": true
     },
     {
       "season": "2028",
@@ -7018,6 +7018,13 @@
       "previous_owner_id": 7
     },
     {
+      "round": 3,
+      "season": "2028",
+      "roster_id": 9,
+      "owner_id": 2,
+      "previous_owner_id": 9
+    },
+    {
       "round": 1,
       "season": "2029",
       "roster_id": 2,
@@ -7122,6 +7129,80 @@
       "draft_picks": [],
       "waiver_budget": [],
       "waiver_bid": 0
+    },
+    {
+      "transaction_id": "1434299749338472448",
+      "type": "trade",
+      "status": "complete",
+      "week": 13,
+      "created_utc": "2026-12-03T19:30:17.545000Z",
+      "teams": [
+        "tony pollard he’s the man",
+        "Bower of London"
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "9756",
+            "name": "Jordan Addison",
+            "position": "WR",
+            "team": "MIN",
+            "status": "Active",
+            "injury_status": "Questionable"
+          },
+          "roster_id": 2,
+          "team": "tony pollard he’s the man"
+        },
+        {
+          "player": {
+            "player_id": "10229",
+            "name": "Rashee Rice",
+            "position": "WR",
+            "team": "KC",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 9,
+          "team": "Bower of London"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "10229",
+            "name": "Rashee Rice",
+            "position": "WR",
+            "team": "KC",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 2,
+          "team": "tony pollard he’s the man"
+        },
+        {
+          "player": {
+            "player_id": "9756",
+            "name": "Jordan Addison",
+            "position": "WR",
+            "team": "MIN",
+            "status": "Active",
+            "injury_status": "Questionable"
+          },
+          "roster_id": 9,
+          "team": "Bower of London"
+        }
+      ],
+      "draft_picks": [
+        {
+          "season": "2028",
+          "round": 3,
+          "roster_id": 9,
+          "owner_id": 2,
+          "previous_owner_id": 9
+        }
+      ],
+      "waiver_budget": [],
+      "waiver_bid": null
     },
     {
       "transaction_id": "1434272442703974400",
@@ -20155,7 +20236,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "QB",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "13295",
@@ -24091,7 +24172,7 @@
       "age": 26,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "11571",
@@ -30751,7 +30832,7 @@
       "age": 30,
       "years_exp": 8,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 7
     },
     {
       "player_id": "7039",
@@ -31567,7 +31648,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": null,
-      "depth_chart_order": 7
+      "depth_chart_order": 8
     },
     {
       "player_id": "13392",
@@ -32047,7 +32128,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 7
     },
     {
       "player_id": "4177",
@@ -32263,7 +32344,7 @@
       "age": 25,
       "years_exp": 0,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 9
+      "depth_chart_order": 11
     },
     {
       "player_id": "7496",
@@ -44767,7 +44848,7 @@
       "age": 27,
       "years_exp": 4,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "8170",
@@ -44803,7 +44884,7 @@
       "age": 22,
       "years_exp": 0,
       "depth_chart_position": "TE",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "8219",
