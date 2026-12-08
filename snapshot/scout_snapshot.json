@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-08T00:41:25.180192Z",
+  "generated_at_utc": "2026-12-08T11:18:32.488051Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -33,7 +33,7 @@
       "playoff_type": 1,
       "taxi_slots": 3,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 12,
+      "last_scored_leg": 13,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -62,14 +62,15 @@
       "trade_review_days": 2,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 13,
+      "leg": 14,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 6
+      "daily_waivers_last_ran": 7
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1353413006104485888",
+    "last_message_id": "1435890478225559552",
     "sport": "nfl",
     "season_type": "regular",
     "season": "2026",
@@ -204,23 +205,20 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "last_message_id": "1435825862812397568",
+    "last_author_avatar": "d55d1f7075eda01948318de4af616075",
+    "last_author_display_name": "Nolan0921",
+    "last_author_id": "1218752951078637568",
     "draft_id": "1353413007752839168",
-    "last_author_avatar": "e7c7ad51367a2c3817e0fabb1564f219",
-    "last_author_display_name": "sleezycreesey69",
-    "last_author_id": "825521088418144256",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796690071351,
-    "last_pinned_message_id": "1435467968749277184",
+    "last_message_time": 1796705476866,
+    "last_pinned_message_id": "1435874129956864000",
     "last_read_id": null,
     "previous_league_id": null,
     "bracket_id": null,
     "bracket_overrides_id": null,
     "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -247,11 +245,13 @@
       "BN",
       "BN"
     ],
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "nfl_state": {
-    "week": 13,
-    "leg": 13,
+    "week": 14,
+    "leg": 14,
     "season": "2026",
     "season_type": "regular",
     "league_season": "2026",
@@ -743,18 +743,18 @@
         }
       ],
       "settings": {
-        "fpts": 2070,
-        "fpts_against": 1862,
-        "fpts_against_decimal": 90,
-        "fpts_decimal": 46,
+        "fpts": 2179,
+        "fpts_against": 1963,
+        "fpts_against_decimal": 80,
+        "fpts_decimal": 72,
         "losses": 6,
-        "ppts": 2343,
-        "ppts_decimal": 41,
+        "ppts": 2472,
+        "ppts_decimal": 10,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
         "waiver_position": 10,
-        "wins": 6
+        "wins": 7
       },
       "metadata": {
         "p_nick_11628": "Lost Cause",
@@ -778,8 +778,8 @@
         "p_nick_9487": "Parkhim Washinghim",
         "p_nick_9493": "Rehab boy",
         "p_nick_9500": "Dogshit #2",
-        "record": "LWLWLWLLLWWW",
-        "streak": "3W"
+        "record": "LWLWLWLLLWWWW",
+        "streak": "4W"
       }
     },
     {
@@ -1247,13 +1247,13 @@
         }
       ],
       "settings": {
-        "fpts": 1675,
-        "fpts_against": 1827,
-        "fpts_against_decimal": 55,
-        "fpts_decimal": 3,
-        "losses": 7,
-        "ppts": 2063,
-        "ppts_decimal": 35,
+        "fpts": 1770,
+        "fpts_against": 1979,
+        "fpts_against_decimal": 98,
+        "fpts_decimal": 63,
+        "losses": 8,
+        "ppts": 2163,
+        "ppts_decimal": 20,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 110,
@@ -1263,7 +1263,7 @@
       "metadata": {
         "p_nick_12545": "ugly",
         "p_nick_13400": "brett shouldnt have dropped this guy",
-        "record": "WLWLLLWLWWLL",
+        "record": "WLWLLLWLWWLLL",
         "p_nick_11632": "cute",
         "p_nick_12482": "ass",
         "p_nick_8121": "where art thou",
@@ -1283,7 +1283,7 @@
         "p_nick_12496": "🐢🐢🐢🐢🐢",
         "p_nick_11610": "🤩 pookie",
         "p_nick_13602": "matty ice",
-        "streak": "2L",
+        "streak": "3L",
         "p_nick_11647": "ass",
         "p_nick_12507": "ass",
         "p_nick_3321": "tyfreak",
@@ -1764,22 +1764,22 @@
         }
       ],
       "settings": {
-        "fpts": 1845,
-        "fpts_against": 1729,
-        "fpts_against_decimal": 23,
-        "fpts_decimal": 49,
+        "fpts": 2011,
+        "fpts_against": 1860,
+        "fpts_against_decimal": 63,
+        "fpts_decimal": 8,
         "losses": 3,
-        "ppts": 2182,
-        "ppts_decimal": 59,
+        "ppts": 2357,
+        "ppts_decimal": 4,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 141,
         "waiver_position": 7,
-        "wins": 9
+        "wins": 10
       },
       "metadata": {
-        "record": "LLWLWWWWWWWW",
-        "streak": "8W"
+        "record": "LLWLWWWWWWWWW",
+        "streak": "9W"
       }
     },
     {
@@ -2263,13 +2263,13 @@
         }
       ],
       "settings": {
-        "fpts": 1975,
-        "fpts_against": 1718,
-        "fpts_against_decimal": 23,
-        "fpts_decimal": 77,
-        "losses": 4,
-        "ppts": 2331,
-        "ppts_decimal": 18,
+        "fpts": 2071,
+        "fpts_against": 1864,
+        "fpts_against_decimal": 45,
+        "fpts_decimal": 98,
+        "losses": 5,
+        "ppts": 2472,
+        "ppts_decimal": 96,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 13,
@@ -2306,8 +2306,8 @@
         "p_nick_9504": "i miss u💔",
         "p_nick_9753": "🏥♿️",
         "p_nick_9997": "Black Flash⚡️",
-        "record": "WLLWWLWWWWWL",
-        "streak": "1L"
+        "record": "WLLWWLWWWWWLL",
+        "streak": "2L"
       }
     },
     {
@@ -2759,23 +2759,23 @@
         }
       ],
       "settings": {
-        "fpts": 1821,
-        "fpts_against": 1939,
-        "fpts_against_decimal": 11,
-        "fpts_decimal": 1,
+        "fpts": 1967,
+        "fpts_against": 2035,
+        "fpts_against_decimal": 32,
+        "fpts_decimal": 23,
         "losses": 7,
-        "ppts": 2063,
-        "ppts_decimal": 76,
+        "ppts": 2240,
+        "ppts_decimal": 43,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
         "waiver_position": 4,
-        "wins": 5
+        "wins": 6
       },
       "metadata": {
         "p_nick_5859": "Fuck this guy",
-        "record": "WWLLWWLLLLWL",
-        "streak": "1L"
+        "record": "WWLLWWLLLLWLW",
+        "streak": "1W"
       }
     },
     {
@@ -3243,18 +3243,18 @@
         }
       ],
       "settings": {
-        "fpts": 1956,
-        "fpts_against": 1859,
-        "fpts_against_decimal": 48,
-        "fpts_decimal": 42,
+        "fpts": 2182,
+        "fpts_against": 2022,
+        "fpts_against_decimal": 54,
+        "fpts_decimal": 61,
         "losses": 4,
-        "ppts": 2277,
-        "ppts_decimal": 79,
+        "ppts": 2520,
+        "ppts_decimal": 8,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 40,
         "waiver_position": 2,
-        "wins": 8
+        "wins": 9
       },
       "metadata": {
         "p_nick_10222": "5 📖",
@@ -3281,8 +3281,8 @@
         "p_nick_8131": "Marlbro Red",
         "p_nick_8138": "Josh Allens Cuck",
         "p_nick_9506": "Pl44sed",
-        "record": "WWLLWWWWWWLL",
-        "streak": "2L"
+        "record": "WWLLWWWWWWLLW",
+        "streak": "1W"
       }
     },
     {
@@ -3750,13 +3750,13 @@
         }
       ],
       "settings": {
-        "fpts": 1640,
-        "fpts_against": 1830,
-        "fpts_against_decimal": 45,
-        "fpts_decimal": 20,
-        "losses": 8,
-        "ppts": 2121,
-        "ppts_decimal": 11,
+        "fpts": 1741,
+        "fpts_against": 1939,
+        "fpts_against_decimal": 71,
+        "fpts_decimal": 10,
+        "losses": 9,
+        "ppts": 2244,
+        "ppts_decimal": 76,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 148,
@@ -3765,8 +3765,8 @@
       },
       "metadata": {
         "p_nick_12519": "My sweet Pookie",
-        "record": "LWWLLLWWLLLL",
-        "streak": "4L"
+        "record": "LWWLLLWWLLLLL",
+        "streak": "5L"
       }
     },
     {
@@ -4234,22 +4234,22 @@
         }
       ],
       "settings": {
-        "fpts": 1899,
-        "fpts_against": 1846,
-        "fpts_against_decimal": 49,
-        "fpts_decimal": 54,
+        "fpts": 2051,
+        "fpts_against": 1942,
+        "fpts_against_decimal": 9,
+        "fpts_decimal": 97,
         "losses": 4,
-        "ppts": 2267,
-        "ppts_decimal": 64,
+        "ppts": 2452,
+        "ppts_decimal": 75,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 134,
         "waiver_position": 6,
-        "wins": 8
+        "wins": 9
       },
       "metadata": {
-        "record": "WWWWWLLLWLWW",
-        "streak": "2W"
+        "record": "WWWWWLLLWLWWW",
+        "streak": "3W"
       }
     },
     {
@@ -4701,13 +4701,13 @@
         }
       ],
       "settings": {
-        "fpts": 1506,
-        "fpts_against": 1656,
-        "fpts_against_decimal": 63,
-        "fpts_decimal": 33,
-        "losses": 7,
-        "ppts": 1763,
-        "ppts_decimal": 49,
+        "fpts": 1637,
+        "fpts_against": 1822,
+        "fpts_against_decimal": 22,
+        "fpts_decimal": 73,
+        "losses": 8,
+        "ppts": 1915,
+        "ppts_decimal": 69,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 26,
@@ -4718,9 +4718,9 @@
         "allow_pn_inactive_starters": "on",
         "allow_pn_player_injury_status": "on",
         "allow_pn_scoring": "off",
-        "record": "LLWWLWLWLLLW",
+        "record": "LLWWLWLWLLLWL",
         "restrict_pn_scoring_starters_only": "on",
-        "streak": "1W"
+        "streak": "1L"
       }
     },
     {
@@ -5204,13 +5204,13 @@
         }
       ],
       "settings": {
-        "fpts": 1556,
-        "fpts_against": 1676,
-        "fpts_against_decimal": 79,
-        "fpts_decimal": 61,
-        "losses": 10,
-        "ppts": 1882,
-        "ppts_decimal": 17,
+        "fpts": 1719,
+        "fpts_against": 1902,
+        "fpts_against_decimal": 98,
+        "fpts_decimal": 67,
+        "losses": 11,
+        "ppts": 2064,
+        "ppts_decimal": 48,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
@@ -5218,8 +5218,8 @@
         "wins": 2
       },
       "metadata": {
-        "record": "LLLWLLLLLLLW",
-        "streak": "1W"
+        "record": "LLLWLLLLLLLWL",
+        "streak": "1L"
       }
     }
   ],
@@ -20293,7 +20293,7 @@
       "age": 39,
       "years_exp": 15,
       "depth_chart_position": "QB",
-      "depth_chart_order": 2
+      "depth_chart_order": 1
     },
     {
       "player_id": "13557",
@@ -20689,7 +20689,7 @@
       "age": 25,
       "years_exp": 0,
       "depth_chart_position": "QB",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "19",
@@ -20941,7 +20941,7 @@
       "age": 26,
       "years_exp": 4,
       "depth_chart_position": "QB",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "10983",
@@ -23809,7 +23809,7 @@
       "age": 33,
       "years_exp": 11,
       "depth_chart_position": "RB",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "6323",
@@ -23833,7 +23833,7 @@
       "age": 23,
       "years_exp": 1,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "11579",
@@ -23845,7 +23845,7 @@
       "age": 23,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "11273",
@@ -23929,7 +23929,7 @@
       "age": 26,
       "years_exp": 3,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "11644",
@@ -24097,7 +24097,7 @@
       "age": 29,
       "years_exp": 7,
       "depth_chart_position": "RB",
-      "depth_chart_order": 1
+      "depth_chart_order": 2
     },
     {
       "player_id": "11574",
@@ -24205,7 +24205,7 @@
       "age": 25,
       "years_exp": 0,
       "depth_chart_position": "RB",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "8123",
@@ -24565,7 +24565,7 @@
       "age": 24,
       "years_exp": 3,
       "depth_chart_position": "RB",
-      "depth_chart_order": 5
+      "depth_chart_order": 7
     },
     {
       "player_id": "7720",
@@ -24613,7 +24613,7 @@
       "age": 28,
       "years_exp": 5,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "11647",
@@ -24649,7 +24649,7 @@
       "age": 22,
       "years_exp": 1,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "9510",
@@ -24661,7 +24661,7 @@
       "age": 25,
       "years_exp": 3,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "8800",
@@ -24673,7 +24673,7 @@
       "age": 28,
       "years_exp": 4,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "11581",
@@ -24685,7 +24685,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "13516",
@@ -24853,7 +24853,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "12656",
@@ -25009,7 +25009,7 @@
       "age": 24,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "7593",
@@ -25069,7 +25069,7 @@
       "age": 26,
       "years_exp": 4,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "11655",
@@ -25129,7 +25129,7 @@
       "age": 25,
       "years_exp": 4,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "6664",
@@ -30481,7 +30481,7 @@
       "age": 27,
       "years_exp": 3,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "12863",
@@ -30541,7 +30541,7 @@
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": null,
-      "depth_chart_order": 7
+      "depth_chart_order": 8
     },
     {
       "player_id": "6427",
@@ -30553,7 +30553,7 @@
       "age": 29,
       "years_exp": 7,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 2
+      "depth_chart_order": 4
     },
     {
       "player_id": "7746",
@@ -30577,7 +30577,7 @@
       "age": 22,
       "years_exp": 0,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "12889",
@@ -30589,7 +30589,7 @@
       "age": 23,
       "years_exp": 1,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "7757",
@@ -30613,7 +30613,7 @@
       "age": 27,
       "years_exp": 4,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "13658",
@@ -30685,7 +30685,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 10
     },
     {
       "player_id": "8414",
@@ -30709,7 +30709,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "11959",
@@ -30757,7 +30757,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "5223",
@@ -30877,7 +30877,7 @@
       "age": 29,
       "years_exp": 5,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "3269",
@@ -30913,7 +30913,7 @@
       "age": 28,
       "years_exp": 6,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "13477",
@@ -30925,7 +30925,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 3
+      "depth_chart_order": 5
     },
     {
       "player_id": "12829",
@@ -30997,7 +30997,7 @@
       "age": 27,
       "years_exp": 4,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "7090",
@@ -31117,7 +31117,7 @@
       "age": 32,
       "years_exp": 10,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "10234",
@@ -31129,7 +31129,7 @@
       "age": 26,
       "years_exp": 3,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 5
     },
     {
       "player_id": "8253",
@@ -31152,7 +31152,7 @@
       "injury_status": null,
       "age": 29,
       "years_exp": 6,
-      "depth_chart_position": "LWR",
+      "depth_chart_position": null,
       "depth_chart_order": null
     },
     {
@@ -31165,7 +31165,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 9
     },
     {
       "player_id": "12732",
@@ -31189,7 +31189,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "12946",
@@ -31333,7 +31333,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 8
     },
     {
       "player_id": "4922",
@@ -31357,7 +31357,7 @@
       "age": 28,
       "years_exp": 7,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 6
     },
     {
       "player_id": "6699",
@@ -31429,7 +31429,7 @@
       "age": 22,
       "years_exp": 1,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "6920",
@@ -31465,7 +31465,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "13770",
@@ -31477,7 +31477,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "12746",
@@ -31525,7 +31525,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 9
     },
     {
       "player_id": "13904",
@@ -31561,7 +31561,7 @@
       "age": 26,
       "years_exp": 4,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 2
     },
     {
       "player_id": "13079",
@@ -31597,7 +31597,7 @@
       "age": 26,
       "years_exp": 3,
       "depth_chart_position": null,
-      "depth_chart_order": 7
+      "depth_chart_order": 10
     },
     {
       "player_id": "11506",
@@ -31633,7 +31633,7 @@
       "age": 27,
       "years_exp": 6,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "12505",
@@ -31765,7 +31765,7 @@
       "age": 26,
       "years_exp": 2,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 6
     },
     {
       "player_id": "13173",
@@ -31873,7 +31873,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "11623",
@@ -31885,7 +31885,7 @@
       "age": 26,
       "years_exp": 2,
       "depth_chart_position": "KR",
-      "depth_chart_order": 10
+      "depth_chart_order": 9
     },
     {
       "player_id": "13743",
@@ -31921,7 +31921,7 @@
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 7
+      "depth_chart_order": 8
     },
     {
       "player_id": "9489",
@@ -32065,7 +32065,7 @@
       "age": 31,
       "years_exp": 9,
       "depth_chart_position": null,
-      "depth_chart_order": 5
+      "depth_chart_order": 7
     },
     {
       "player_id": "13412",
@@ -32209,7 +32209,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 7
+      "depth_chart_order": 5
     },
     {
       "player_id": "4177",
@@ -32233,7 +32233,7 @@
       "age": 24,
       "years_exp": 2,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 7
+      "depth_chart_order": 6
     },
     {
       "player_id": "13329",
@@ -32389,7 +32389,7 @@
       "age": 27,
       "years_exp": 3,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "13199",
@@ -32413,7 +32413,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 9
+      "depth_chart_order": 5
     },
     {
       "player_id": "3050",
@@ -32449,7 +32449,7 @@
       "age": 29,
       "years_exp": 6,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 5
     },
     {
       "player_id": "1604",
@@ -32509,7 +32509,7 @@
       "age": 29,
       "years_exp": 7,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 2
+      "depth_chart_order": 4
     },
     {
       "player_id": "13905",
@@ -32569,7 +32569,7 @@
       "age": 28,
       "years_exp": 6,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "12884",
@@ -32773,7 +32773,7 @@
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "6465",
@@ -32809,7 +32809,7 @@
       "age": 33,
       "years_exp": 9,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "6588",
@@ -32869,7 +32869,7 @@
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "9490",
@@ -32893,7 +32893,7 @@
       "age": 27,
       "years_exp": 3,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "13600",
@@ -33037,7 +33037,7 @@
       "age": 29,
       "years_exp": 3,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "13411",
@@ -44161,7 +44161,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "TE",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "11082",
@@ -44221,7 +44221,7 @@
       "age": 27,
       "years_exp": 3,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 5
     },
     {
       "player_id": "12374",
@@ -44341,7 +44341,7 @@
       "age": 26,
       "years_exp": 3,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "13580",
@@ -44377,7 +44377,7 @@
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "8127",
@@ -44413,7 +44413,7 @@
       "age": 34,
       "years_exp": 11,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "6826",
@@ -44437,7 +44437,7 @@
       "age": 26,
       "years_exp": 4,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "11942",
@@ -44809,7 +44809,7 @@
       "age": 30,
       "years_exp": 8,
       "depth_chart_position": "TE",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "5957",
@@ -44929,7 +44929,7 @@
       "age": 27,
       "years_exp": 4,
       "depth_chart_position": "TE",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "8170",
@@ -45061,7 +45061,7 @@
       "age": 32,
       "years_exp": 9,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 5
     },
     {
       "player_id": "4144",
@@ -45085,7 +45085,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "TE",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "5973",
@@ -45169,7 +45169,7 @@
       "age": 22,
       "years_exp": 0,
       "depth_chart_position": "TE",
-      "depth_chart_order": 6
+      "depth_chart_order": 5
     },
     {
       "player_id": "8088",
@@ -45445,7 +45445,7 @@
       "age": 33,
       "years_exp": 9,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "12480",
@@ -45481,7 +45481,7 @@
       "age": 25,
       "years_exp": 0,
       "depth_chart_position": "TE",
-      "depth_chart_order": 1
+      "depth_chart_order": 2
     },
     {
       "player_id": "13151",
@@ -45613,7 +45613,7 @@
       "age": 26,
       "years_exp": 3,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "4443",
@@ -45625,7 +45625,7 @@
       "age": 32,
       "years_exp": 9,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "11508",
@@ -45661,7 +45661,7 @@
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "4602",
@@ -45697,7 +45697,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 6
     },
     {
       "player_id": "12217",
@@ -45781,7 +45781,7 @@
       "age": 22,
       "years_exp": 0,
       "depth_chart_position": "TE",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "8227",
@@ -45817,7 +45817,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "13249",
@@ -45973,7 +45973,7 @@
       "age": 27,
       "years_exp": 3,
       "depth_chart_position": "TE",
-      "depth_chart_order": 7
+      "depth_chart_order": 3
     },
     {
       "player_id": "4490",
