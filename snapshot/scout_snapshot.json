@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-08T22:34:19.770559Z",
+  "generated_at_utc": "2026-12-09T07:11:02.883058Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -65,13 +65,16 @@
       "leg": 14,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 7
+      "daily_waivers_last_ran": 8
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1353413006104485888",
-    "last_message_id": "1436148241740615680",
+    "last_message_id": "1436210181875716096",
     "sport": "nfl",
+    "shard": 620,
+    "season": "2026",
+    "season_type": "regular",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -202,19 +205,16 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 620,
-    "last_author_avatar": "d55d1f7075eda01948318de4af616075",
-    "last_author_display_name": "Nolan0921",
-    "last_author_id": "1218752951078637568",
+    "last_author_avatar": "d2f751e010284a50a6e4ae16e465303b",
+    "last_author_display_name": "coleellingworth2",
+    "last_author_id": "1376255902989963264",
     "last_author_is_bot": false,
+    "draft_id": "1353413007752839168",
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796766932477,
-    "last_pinned_message_id": "1436091422192189440",
+    "last_message_time": 1796781700156,
+    "last_pinned_message_id": "1436209655993876480",
     "last_read_id": null,
-    "draft_id": "1353413007752839168",
     "previous_league_id": null,
     "roster_positions": [
       "QB",
@@ -737,7 +737,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 10,
+        "waiver_position": 7,
         "wins": 7
       },
       "metadata": {
@@ -1241,7 +1241,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 110,
-        "waiver_position": 9,
+        "waiver_position": 6,
         "wins": 5
       },
       "metadata": {
@@ -1389,6 +1389,14 @@
           "injury_status": null
         },
         {
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "1166",
           "name": "Kirk Cousins",
           "position": "QB",
@@ -1475,14 +1483,6 @@
           "team": "NYJ",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "9754",
-          "name": "Quentin Johnston",
-          "position": "WR",
-          "team": "LAC",
-          "status": "Active",
-          "injury_status": null
         }
       ],
       "taxi": [
@@ -1543,6 +1543,14 @@
           "name": "Bo Nix",
           "position": "QB",
           "team": "DEN",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO",
           "status": "Active",
           "injury_status": null
         },
@@ -1737,14 +1745,6 @@
           "team": "DET",
           "status": "Active",
           "injury_status": "Questionable"
-        },
-        {
-          "player_id": "9754",
-          "name": "Quentin Johnston",
-          "position": "WR",
-          "team": "LAC",
-          "status": "Active",
-          "injury_status": null
         }
       ],
       "settings": {
@@ -1757,8 +1757,8 @@
         "ppts_decimal": 4,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 141,
-        "waiver_position": 7,
+        "waiver_budget_used": 143,
+        "waiver_position": 8,
         "wins": 10
       },
       "metadata": {
@@ -2737,7 +2737,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 4,
+        "waiver_position": 3,
         "wins": 6
       },
       "metadata": {
@@ -2860,20 +2860,20 @@
           "injury_status": null
         },
         {
+          "player_id": "12520",
+          "name": "Xavier Restrepo",
+          "position": "WR",
+          "team": "TEN",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "13150",
           "name": "Darius Cooper",
           "position": "WR",
           "team": "PHI",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "13404",
-          "name": "Garrett Nussmeier",
-          "position": "QB",
-          "team": "KC",
-          "status": "Active",
-          "injury_status": "Out"
         },
         {
           "player_id": "1479",
@@ -2921,7 +2921,7 @@
           "position": "RB",
           "team": "DAL",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8130",
@@ -3018,6 +3018,14 @@
           "injury_status": null
         },
         {
+          "player_id": "12520",
+          "name": "Xavier Restrepo",
+          "position": "WR",
+          "team": "TEN",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12521",
           "name": "Elijah Arroyo",
           "position": "TE",
@@ -3032,14 +3040,6 @@
           "team": "PHI",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "13404",
-          "name": "Garrett Nussmeier",
-          "position": "QB",
-          "team": "KC",
-          "status": "Active",
-          "injury_status": "Out"
         },
         {
           "player_id": "13425",
@@ -3159,7 +3159,7 @@
           "position": "RB",
           "team": "DAL",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7611",
@@ -3221,7 +3221,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 40,
-        "waiver_position": 2,
+        "waiver_position": 9,
         "wins": 9
       },
       "metadata": {
@@ -3325,10 +3325,10 @@
           "injury_status": null
         },
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
-          "position": "RB",
-          "team": "NYJ",
+          "player_id": "13281",
+          "name": "Jordyn Tyson",
+          "position": "WR",
+          "team": "NO",
           "status": "Active",
           "injury_status": null
         },
@@ -3347,6 +3347,14 @@
           "name": "Xavier Hutchinson",
           "position": "WR",
           "team": "HOU",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "position": "RB",
+          "team": "NYJ",
           "status": "Active",
           "injury_status": null
         },
@@ -3399,14 +3407,6 @@
           "injury_status": "Out"
         },
         {
-          "player_id": "13281",
-          "name": "Jordyn Tyson",
-          "position": "WR",
-          "team": "NO",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "13294",
           "name": "Makai Lemon",
           "position": "WR",
@@ -3431,20 +3431,20 @@
           "injury_status": null
         },
         {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "4972",
           "name": "Mason Rudolph",
           "position": "QB",
           "team": "PIT",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
-          "position": "RB",
-          "team": "PIT",
-          "status": "Active",
-          "injury_status": "Out"
         },
         {
           "player_id": "9501",
@@ -3661,6 +3661,14 @@
           "injury_status": null
         },
         {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "1373",
           "name": "Geno Smith",
           "position": "QB",
@@ -3675,14 +3683,6 @@
           "team": "PIT",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
-          "position": "RB",
-          "team": "PIT",
-          "status": "Active",
-          "injury_status": "Out"
         },
         {
           "player_id": "8148",
@@ -3728,7 +3728,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 148,
-        "waiver_position": 5,
+        "waiver_position": 10,
         "wins": 4
       },
       "metadata": {
@@ -3920,7 +3920,7 @@
           "position": "WR",
           "team": "DAL",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8136",
@@ -4158,7 +4158,7 @@
           "position": "WR",
           "team": "DAL",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7600",
@@ -4212,7 +4212,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 134,
-        "waiver_position": 6,
+        "waiver_position": 4,
         "wins": 9
       },
       "metadata": {
@@ -4679,7 +4679,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 26,
-        "waiver_position": 3,
+        "waiver_position": 2,
         "wins": 5
       },
       "metadata": {
@@ -5182,7 +5182,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 8,
+        "waiver_position": 5,
         "wins": 2
       },
       "metadata": {
@@ -7056,6 +7056,144 @@
   ],
   "recent_transactions": [
     {
+      "transaction_id": "1436206651844628480",
+      "type": "waiver",
+      "status": "complete",
+      "week": 14,
+      "created_utc": "2026-12-09T01:47:38.531000Z",
+      "teams": [
+        "Nix so big u waddle "
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "11579",
+            "name": "Audric Estime",
+            "position": "RB",
+            "team": "NO",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 3,
+          "team": "Nix so big u waddle "
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "9754",
+            "name": "Quentin Johnston",
+            "position": "WR",
+            "team": "LAC",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 3,
+          "team": "Nix so big u waddle "
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 2
+    },
+    {
+      "transaction_id": "1436081517515259904",
+      "type": "waiver",
+      "status": "failed",
+      "week": 14,
+      "created_utc": "2026-12-08T17:30:24.182000Z",
+      "teams": [
+        "tony pollard he’s the man"
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "11579",
+            "name": "Audric Estime",
+            "position": "RB",
+            "team": "NO",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 2,
+          "team": "tony pollard he’s the man"
+        }
+      ],
+      "drops": [],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 0
+    },
+    {
+      "transaction_id": "1436067980508151808",
+      "type": "waiver",
+      "status": "complete",
+      "week": 14,
+      "created_utc": "2026-12-08T16:36:36.708000Z",
+      "teams": [
+        "Josh Cameron lover"
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "13670",
+            "name": "Harrison Wallace III",
+            "position": "WR",
+            "team": "ARI",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 7,
+          "team": "Josh Cameron lover"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "7021",
+            "name": "Rico Dowdle",
+            "position": "RB",
+            "team": "PIT",
+            "status": "Active",
+            "injury_status": "Out"
+          },
+          "roster_id": 7,
+          "team": "Josh Cameron lover"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 0
+    },
+    {
+      "transaction_id": "1436062684222083072",
+      "type": "waiver",
+      "status": "failed",
+      "week": 14,
+      "created_utc": "2026-12-08T16:15:33.975000Z",
+      "teams": [
+        "Jeantrification"
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "13670",
+            "name": "Harrison Wallace III",
+            "position": "WR",
+            "team": "ARI",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 1,
+          "team": "Jeantrification"
+        }
+      ],
+      "drops": [],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 0
+    },
+    {
       "transaction_id": "1436055394379137024",
       "type": "free_agent",
       "status": "complete",
@@ -7112,6 +7250,47 @@
       "waiver_bid": null
     },
     {
+      "transaction_id": "1436004540225716224",
+      "type": "waiver",
+      "status": "complete",
+      "week": 14,
+      "created_utc": "2026-12-08T12:24:31.366000Z",
+      "teams": [
+        "KELKINS KARTEL"
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "12520",
+            "name": "Xavier Restrepo",
+            "position": "WR",
+            "team": "TEN",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 6,
+          "team": "KELKINS KARTEL"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "13404",
+            "name": "Garrett Nussmeier",
+            "position": "QB",
+            "team": "KC",
+            "status": "Active",
+            "injury_status": "Out"
+          },
+          "roster_id": 6,
+          "team": "KELKINS KARTEL"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 0
+    },
+    {
       "transaction_id": "1435864555040296960",
       "type": "trade",
       "status": "complete",
@@ -7153,7 +7332,7 @@
             "position": "RB",
             "team": "DAL",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 6,
           "team": "KELKINS KARTEL"
@@ -7179,7 +7358,7 @@
             "position": "RB",
             "team": "DAL",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -8500,7 +8679,7 @@
             "position": "RB",
             "team": "DAL",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -8538,7 +8717,7 @@
             "position": "RB",
             "team": "DAL",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 2,
           "team": "tony pollard he’s the man"
@@ -16745,7 +16924,7 @@
             "position": "WR",
             "team": "DAL",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -17683,7 +17862,7 @@
             "position": "RB",
             "team": "DAL",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -20380,9 +20559,9 @@
   "free_agent_summary": {
     "total": 2537,
     "by_position": {
-      "QB": 290,
+      "QB": 291,
       "RB": 557,
-      "WR": 1142,
+      "WR": 1141,
       "TE": 548
     },
     "note": "Unrostered QB/RB/WR/TE players from Sleeper's current NFL player database."
@@ -20458,7 +20637,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "QB",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "138",
@@ -20699,6 +20878,18 @@
       "years_exp": 1,
       "depth_chart_position": null,
       "depth_chart_order": null
+    },
+    {
+      "player_id": "13404",
+      "name": "Garrett Nussmeier",
+      "position": "QB",
+      "team": "KC",
+      "status": "Active",
+      "injury_status": "Out",
+      "age": 24,
+      "years_exp": 0,
+      "depth_chart_position": "QB",
+      "depth_chart_order": 3
     },
     {
       "player_id": "12705",
@@ -23965,18 +24156,6 @@
       "depth_chart_order": 5
     },
     {
-      "player_id": "11579",
-      "name": "Audric Estime",
-      "position": "RB",
-      "team": "NO",
-      "status": "Active",
-      "injury_status": null,
-      "age": 23,
-      "years_exp": 2,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 2
-    },
-    {
       "player_id": "11273",
       "name": "Ben VanSumeren",
       "position": "RB",
@@ -24070,7 +24249,7 @@
       "age": 26,
       "years_exp": 3,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "11644",
@@ -24802,7 +24981,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "13516",
@@ -24959,6 +25138,18 @@
       "years_exp": 6,
       "depth_chart_position": "RB",
       "depth_chart_order": 4
+    },
+    {
+      "player_id": "7021",
+      "name": "Rico Dowdle",
+      "position": "RB",
+      "team": "PIT",
+      "status": "Active",
+      "injury_status": "Out",
+      "age": 28,
+      "years_exp": 6,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 2
     },
     {
       "player_id": "13433",
@@ -31090,7 +31281,7 @@
       "age": 30,
       "years_exp": 7,
       "depth_chart_position": null,
-      "depth_chart_order": 8
+      "depth_chart_order": 7
     },
     {
       "player_id": "12888",
@@ -31306,7 +31497,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 7
+      "depth_chart_order": 9
     },
     {
       "player_id": "12732",
@@ -31474,7 +31665,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 8
+      "depth_chart_order": 9
     },
     {
       "player_id": "4922",
@@ -31511,18 +31702,6 @@
       "years_exp": 7,
       "depth_chart_position": null,
       "depth_chart_order": 7
-    },
-    {
-      "player_id": "13670",
-      "name": "Harrison Wallace III",
-      "position": "WR",
-      "team": "ARI",
-      "status": "Active",
-      "injury_status": null,
-      "age": 23,
-      "years_exp": 0,
-      "depth_chart_position": "LWR",
-      "depth_chart_order": 2
     },
     {
       "player_id": "7559",
@@ -31774,7 +31953,7 @@
       "age": 27,
       "years_exp": 4,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "6798",
@@ -31978,7 +32157,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": null,
-      "depth_chart_order": 9
+      "depth_chart_order": 8
     },
     {
       "player_id": "10225",
@@ -32277,6 +32456,18 @@
       "injury_status": null,
       "age": 26,
       "years_exp": 0,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
+      "player_id": "13208",
+      "name": "Kyrese Rowan",
+      "position": "WR",
+      "team": "NO",
+      "status": "Active",
+      "injury_status": null,
+      "age": 25,
+      "years_exp": 1,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
@@ -32613,8 +32804,8 @@
       "injury_status": null,
       "age": 29,
       "years_exp": 6,
-      "depth_chart_position": "SWR",
-      "depth_chart_order": 5
+      "depth_chart_position": null,
+      "depth_chart_order": null
     },
     {
       "player_id": "1604",
@@ -32713,6 +32904,18 @@
       "depth_chart_order": null
     },
     {
+      "player_id": "9754",
+      "name": "Quentin Johnston",
+      "position": "WR",
+      "team": "LAC",
+      "status": "Active",
+      "injury_status": null,
+      "age": 25,
+      "years_exp": 3,
+      "depth_chart_position": "LWR",
+      "depth_chart_order": 2
+    },
+    {
       "player_id": "12907",
       "name": "Quentin Skinner",
       "position": "WR",
@@ -32734,7 +32937,7 @@
       "age": 28,
       "years_exp": 6,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 5
     },
     {
       "player_id": "12884",
@@ -33179,18 +33382,6 @@
       "years_exp": 2,
       "depth_chart_position": "RWR",
       "depth_chart_order": 6
-    },
-    {
-      "player_id": "12520",
-      "name": "Xavier Restrepo",
-      "position": "WR",
-      "team": "TEN",
-      "status": "Active",
-      "injury_status": null,
-      "age": 24,
-      "years_exp": 1,
-      "depth_chart_position": "SWR",
-      "depth_chart_order": 4
     },
     {
       "player_id": "11168",
@@ -40069,18 +40260,6 @@
       "depth_chart_order": null
     },
     {
-      "player_id": "13208",
-      "name": "Kyrese Rowan",
-      "position": "WR",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 25,
-      "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
       "player_id": "8595",
       "name": "Kyric McGowan",
       "position": "WR",
@@ -40866,7 +41045,7 @@
       "position": "WR",
       "team": null,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "age": 33,
       "years_exp": 11,
       "depth_chart_position": null,
@@ -44845,6 +45024,18 @@
       "depth_chart_order": 1
     },
     {
+      "player_id": "13630",
+      "name": "Evan Svoboda",
+      "position": "TE",
+      "team": "NO",
+      "status": "Active",
+      "injury_status": null,
+      "age": 23,
+      "years_exp": 0,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "7531",
       "name": "Feleipe Franks",
       "position": "TE",
@@ -45067,7 +45258,7 @@
       "team": "KC",
       "status": "Active",
       "injury_status": null,
-      "age": 23,
+      "age": 24,
       "years_exp": 1,
       "depth_chart_position": "TE",
       "depth_chart_order": 3
@@ -45622,7 +45813,7 @@
       "age": 23,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 6
+      "depth_chart_order": 7
     },
     {
       "player_id": "11433",
@@ -45898,7 +46089,7 @@
       "age": 28,
       "years_exp": 4,
       "depth_chart_position": "TE",
-      "depth_chart_order": null
+      "depth_chart_order": 4
     },
     {
       "player_id": "13827",
@@ -45921,8 +46112,8 @@
       "injury_status": "Out",
       "age": 28,
       "years_exp": 4,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "TE",
+      "depth_chart_order": 3
     },
     {
       "player_id": "5409",
@@ -47805,18 +47996,6 @@
       "injury_status": null,
       "age": 28,
       "years_exp": 5,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "13630",
-      "name": "Evan Svoboda",
-      "position": "TE",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 23,
-      "years_exp": 0,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
