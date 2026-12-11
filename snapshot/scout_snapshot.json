@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-11T03:55:18.573095Z",
+  "generated_at_utc": "2026-12-11T20:34:31.126955Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -70,6 +70,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1353413006104485888",
+    "shard": 620,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -200,25 +204,21 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
-    "last_message_id": "1436856464563003392",
-    "shard": 620,
-    "last_author_avatar": "578c6b253dd7b4bab45382e1af102204",
-    "last_author_display_name": "kelkins81",
-    "last_author_id": "1362238574824546304",
-    "last_author_is_bot": false,
+    "last_message_id": "1437210155073691648",
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
-    "draft_id": "1353413007752839168",
     "last_message_text_map": null,
-    "last_message_time": 1796935785956,
-    "last_pinned_message_id": "1436209655993876480",
+    "last_message_time": 1797020112345,
+    "last_pinned_message_id": "1437110611497459712",
+    "draft_id": "1353413007752839168",
     "last_read_id": null,
     "previous_league_id": null,
-    "group_id": null,
     "bracket_id": null,
     "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "roster_positions": [
@@ -294,12 +294,12 @@
           "injury_status": null
         },
         {
-          "player_id": "11635",
-          "name": "Ladd McConkey",
+          "player_id": "9487",
+          "name": "Parker Washington",
           "position": "WR",
-          "team": "LAC",
+          "team": "JAX",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13276",
@@ -326,10 +326,10 @@
           "injury_status": null
         },
         {
-          "player_id": "11628",
-          "name": "Marvin Harrison Jr.",
+          "player_id": "9754",
+          "name": "Quentin Johnston",
           "position": "WR",
-          "team": "HOU",
+          "team": "LAC",
           "status": "Active",
           "injury_status": null
         },
@@ -356,6 +356,14 @@
           "name": "Chris Rodriguez Jr.",
           "position": "RB",
           "team": "JAX",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "11628",
+          "name": "Marvin Harrison Jr.",
+          "position": "WR",
+          "team": "HOU",
           "status": "Active",
           "injury_status": null
         },
@@ -389,7 +397,7 @@
           "position": "WR",
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13417",
@@ -408,20 +416,12 @@
           "injury_status": null
         },
         {
-          "player_id": "421",
-          "name": "Matthew Stafford",
-          "position": "QB",
-          "team": "LAR",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "5022",
           "name": "Dallas Goedert",
           "position": "TE",
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "5859",
@@ -446,22 +446,6 @@
           "team": "PHI",
           "status": "Inactive",
           "injury_status": "IR"
-        },
-        {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": "Questionable"
-        },
-        {
-          "player_id": "9754",
-          "name": "Quentin Johnston",
-          "position": "WR",
-          "team": "LAC",
-          "status": "Active",
-          "injury_status": null
         }
       ],
       "taxi": [
@@ -522,14 +506,6 @@
           "name": "Marvin Harrison Jr.",
           "position": "WR",
           "team": "HOU",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "11635",
-          "name": "Ladd McConkey",
-          "position": "WR",
-          "team": "LAC",
           "status": "Active",
           "injury_status": null
         },
@@ -603,7 +579,7 @@
           "position": "WR",
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13324",
@@ -662,20 +638,12 @@
           "injury_status": null
         },
         {
-          "player_id": "421",
-          "name": "Matthew Stafford",
-          "position": "QB",
-          "team": "LAR",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "5022",
           "name": "Dallas Goedert",
           "position": "TE",
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "5859",
@@ -862,20 +830,20 @@
           "injury_status": null
         },
         {
-          "player_id": "11624",
-          "name": "Xavier Worthy",
-          "position": "WR",
-          "team": "KC",
+          "player_id": "11566",
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "team": "WAS",
           "status": "Active",
           "injury_status": null
         }
       ],
       "bench": [
         {
-          "player_id": "11566",
-          "name": "Jayden Daniels",
-          "position": "QB",
-          "team": "WAS",
+          "player_id": "11624",
+          "name": "Xavier Worthy",
+          "position": "WR",
+          "team": "KC",
           "status": "Active",
           "injury_status": null
         },
@@ -1901,7 +1869,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "12512",
@@ -1909,7 +1877,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12529",
@@ -2059,7 +2027,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "12512",
@@ -2067,7 +2035,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12524",
@@ -2400,6 +2368,14 @@
           "injury_status": null
         },
         {
+          "player_id": "11635",
+          "name": "Ladd McConkey",
+          "position": "WR",
+          "team": "LAC",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12492",
           "name": "Pat Bryant",
           "position": "WR",
@@ -2444,6 +2420,14 @@
           "name": "Samaje Perine",
           "position": "RB",
           "team": "CIN",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "421",
+          "name": "Matthew Stafford",
+          "position": "QB",
+          "team": "LAR",
           "status": "Active",
           "injury_status": null
         },
@@ -2550,6 +2534,14 @@
           "injury_status": null
         },
         {
+          "player_id": "11635",
+          "name": "Ladd McConkey",
+          "position": "WR",
+          "team": "LAC",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "11834",
           "name": "Devaughn Vele",
           "position": "WR",
@@ -2634,6 +2626,14 @@
           "name": "Samaje Perine",
           "position": "RB",
           "team": "CIN",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "421",
+          "name": "Matthew Stafford",
+          "position": "QB",
+          "team": "LAR",
           "status": "Active",
           "injury_status": null
         },
@@ -4371,7 +4371,7 @@
           "position": "RB",
           "team": "NO",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "IR"
         },
         {
           "player_id": "13293",
@@ -4427,7 +4427,7 @@
           "position": "WR",
           "team": "BAL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "9482",
@@ -4561,7 +4561,7 @@
           "position": "RB",
           "team": "NO",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "IR"
         },
         {
           "player_id": "13279",
@@ -4641,7 +4641,7 @@
           "position": "WR",
           "team": "BAL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "8112",
@@ -6453,10 +6453,10 @@
       "round": 1,
       "original_roster_id": 5,
       "original_team": "Brown St. Brown Samuel",
-      "current_roster_id": 5,
-      "current_team": "Brown St. Brown Samuel",
+      "current_roster_id": 1,
+      "current_team": "Jeantrification",
       "previous_roster_id": 5,
-      "is_traded": false
+      "is_traded": true
     },
     {
       "season": "2029",
@@ -6553,10 +6553,10 @@
       "round": 2,
       "original_roster_id": 5,
       "original_team": "Brown St. Brown Samuel",
-      "current_roster_id": 5,
-      "current_team": "Brown St. Brown Samuel",
+      "current_roster_id": 1,
+      "current_team": "Jeantrification",
       "previous_roster_id": 5,
-      "is_traded": false
+      "is_traded": true
     },
     {
       "season": "2029",
@@ -7023,6 +7023,13 @@
     {
       "round": 1,
       "season": "2029",
+      "roster_id": 5,
+      "owner_id": 1,
+      "previous_owner_id": 5
+    },
+    {
+      "round": 1,
+      "season": "2029",
       "roster_id": 6,
       "owner_id": 1,
       "previous_owner_id": 6
@@ -7040,6 +7047,13 @@
       "roster_id": 3,
       "owner_id": 3,
       "previous_owner_id": 7
+    },
+    {
+      "round": 2,
+      "season": "2029",
+      "roster_id": 5,
+      "owner_id": 1,
+      "previous_owner_id": 5
     },
     {
       "round": 2,
@@ -7078,6 +7092,87 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1437110281669988352",
+      "type": "trade",
+      "status": "complete",
+      "week": 14,
+      "created_utc": "2026-12-11T13:38:20.669000Z",
+      "teams": [
+        "Jeantrification",
+        "Brown St. Brown Samuel"
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "11635",
+            "name": "Ladd McConkey",
+            "position": "WR",
+            "team": "LAC",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 5,
+          "team": "Brown St. Brown Samuel"
+        },
+        {
+          "player": {
+            "player_id": "421",
+            "name": "Matthew Stafford",
+            "position": "QB",
+            "team": "LAR",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 5,
+          "team": "Brown St. Brown Samuel"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11635",
+            "name": "Ladd McConkey",
+            "position": "WR",
+            "team": "LAC",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 1,
+          "team": "Jeantrification"
+        },
+        {
+          "player": {
+            "player_id": "421",
+            "name": "Matthew Stafford",
+            "position": "QB",
+            "team": "LAR",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 1,
+          "team": "Jeantrification"
+        }
+      ],
+      "draft_picks": [
+        {
+          "season": "2029",
+          "round": 1,
+          "roster_id": 5,
+          "owner_id": 1,
+          "previous_owner_id": 5
+        },
+        {
+          "season": "2029",
+          "round": 2,
+          "roster_id": 5,
+          "owner_id": 1,
+          "previous_owner_id": 5
+        }
+      ],
+      "waiver_budget": [],
+      "waiver_bid": null
+    },
     {
       "transaction_id": "1436416902925651968",
       "type": "waiver",
@@ -9404,7 +9499,7 @@
             "position": "RB",
             "team": "NO",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "IR"
           },
           "roster_id": 9,
           "team": "Bower of London"
@@ -10715,7 +10810,7 @@
             "position": "WR",
             "team": "ATL",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": null
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -10753,7 +10848,7 @@
             "position": "WR",
             "team": "ATL",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": null
           },
           "roster_id": 7,
           "team": "Josh Cameron lover"
@@ -12418,7 +12513,7 @@
             "position": "RB",
             "team": "CLE",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           },
           "roster_id": 4,
           "team": "Mayek It Clap"
@@ -12480,7 +12575,7 @@
             "position": "RB",
             "team": "CLE",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           },
           "roster_id": 9,
           "team": "Bower of London"
@@ -12570,7 +12665,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 4,
           "team": "Mayek It Clap"
@@ -12584,7 +12679,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -12882,7 +12977,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -13049,7 +13144,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 4,
           "team": "Mayek It Clap"
@@ -13077,7 +13172,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 2,
           "team": "tony pollard he’s the man"
@@ -13105,7 +13200,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 7,
           "team": "Josh Cameron lover"
@@ -13390,7 +13485,7 @@
             "position": "WR",
             "team": "BAL",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 9,
           "team": "Bower of London"
@@ -13416,7 +13511,7 @@
             "position": "WR",
             "team": "BAL",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -14038,7 +14133,7 @@
             "position": "WR",
             "team": "BAL",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -14349,7 +14444,7 @@
             "position": "WR",
             "team": "BAL",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -15035,7 +15130,7 @@
             "position": "WR",
             "team": "BAL",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 2,
           "team": "tony pollard he’s the man"
@@ -15532,7 +15627,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 2,
           "team": "tony pollard he’s the man"
@@ -15712,7 +15807,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -17699,7 +17794,7 @@
             "position": "RB",
             "team": "CLE",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           }
         },
         {
@@ -19435,7 +19530,7 @@
             "position": "WR",
             "team": "ATL",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": null
           }
         },
         {
@@ -19967,7 +20062,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           }
         },
         {
@@ -20247,7 +20342,7 @@
             "position": "TE",
             "team": "PHI",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           }
         },
         {
@@ -20583,7 +20678,7 @@
             "position": "WR",
             "team": "BAL",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Doubtful"
           }
         },
         {
@@ -31106,7 +31201,7 @@
       "position": "WR",
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "age": 23,
       "years_exp": 1,
       "depth_chart_position": "RWR",
@@ -32090,7 +32185,7 @@
       "position": "WR",
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "age": 26,
       "years_exp": 4,
       "depth_chart_position": "RWR",
@@ -32697,18 +32792,6 @@
       "depth_chart_order": null
     },
     {
-      "player_id": "5938",
-      "name": "Lil'Jordan Humphrey",
-      "position": "WR",
-      "team": "DEN",
-      "status": "Active",
-      "injury_status": null,
-      "age": 28,
-      "years_exp": 7,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
       "player_id": "11520",
       "name": "Lucky Jackson",
       "position": "WR",
@@ -32738,7 +32821,7 @@
       "position": "WR",
       "team": "WAS",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": "SWR",
@@ -40665,6 +40748,18 @@
       "depth_chart_order": null
     },
     {
+      "player_id": "5938",
+      "name": "Lil'Jordan Humphrey",
+      "position": "WR",
+      "team": null,
+      "status": "Active",
+      "injury_status": null,
+      "age": 28,
+      "years_exp": 7,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "12077",
       "name": "Lincoln Victor",
       "position": "WR",
@@ -46418,7 +46513,7 @@
       "position": "TE",
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "age": 26,
       "years_exp": 5,
       "depth_chart_position": "TE",
@@ -46502,7 +46597,7 @@
       "position": "TE",
       "team": "IND",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "age": 27,
       "years_exp": 3,
       "depth_chart_position": "TE",
