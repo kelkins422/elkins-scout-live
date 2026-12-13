@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-13T02:24:16.608096Z",
+  "generated_at_utc": "2026-12-13T16:29:37.170535Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -70,6 +70,7 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1353413006104485888",
+    "last_message_id": "1437659349332811776",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -204,7 +205,6 @@
     "season_type": "regular",
     "shard": 620,
     "sport": "nfl",
-    "last_message_id": "1437659349332811776",
     "draft_id": "1353413007752839168",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
@@ -216,10 +216,6 @@
     "last_pinned_message_id": "1437110611497459712",
     "last_read_id": null,
     "previous_league_id": null,
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -246,6 +242,10 @@
       "BN",
       "BN"
     ],
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
@@ -334,12 +334,12 @@
           "injury_status": null
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
+          "player_id": "12472",
+          "name": "Raheim Sanders",
           "position": "RB",
-          "team": "JAX",
+          "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7523",
@@ -360,12 +360,12 @@
           "injury_status": null
         },
         {
-          "player_id": "12472",
-          "name": "Raheim Sanders",
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
           "position": "RB",
-          "team": "CLE",
+          "team": "JAX",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13285",
@@ -1501,6 +1501,14 @@
           "injury_status": null
         },
         {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active",
+          "injury_status": "Questionable"
+        },
+        {
           "player_id": "8408",
           "name": "Jordan Mason",
           "position": "RB",
@@ -1543,16 +1551,7 @@
           "injury_status": null
         }
       ],
-      "injured_reserve": [
-        {
-          "player_id": "8205",
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "team": "DET",
-          "status": "Active",
-          "injury_status": "Questionable"
-        }
-      ],
+      "injured_reserve": [],
       "all_players": [
         {
           "player_id": "10213",
