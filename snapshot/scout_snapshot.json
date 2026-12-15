@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-15T02:50:10.583588Z",
+  "generated_at_utc": "2026-12-15T22:47:08.352117Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -12,11 +12,14 @@
     "metadata": {
       "auto_continue": "on",
       "copy_from_league_id": "1312327423420825600",
-      "keeper_deadline": "0"
+      "keeper_deadline": "0",
+      "trophy_winner": "winner2",
+      "trophy_winner_background": "sparkle",
+      "trophy_winner_banner_text": "CHAMPION"
     },
     "settings": {
       "best_ball": 0,
-      "last_report": 13,
+      "last_report": 14,
       "waiver_budget": 150,
       "disable_adds": 0,
       "capacity_override": 0,
@@ -33,7 +36,7 @@
       "playoff_type": 1,
       "taxi_slots": 3,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 13,
+      "last_scored_leg": 14,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -62,14 +65,14 @@
       "trade_review_days": 2,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 14,
+      "leg": 15,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
       "daily_waivers_last_ran": 14
     },
     "avatar": null,
-    "league_id": "1353413006104485888",
     "company_id": null,
+    "league_id": "1353413006104485888",
     "shard": 620,
     "season": "2026",
     "season_type": "regular",
@@ -204,23 +207,21 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "last_message_id": "1438391700509691904",
-    "last_author_avatar": "d55d1f7075eda01948318de4af616075",
-    "last_author_display_name": "Nolan0921",
-    "last_author_id": "1218752951078637568",
+    "last_message_id": "1438696433065676800",
+    "last_author_avatar": "0386d3a727fa280267a0c477696b9f29",
+    "last_author_display_name": "brettstalvey2528",
+    "last_author_id": "474981049038794752",
     "last_author_is_bot": false,
     "last_message_attachment": null,
-    "draft_id": "1353413007752839168",
     "last_message_text_map": null,
-    "last_message_time": 1797301814729,
-    "last_pinned_message_id": "1437110611497459712",
+    "last_message_time": 1797374468632,
+    "last_pinned_message_id": "1438405199872933888",
     "last_read_id": null,
+    "draft_id": "1353413007752839168",
     "previous_league_id": null,
     "bracket_id": null,
     "bracket_overrides_id": null,
     "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -247,11 +248,13 @@
       "BN",
       "BN"
     ],
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "nfl_state": {
-    "week": 14,
-    "leg": 14,
+    "week": 15,
+    "leg": 15,
     "season": "2026",
     "season_type": "regular",
     "league_season": "2026",
@@ -347,7 +350,7 @@
           "position": "QB",
           "team": "JAX",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "bench": [
@@ -683,7 +686,7 @@
           "position": "QB",
           "team": "JAX",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8137",
@@ -743,13 +746,13 @@
         }
       ],
       "settings": {
-        "fpts": 2179,
-        "fpts_against": 1963,
-        "fpts_against_decimal": 80,
-        "fpts_decimal": 72,
-        "losses": 6,
-        "ppts": 2472,
-        "ppts_decimal": 10,
+        "fpts": 2302,
+        "fpts_against": 2166,
+        "fpts_against_decimal": 27,
+        "fpts_decimal": 89,
+        "losses": 7,
+        "ppts": 2626,
+        "ppts_decimal": 37,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
@@ -778,8 +781,8 @@
         "p_nick_9487": "Parkhim Washinghim",
         "p_nick_9493": "Rehab boy",
         "p_nick_9500": "Dogshit #2",
-        "record": "LWLWLWLLLWWWW",
-        "streak": "4W"
+        "record": "LWLWLWLLLWWWWL",
+        "streak": "1L"
       }
     },
     {
@@ -1263,13 +1266,13 @@
         }
       ],
       "settings": {
-        "fpts": 1770,
-        "fpts_against": 1979,
-        "fpts_against_decimal": 98,
-        "fpts_decimal": 63,
-        "losses": 8,
-        "ppts": 2163,
-        "ppts_decimal": 20,
+        "fpts": 1858,
+        "fpts_against": 2165,
+        "fpts_against_decimal": 68,
+        "fpts_decimal": 18,
+        "losses": 9,
+        "ppts": 2274,
+        "ppts_decimal": 31,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 110,
@@ -1279,7 +1282,7 @@
       "metadata": {
         "p_nick_12545": "ugly",
         "p_nick_13400": "brett shouldnt have dropped this guy",
-        "record": "WLWLLLWLWWLLL",
+        "record": "WLWLLLWLWWLLLL",
         "p_nick_11632": "cute",
         "p_nick_12482": "ass",
         "p_nick_8121": "where art thou",
@@ -1299,7 +1302,7 @@
         "p_nick_12496": "🐢🐢🐢🐢🐢",
         "p_nick_11610": "🤩 pookie",
         "p_nick_13602": "matty ice",
-        "streak": "3L",
+        "streak": "4L",
         "p_nick_11647": "ass",
         "p_nick_12507": "ass",
         "p_nick_3321": "tyfreak",
@@ -1763,22 +1766,22 @@
         }
       ],
       "settings": {
-        "fpts": 2011,
-        "fpts_against": 1860,
-        "fpts_against_decimal": 63,
-        "fpts_decimal": 8,
+        "fpts": 2196,
+        "fpts_against": 1948,
+        "fpts_against_decimal": 18,
+        "fpts_decimal": 78,
         "losses": 3,
-        "ppts": 2357,
-        "ppts_decimal": 4,
+        "ppts": 2594,
+        "ppts_decimal": 51,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 143,
         "waiver_position": 3,
-        "wins": 10
+        "wins": 11
       },
       "metadata": {
-        "record": "LLWLWWWWWWWWW",
-        "streak": "9W"
+        "record": "LLWLWWWWWWWWWW",
+        "streak": "10W"
       }
     },
     {
@@ -1789,10 +1792,10 @@
       "co_owners": [],
       "starters": [
         {
-          "player_id": "12524",
-          "name": "Shedeur Sanders",
+          "player_id": "3294",
+          "name": "Dak Prescott",
           "position": "QB",
-          "team": "CLE",
+          "team": "DAL",
           "status": "Active",
           "injury_status": null
         },
@@ -1845,12 +1848,12 @@
           "injury_status": null
         },
         {
-          "player_id": "10859",
-          "name": "Sam LaPorta",
-          "position": "TE",
-          "team": "DET",
-          "status": "Active",
-          "injury_status": null
+          "player_id": "2133",
+          "name": "Davante Adams",
+          "position": "WR",
+          "team": "LAR",
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "9997",
@@ -1870,6 +1873,14 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "10859",
+          "name": "Sam LaPorta",
+          "position": "TE",
+          "team": "DET",
+          "status": "Active",
+          "injury_status": null
+        },
         {
           "player_id": "11564",
           "name": "Drake Maye",
@@ -1911,18 +1922,18 @@
           "injury_status": "Out"
         },
         {
+          "player_id": "12524",
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12529",
           "name": "TreVeyon Henderson",
           "position": "RB",
           "team": "NE",
-          "status": "Inactive",
-          "injury_status": "IR"
-        },
-        {
-          "player_id": "2133",
-          "name": "Davante Adams",
-          "position": "WR",
-          "team": "LAR",
           "status": "Inactive",
           "injury_status": "IR"
         },
@@ -1933,14 +1944,6 @@
           "team": "CAR",
           "status": "Active",
           "injury_status": "Out"
-        },
-        {
-          "player_id": "3294",
-          "name": "Dak Prescott",
-          "position": "QB",
-          "team": "DAL",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "7567",
@@ -2246,13 +2249,13 @@
         }
       ],
       "settings": {
-        "fpts": 2071,
-        "fpts_against": 1864,
-        "fpts_against_decimal": 45,
-        "fpts_decimal": 98,
-        "losses": 5,
-        "ppts": 2472,
-        "ppts_decimal": 96,
+        "fpts": 2224,
+        "fpts_against": 2038,
+        "fpts_against_decimal": 77,
+        "fpts_decimal": 66,
+        "losses": 6,
+        "ppts": 2644,
+        "ppts_decimal": 44,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 13,
@@ -2289,8 +2292,8 @@
         "p_nick_9504": "i miss u💔",
         "p_nick_9753": "🏥♿️",
         "p_nick_9997": "Black Flash⚡️",
-        "record": "WLLWWLWWWWWLL",
-        "streak": "2L"
+        "record": "WLLWWLWWWWWLLL",
+        "streak": "3L"
       }
     },
     {
@@ -2349,20 +2352,20 @@
           "injury_status": null
         },
         {
-          "player_id": "11635",
-          "name": "Ladd McConkey",
-          "position": "WR",
-          "team": "LAC",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "3198",
           "name": "Derrick Henry",
           "position": "RB",
           "team": "BAL",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "6790",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI",
+          "status": "Active",
+          "injury_status": "Out"
         },
         {
           "player_id": "9224",
@@ -2373,15 +2376,23 @@
           "injury_status": null
         },
         {
+          "player_id": "421",
+          "name": "Matthew Stafford",
+          "position": "QB",
+          "team": "LAR",
+          "status": "Active",
+          "injury_status": null
+        }
+      ],
+      "bench": [
+        {
           "player_id": "11292",
           "name": "Tommy DeVito",
           "position": "QB",
           "team": "NE",
           "status": "Active",
           "injury_status": "Questionable"
-        }
-      ],
-      "bench": [
+        },
         {
           "player_id": "11629",
           "name": "Devontez Walker",
@@ -2389,6 +2400,14 @@
           "team": "BAL",
           "status": "Active",
           "injury_status": "Questionable"
+        },
+        {
+          "player_id": "11635",
+          "name": "Ladd McConkey",
+          "position": "WR",
+          "team": "LAC",
+          "status": "Active",
+          "injury_status": null
         },
         {
           "player_id": "11834",
@@ -2439,14 +2458,6 @@
           "injury_status": null
         },
         {
-          "player_id": "421",
-          "name": "Matthew Stafford",
-          "position": "QB",
-          "team": "LAR",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "5012",
           "name": "Mark Andrews",
           "position": "TE",
@@ -2469,14 +2480,6 @@
           "team": "BAL",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "6790",
-          "name": "D'Andre Swift",
-          "position": "RB",
-          "team": "CHI",
-          "status": "Active",
-          "injury_status": "Out"
         },
         {
           "player_id": "8110",
@@ -2742,13 +2745,13 @@
         }
       ],
       "settings": {
-        "fpts": 1967,
-        "fpts_against": 2035,
-        "fpts_against_decimal": 32,
-        "fpts_decimal": 23,
-        "losses": 7,
-        "ppts": 2240,
-        "ppts_decimal": 43,
+        "fpts": 2118,
+        "fpts_against": 2234,
+        "fpts_against_decimal": 70,
+        "fpts_decimal": 8,
+        "losses": 8,
+        "ppts": 2423,
+        "ppts_decimal": 81,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
@@ -2757,8 +2760,8 @@
       },
       "metadata": {
         "p_nick_5859": "Fuck this guy",
-        "record": "WWLLWWLLLLWLW",
-        "streak": "1W"
+        "record": "WWLLWWLLLLWLWL",
+        "streak": "1L"
       }
     },
     {
@@ -2825,18 +2828,18 @@
           "injury_status": null
         },
         {
-          "player_id": "4866",
-          "name": "Saquon Barkley",
+          "player_id": "7588",
+          "name": "Javonte Williams",
           "position": "RB",
-          "team": "PHI",
+          "team": "DAL",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
-          "player_id": "12469",
-          "name": "Dylan Sampson",
-          "position": "RB",
-          "team": "CLE",
+          "player_id": "8130",
+          "name": "Trey McBride",
+          "position": "TE",
+          "team": "ARI",
           "status": "Active",
           "injury_status": null
         },
@@ -2863,6 +2866,14 @@
           "name": "Jalen McMillan",
           "position": "WR",
           "team": "TB",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
           "status": "Active",
           "injury_status": null
         },
@@ -2899,6 +2910,14 @@
           "injury_status": null
         },
         {
+          "player_id": "4866",
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "team": "PHI",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "4993",
           "name": "Mike Gesicki",
           "position": "TE",
@@ -2927,22 +2946,6 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "7588",
-          "name": "Javonte Williams",
-          "position": "RB",
-          "team": "DAL",
-          "status": "Active",
-          "injury_status": "Questionable"
-        },
-        {
-          "player_id": "8130",
-          "name": "Trey McBride",
-          "position": "TE",
-          "team": "ARI",
           "status": "Active",
           "injury_status": null
         },
@@ -3226,18 +3229,18 @@
         }
       ],
       "settings": {
-        "fpts": 2182,
-        "fpts_against": 2022,
-        "fpts_against_decimal": 54,
-        "fpts_decimal": 61,
+        "fpts": 2385,
+        "fpts_against": 2145,
+        "fpts_against_decimal": 71,
+        "fpts_decimal": 8,
         "losses": 4,
-        "ppts": 2520,
-        "ppts_decimal": 8,
+        "ppts": 2747,
+        "ppts_decimal": 90,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 40,
         "waiver_position": 4,
-        "wins": 9
+        "wins": 10
       },
       "metadata": {
         "p_nick_10222": "5 📖",
@@ -3264,8 +3267,8 @@
         "p_nick_8131": "Marlbro Red",
         "p_nick_8138": "Josh Allens Cuck",
         "p_nick_9506": "Pl44sed",
-        "record": "WWLLWWWWWWLLW",
-        "streak": "1W"
+        "record": "WWLLWWWWWWLLWW",
+        "streak": "2W"
       }
     },
     {
@@ -3276,10 +3279,10 @@
       "co_owners": [],
       "starters": [
         {
-          "player_id": "11562",
-          "name": "Spencer Rattler",
+          "player_id": "4972",
+          "name": "Mason Rudolph",
           "position": "QB",
-          "team": "NO",
+          "team": "PIT",
           "status": "Active",
           "injury_status": null
         },
@@ -3308,10 +3311,10 @@
           "injury_status": null
         },
         {
-          "player_id": "8148",
-          "name": "Jameson Williams",
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
           "position": "WR",
-          "team": "DET",
+          "team": "TB",
           "status": "Active",
           "injury_status": null
         },
@@ -3340,10 +3343,10 @@
           "injury_status": null
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
           "position": "WR",
-          "team": "JAX",
+          "team": "ARI",
           "status": "Active",
           "injury_status": null
         },
@@ -3362,6 +3365,14 @@
           "name": "Xavier Hutchinson",
           "position": "WR",
           "team": "HOU",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "11562",
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "team": "NO",
           "status": "Active",
           "injury_status": null
         },
@@ -3446,18 +3457,10 @@
           "injury_status": null
         },
         {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
+          "player_id": "13394",
+          "name": "Josh Cameron",
           "position": "WR",
-          "team": "ARI",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "4972",
-          "name": "Mason Rudolph",
-          "position": "QB",
-          "team": "PIT",
+          "team": "JAX",
           "status": "Active",
           "injury_status": null
         },
@@ -3596,6 +3599,14 @@
           "injury_status": null
         },
         {
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "team": "TB",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12519",
           "name": "Luther Burden III",
           "position": "WR",
@@ -3700,14 +3711,6 @@
           "injury_status": null
         },
         {
-          "player_id": "8148",
-          "name": "Jameson Williams",
-          "position": "WR",
-          "team": "DET",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "9500",
           "name": "Josh Downs",
           "position": "WR",
@@ -3733,23 +3736,23 @@
         }
       ],
       "settings": {
-        "fpts": 1741,
-        "fpts_against": 1939,
-        "fpts_against_decimal": 71,
-        "fpts_decimal": 10,
+        "fpts": 1915,
+        "fpts_against": 2092,
+        "fpts_against_decimal": 39,
+        "fpts_decimal": 42,
         "losses": 9,
-        "ppts": 2244,
-        "ppts_decimal": 76,
+        "ppts": 2433,
+        "ppts_decimal": 78,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 148,
         "waiver_position": 5,
-        "wins": 4
+        "wins": 5
       },
       "metadata": {
         "p_nick_12519": "My sweet Pookie",
-        "record": "LWWLLLWWLLLLL",
-        "streak": "5L"
+        "record": "LWWLLLWWLLLLLW",
+        "streak": "1W"
       }
     },
     {
@@ -3792,14 +3795,6 @@
           "injury_status": null
         },
         {
-          "player_id": "12514",
-          "name": "Emeka Egbuka",
-          "position": "WR",
-          "team": "TB",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "10236",
           "name": "Dalton Kincaid",
           "position": "TE",
@@ -3952,6 +3947,14 @@
           "team": "WAS",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "8148",
+          "name": "Jameson Williams",
+          "position": "WR",
+          "team": "DET",
+          "status": "Active",
+          "injury_status": null
         }
       ],
       "taxi": [
@@ -4062,14 +4065,6 @@
           "team": "NYG",
           "status": "Inactive",
           "injury_status": "IR"
-        },
-        {
-          "player_id": "12514",
-          "name": "Emeka Egbuka",
-          "position": "WR",
-          "team": "TB",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "12547",
@@ -4200,6 +4195,14 @@
           "injury_status": null
         },
         {
+          "player_id": "8148",
+          "name": "Jameson Williams",
+          "position": "WR",
+          "team": "DET",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "8150",
           "name": "Kyren Williams",
           "position": "RB",
@@ -4217,13 +4220,13 @@
         }
       ],
       "settings": {
-        "fpts": 2051,
-        "fpts_against": 1942,
-        "fpts_against_decimal": 9,
-        "fpts_decimal": 97,
-        "losses": 4,
-        "ppts": 2452,
-        "ppts_decimal": 75,
+        "fpts": 2201,
+        "fpts_against": 2100,
+        "fpts_against_decimal": 6,
+        "fpts_decimal": 18,
+        "losses": 5,
+        "ppts": 2610,
+        "ppts_decimal": 6,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 134,
@@ -4231,8 +4234,8 @@
         "wins": 9
       },
       "metadata": {
-        "record": "WWWWWLLLWLWWW",
-        "streak": "3W"
+        "record": "WWWWWLLLWLWWWL",
+        "streak": "1L"
       }
     },
     {
@@ -4684,26 +4687,26 @@
         }
       ],
       "settings": {
-        "fpts": 1637,
-        "fpts_against": 1822,
-        "fpts_against_decimal": 22,
-        "fpts_decimal": 73,
+        "fpts": 1795,
+        "fpts_against": 1971,
+        "fpts_against_decimal": 43,
+        "fpts_decimal": 70,
         "losses": 8,
-        "ppts": 1915,
-        "ppts_decimal": 69,
+        "ppts": 2123,
+        "ppts_decimal": 86,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 26,
         "waiver_position": 8,
-        "wins": 5
+        "wins": 6
       },
       "metadata": {
         "allow_pn_inactive_starters": "on",
         "allow_pn_player_injury_status": "on",
         "allow_pn_scoring": "off",
-        "record": "LLWWLWLWLLLWL",
+        "record": "LLWWLWLWLLLWLW",
         "restrict_pn_scoring_starters_only": "on",
-        "streak": "1L"
+        "streak": "1W"
       }
     },
     {
@@ -5187,22 +5190,22 @@
         }
       ],
       "settings": {
-        "fpts": 1719,
-        "fpts_against": 1902,
-        "fpts_against_decimal": 98,
-        "fpts_decimal": 67,
+        "fpts": 1919,
+        "fpts_against": 2053,
+        "fpts_against_decimal": 83,
+        "fpts_decimal": 5,
         "losses": 11,
-        "ppts": 2064,
-        "ppts_decimal": 48,
+        "ppts": 2290,
+        "ppts_decimal": 99,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
         "waiver_position": 6,
-        "wins": 2
+        "wins": 3
       },
       "metadata": {
-        "record": "LLLWLLLLLLLWL",
-        "streak": "1L"
+        "record": "LLLWLLLLLLLWLW",
+        "streak": "1W"
       }
     }
   ],
@@ -7091,6 +7094,72 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1438404979013459968",
+      "type": "trade",
+      "status": "complete",
+      "week": 14,
+      "created_utc": "2026-12-15T03:23:00.570000Z",
+      "teams": [
+        "Josh Cameron lover",
+        "ealvarezz"
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "12514",
+            "name": "Emeka Egbuka",
+            "position": "WR",
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 7,
+          "team": "Josh Cameron lover"
+        },
+        {
+          "player": {
+            "player_id": "8148",
+            "name": "Jameson Williams",
+            "position": "WR",
+            "team": "DET",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 8,
+          "team": "ealvarezz"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "8148",
+            "name": "Jameson Williams",
+            "position": "WR",
+            "team": "DET",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 7,
+          "team": "Josh Cameron lover"
+        },
+        {
+          "player": {
+            "player_id": "12514",
+            "name": "Emeka Egbuka",
+            "position": "WR",
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 8,
+          "team": "ealvarezz"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": null
+    },
     {
       "transaction_id": "1437894653809549312",
       "type": "free_agent",
@@ -17834,7 +17903,7 @@
             "position": "QB",
             "team": "JAX",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -21145,11 +21214,11 @@
     }
   ],
   "free_agent_summary": {
-    "total": 2536,
+    "total": 2537,
     "by_position": {
       "QB": 290,
       "RB": 558,
-      "WR": 1141,
+      "WR": 1142,
       "TE": 547
     },
     "note": "Unrostered QB/RB/WR/TE players from Sleeper's current NFL player database."
@@ -21213,7 +21282,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "QB",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "138",
@@ -25113,7 +25182,7 @@
       "age": 25,
       "years_exp": 0,
       "depth_chart_position": "RB",
-      "depth_chart_order": 9
+      "depth_chart_order": 3
     },
     {
       "player_id": "8123",
@@ -25245,7 +25314,7 @@
       "age": 26,
       "years_exp": 3,
       "depth_chart_position": "RB",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "3868",
@@ -25533,7 +25602,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 6
+      "depth_chart_order": 7
     },
     {
       "player_id": "12969",
@@ -25641,7 +25710,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "RB",
-      "depth_chart_order": 7
+      "depth_chart_order": 6
     },
     {
       "player_id": "12897",
@@ -31449,7 +31518,7 @@
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": null,
-      "depth_chart_order": 8
+      "depth_chart_order": 6
     },
     {
       "player_id": "6427",
@@ -31472,8 +31541,8 @@
       "injury_status": null,
       "age": 28,
       "years_exp": 5,
-      "depth_chart_position": "SWR",
-      "depth_chart_order": 5
+      "depth_chart_position": null,
+      "depth_chart_order": null
     },
     {
       "player_id": "13533",
@@ -31750,6 +31819,18 @@
       "years_exp": 3,
       "depth_chart_position": "LWR",
       "depth_chart_order": 6
+    },
+    {
+      "player_id": "5113",
+      "name": "Cedrick Wilson Jr.",
+      "position": "WR",
+      "team": "DET",
+      "status": "Active",
+      "injury_status": null,
+      "age": 31,
+      "years_exp": 8,
+      "depth_chart_position": null,
+      "depth_chart_order": null
     },
     {
       "player_id": "12908",
@@ -32157,7 +32238,7 @@
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 6
     },
     {
       "player_id": "11474",
@@ -32290,18 +32371,6 @@
       "years_exp": 7,
       "depth_chart_position": null,
       "depth_chart_order": 7
-    },
-    {
-      "player_id": "7559",
-      "name": "Ihmir Smith-Marsette",
-      "position": "WR",
-      "team": "BAL",
-      "status": "Active",
-      "injury_status": null,
-      "age": 27,
-      "years_exp": 5,
-      "depth_chart_position": null,
-      "depth_chart_order": null
     },
     {
       "player_id": "8861",
@@ -32640,6 +32709,18 @@
       "depth_chart_order": null
     },
     {
+      "player_id": "11311",
+      "name": "Jason Brownlee",
+      "position": "WR",
+      "team": "LV",
+      "status": "Active",
+      "injury_status": null,
+      "age": 27,
+      "years_exp": 3,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "12641",
       "name": "Jaylin Lane",
       "position": "WR",
@@ -32841,7 +32922,7 @@
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 7
+      "depth_chart_order": 6
     },
     {
       "player_id": "5374",
@@ -33189,7 +33270,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 10
+      "depth_chart_order": 7
     },
     {
       "player_id": "5086",
@@ -33696,6 +33777,18 @@
       "depth_chart_order": 3
     },
     {
+      "player_id": "12860",
+      "name": "Theo Wease Jr.",
+      "position": "WR",
+      "team": "LAC",
+      "status": "Active",
+      "injury_status": null,
+      "age": 25,
+      "years_exp": 1,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "6465",
       "name": "Thomas Ives",
       "position": "WR",
@@ -33729,7 +33822,7 @@
       "age": 33,
       "years_exp": 9,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 5
     },
     {
       "player_id": "6588",
@@ -37932,6 +38025,18 @@
       "depth_chart_order": null
     },
     {
+      "player_id": "7559",
+      "name": "Ihmir Smith-Marsette",
+      "position": "WR",
+      "team": null,
+      "status": "Active",
+      "injury_status": null,
+      "age": 27,
+      "years_exp": 5,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "6626",
       "name": "Isaac Zico",
       "position": "WR",
@@ -38744,18 +38849,6 @@
       "injury_status": null,
       "age": 33,
       "years_exp": 10,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "11311",
-      "name": "Jason Brownlee",
-      "position": "WR",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 27,
-      "years_exp": 3,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
@@ -44028,18 +44121,6 @@
       "depth_chart_order": null
     },
     {
-      "player_id": "12860",
-      "name": "Theo Wease Jr.",
-      "position": "WR",
-      "team": null,
-      "status": "Active",
-      "injury_status": "Questionable",
-      "age": 25,
-      "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
       "player_id": "8437",
       "name": "Thomas Hennigan",
       "position": "WR",
@@ -45105,7 +45186,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "11201",
@@ -45389,7 +45470,7 @@
       "position": "TE",
       "team": "LAR",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": null,
@@ -45676,12 +45757,12 @@
       "name": "Gavin Bartholomew",
       "position": "TE",
       "team": "MIN",
-      "status": "Active",
-      "injury_status": "Out",
+      "status": "Inactive",
+      "injury_status": "IR",
       "age": 23,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 2
+      "depth_chart_order": 5
     },
     {
       "player_id": "8177",
@@ -46029,7 +46110,7 @@
       "age": 31,
       "years_exp": 9,
       "depth_chart_position": "TE",
-      "depth_chart_order": 2
+      "depth_chart_order": 1
     },
     {
       "player_id": "13273",
@@ -46053,7 +46134,7 @@
       "age": 29,
       "years_exp": 7,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "10212",
@@ -46293,7 +46374,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "13307",
@@ -46342,6 +46423,18 @@
       "years_exp": 0,
       "depth_chart_position": "TE",
       "depth_chart_order": 3
+    },
+    {
+      "player_id": "12154",
+      "name": "Messiah Swinson",
+      "position": "TE",
+      "team": "CAR",
+      "status": "Active",
+      "injury_status": null,
+      "age": 26,
+      "years_exp": 2,
+      "depth_chart_position": null,
+      "depth_chart_order": null
     },
     {
       "player_id": "13431",
@@ -46660,8 +46753,8 @@
       "name": "Stephen Carlson",
       "position": "TE",
       "team": "CHI",
-      "status": "Active",
-      "injury_status": "Out",
+      "status": "Inactive",
+      "injury_status": "IR",
       "age": 30,
       "years_exp": 7,
       "depth_chart_position": "TE",
@@ -46930,6 +47023,18 @@
       "years_exp": 13,
       "depth_chart_position": "TE",
       "depth_chart_order": 1
+    },
+    {
+      "player_id": "13110",
+      "name": "Zach Horton",
+      "position": "TE",
+      "team": "LAR",
+      "status": "Active",
+      "injury_status": null,
+      "age": 24,
+      "years_exp": 1,
+      "depth_chart_position": null,
+      "depth_chart_order": null
     },
     {
       "player_id": "8799",
@@ -49577,7 +49682,7 @@
       "position": "TE",
       "team": null,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "age": 22,
       "years_exp": 0,
       "depth_chart_position": null,
@@ -50226,18 +50331,6 @@
       "team": null,
       "status": "Active",
       "injury_status": "Questionable",
-      "age": 26,
-      "years_exp": 2,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "12154",
-      "name": "Messiah Swinson",
-      "position": "TE",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
       "age": 26,
       "years_exp": 2,
       "depth_chart_position": null,
@@ -51559,18 +51652,6 @@
       "status": "Active",
       "injury_status": null,
       "age": 24,
-      "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "13110",
-      "name": "Zach Horton",
-      "position": "TE",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 23,
       "years_exp": 1,
       "depth_chart_position": null,
       "depth_chart_order": null
