@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-16T10:06:36.515494Z",
+  "generated_at_utc": "2026-12-16T19:55:44.201492Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -13,6 +13,9 @@
       "auto_continue": "on",
       "copy_from_league_id": "1312327423420825600",
       "keeper_deadline": "0",
+      "trophy_loser": "loser2",
+      "trophy_loser_background": "fly",
+      "trophy_loser_banner_text": "TOILET BOWL",
       "trophy_winner": "winner2",
       "trophy_winner_background": "sparkle",
       "trophy_winner_banner_text": "CHAMPION"
@@ -205,25 +208,20 @@
     },
     "season": "2026",
     "season_type": "regular",
-    "sport": "nfl",
-    "last_message_id": "1438774845214068736",
     "shard": 620,
-    "last_author_avatar": "484bdce177721551758a27e423ab4652",
-    "last_author_display_name": "ealvarezz",
-    "last_author_id": "871280621559926784",
+    "sport": "nfl",
+    "last_message_id": "1438920479678140416",
+    "last_author_avatar": "0386d3a727fa280267a0c477696b9f29",
+    "last_author_display_name": "brettstalvey2528",
+    "last_author_id": "474981049038794752",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797393163544,
+    "last_message_time": 1797427885508,
     "last_pinned_message_id": "1438405199872933888",
-    "last_read_id": null,
     "draft_id": "1353413007752839168",
+    "last_read_id": null,
     "previous_league_id": null,
-    "group_id": null,
-    "bracket_id": 1438824514732457984,
-    "bracket_overrides_id": null,
-    "loser_bracket_id": 1438824514736652288,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -250,6 +248,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438824514732457984,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438824514736652288,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "nfl_state": {
@@ -1903,7 +1906,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Doubtful"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12512",
@@ -2061,7 +2064,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Doubtful"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12512",
@@ -3776,7 +3779,7 @@
           "position": "RB",
           "team": "TB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13345",
@@ -4032,7 +4035,7 @@
           "position": "RB",
           "team": "TB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11603",
@@ -4762,7 +4765,7 @@
           "position": "TE",
           "team": "MIN",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8155",
@@ -5122,7 +5125,7 @@
           "position": "TE",
           "team": "MIN",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6806",
@@ -7978,7 +7981,7 @@
             "position": "WR",
             "team": "TB",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": null
           },
           "roster_id": 4,
           "team": "Mayek It Clap"
@@ -10120,7 +10123,7 @@
             "player_id": "12457",
             "name": "Jaydon Blue",
             "position": "RB",
-            "team": null,
+            "team": "NO",
             "status": "Active",
             "injury_status": null
           },
@@ -11112,7 +11115,7 @@
             "player_id": "12457",
             "name": "Jaydon Blue",
             "position": "RB",
-            "team": null,
+            "team": "NO",
             "status": "Active",
             "injury_status": null
           },
@@ -13108,7 +13111,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Doubtful"
+            "injury_status": "Questionable"
           },
           "roster_id": 4,
           "team": "Mayek It Clap"
@@ -13122,7 +13125,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Doubtful"
+            "injury_status": "Questionable"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -13420,7 +13423,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Doubtful"
+            "injury_status": "Questionable"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -13587,7 +13590,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Doubtful"
+            "injury_status": "Questionable"
           },
           "roster_id": 4,
           "team": "Mayek It Clap"
@@ -13615,7 +13618,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Doubtful"
+            "injury_status": "Questionable"
           },
           "roster_id": 2,
           "team": "tony pollard he’s the man"
@@ -13643,7 +13646,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Doubtful"
+            "injury_status": "Questionable"
           },
           "roster_id": 7,
           "team": "Josh Cameron lover"
@@ -15037,7 +15040,7 @@
             "player_id": "12457",
             "name": "Jaydon Blue",
             "position": "RB",
-            "team": null,
+            "team": "NO",
             "status": "Active",
             "injury_status": null
           },
@@ -16070,7 +16073,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Doubtful"
+            "injury_status": "Questionable"
           },
           "roster_id": 2,
           "team": "tony pollard he’s the man"
@@ -16250,7 +16253,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Doubtful"
+            "injury_status": "Questionable"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -18209,7 +18212,7 @@
             "position": "RB",
             "team": "TB",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -19455,7 +19458,7 @@
             "position": "WR",
             "team": "TB",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": null
           }
         },
         {
@@ -19959,7 +19962,7 @@
             "position": "TE",
             "team": "MIN",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -20419,7 +20422,7 @@
             "player_id": "12457",
             "name": "Jaydon Blue",
             "position": "RB",
-            "team": null,
+            "team": "NO",
             "status": "Active",
             "injury_status": null
           }
@@ -20505,7 +20508,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Doubtful"
+            "injury_status": "Questionable"
           }
         },
         {
@@ -21300,8 +21303,8 @@
     "by_position": {
       "QB": 290,
       "RB": 559,
-      "WR": 1142,
-      "TE": 546
+      "WR": 1141,
+      "TE": 547
     },
     "note": "Unrostered QB/RB/WR/TE players from Sleeper's current NFL player database."
   },
@@ -21364,7 +21367,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "QB",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "138",
@@ -24928,7 +24931,7 @@
       "age": 27,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4
+      "depth_chart_order": 6
     },
     {
       "player_id": "8423",
@@ -24940,7 +24943,7 @@
       "age": 29,
       "years_exp": 4,
       "depth_chart_position": "RB",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "13277",
@@ -24952,7 +24955,7 @@
       "age": 22,
       "years_exp": 0,
       "depth_chart_position": "RB",
-      "depth_chart_order": 6
+      "depth_chart_order": 7
     },
     {
       "player_id": "11186",
@@ -25083,18 +25086,6 @@
       "injury_status": null,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "4718",
-      "name": "Dare Ogunbowale",
-      "position": "RB",
-      "team": "HOU",
-      "status": "Active",
-      "injury_status": null,
-      "age": 32,
-      "years_exp": 9,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
@@ -25268,7 +25259,7 @@
     },
     {
       "player_id": "13603",
-      "name": "Gregory Desrosiers Jr.",
+      "name": "Gregory Desrosiers",
       "position": "RB",
       "team": "LAC",
       "status": "Active",
@@ -25435,18 +25426,6 @@
       "depth_chart_order": 3
     },
     {
-      "player_id": "7537",
-      "name": "Jaret Patterson",
-      "position": "RB",
-      "team": "DEN",
-      "status": "Active",
-      "injury_status": null,
-      "age": 26,
-      "years_exp": 5,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
       "player_id": "8194",
       "name": "Jashaun Corbin",
       "position": "RB",
@@ -25481,6 +25460,18 @@
       "years_exp": 0,
       "depth_chart_position": "RB",
       "depth_chart_order": 3
+    },
+    {
+      "player_id": "12457",
+      "name": "Jaydon Blue",
+      "position": "RB",
+      "team": "NO",
+      "status": "Active",
+      "injury_status": null,
+      "age": 22,
+      "years_exp": 1,
+      "depth_chart_position": null,
+      "depth_chart_order": null
     },
     {
       "player_id": "11643",
@@ -25563,6 +25554,18 @@
       "injury_status": null,
       "age": 25,
       "years_exp": 1,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
+      "player_id": "13923",
+      "name": "Joshua Pitsenberger",
+      "position": "RB",
+      "team": "HOU",
+      "status": "Active",
+      "injury_status": null,
+      "age": 23,
+      "years_exp": 0,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
@@ -25792,7 +25795,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "RB",
-      "depth_chart_order": 6
+      "depth_chart_order": 7
     },
     {
       "player_id": "12897",
@@ -25828,7 +25831,7 @@
       "age": 25,
       "years_exp": 0,
       "depth_chart_position": "RB",
-      "depth_chart_order": 5
+      "depth_chart_order": 7
     },
     {
       "player_id": "11384",
@@ -25851,18 +25854,6 @@
       "injury_status": null,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "8116",
-      "name": "Pierre Strong Jr.",
-      "position": "RB",
-      "team": "GB",
-      "status": "Active",
-      "injury_status": null,
-      "age": 28,
-      "years_exp": 4,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
@@ -26200,7 +26191,7 @@
       "age": 27,
       "years_exp": 3,
       "depth_chart_position": "RB",
-      "depth_chart_order": 6
+      "depth_chart_order": 7
     },
     {
       "player_id": "8122",
@@ -27195,6 +27186,18 @@
       "injury_status": null,
       "age": 22,
       "years_exp": 1,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
+      "player_id": "4718",
+      "name": "Dare Ogunbowale",
+      "position": "RB",
+      "team": null,
+      "status": "Active",
+      "injury_status": null,
+      "age": 32,
+      "years_exp": 9,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
@@ -28375,6 +28378,18 @@
       "depth_chart_order": null
     },
     {
+      "player_id": "7537",
+      "name": "Jaret Patterson",
+      "position": "RB",
+      "team": null,
+      "status": "Active",
+      "injury_status": null,
+      "age": 26,
+      "years_exp": 5,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "11569",
       "name": "Jarquez Hunter",
       "position": "RB",
@@ -28479,18 +28494,6 @@
       "injury_status": null,
       "age": 28,
       "years_exp": 7,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "12457",
-      "name": "Jaydon Blue",
-      "position": "RB",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 22,
-      "years_exp": 1,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
@@ -28827,18 +28830,6 @@
       "injury_status": null,
       "age": 27,
       "years_exp": 5,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "13923",
-      "name": "Joshua Pitsenberger",
-      "position": "RB",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 23,
-      "years_exp": 0,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
@@ -30117,6 +30108,18 @@
     {
       "player_id": "5170",
       "name": "Phillip Lindsay",
+      "position": "RB",
+      "team": null,
+      "status": "Active",
+      "injury_status": null,
+      "age": 28,
+      "years_exp": 4,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
+      "player_id": "8116",
+      "name": "Pierre Strong Jr.",
       "position": "RB",
       "team": null,
       "status": "Active",
@@ -31612,7 +31615,7 @@
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": null,
-      "depth_chart_order": 6
+      "depth_chart_order": 8
     },
     {
       "player_id": "6427",
@@ -31968,7 +31971,7 @@
       "position": "WR",
       "team": "TB",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "age": 30,
       "years_exp": 9,
       "depth_chart_position": "SWR",
@@ -32284,7 +32287,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 7
     },
     {
       "player_id": "12946",
@@ -32791,18 +32794,6 @@
       "depth_chart_order": null
     },
     {
-      "player_id": "11056",
-      "name": "Jared Wayne",
-      "position": "WR",
-      "team": "MIA",
-      "status": "Active",
-      "injury_status": "Questionable",
-      "age": 26,
-      "years_exp": 3,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
       "player_id": "11311",
       "name": "Jason Brownlee",
       "position": "WR",
@@ -32920,7 +32911,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": null,
-      "depth_chart_order": 7
+      "depth_chart_order": 8
     },
     {
       "player_id": "10225",
@@ -33016,7 +33007,7 @@
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 7
     },
     {
       "player_id": "5374",
@@ -33160,7 +33151,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": null,
-      "depth_chart_order": 9
+      "depth_chart_order": 10
     },
     {
       "player_id": "8200",
@@ -33331,18 +33322,6 @@
       "depth_chart_order": 5
     },
     {
-      "player_id": "14058",
-      "name": "Malick Meiga",
-      "position": "WR",
-      "team": "MIA",
-      "status": "Active",
-      "injury_status": null,
-      "age": 25,
-      "years_exp": 0,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
       "player_id": "13329",
       "name": "Malik Benson",
       "position": "WR",
@@ -33352,7 +33331,19 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 7
+      "depth_chart_order": 8
+    },
+    {
+      "player_id": "11210",
+      "name": "Malik Heath",
+      "position": "WR",
+      "team": "WAS",
+      "status": "Active",
+      "injury_status": null,
+      "age": 26,
+      "years_exp": 3,
+      "depth_chart_position": null,
+      "depth_chart_order": null
     },
     {
       "player_id": "13825",
@@ -33364,7 +33355,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 7
+      "depth_chart_order": 10
     },
     {
       "player_id": "5086",
@@ -33460,7 +33451,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": null,
-      "depth_chart_order": 7
+      "depth_chart_order": 10
     },
     {
       "player_id": "6819",
@@ -33520,7 +33511,7 @@
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 9
     },
     {
       "player_id": "3050",
@@ -33641,18 +33632,6 @@
       "years_exp": 11,
       "depth_chart_position": null,
       "depth_chart_order": null
-    },
-    {
-      "player_id": "12267",
-      "name": "Qadir Ismail",
-      "position": "WR",
-      "team": "CHI",
-      "status": "Active",
-      "injury_status": null,
-      "age": 26,
-      "years_exp": 2,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 5
     },
     {
       "player_id": "12907",
@@ -33916,7 +33895,7 @@
       "age": 33,
       "years_exp": 9,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "6588",
@@ -33928,7 +33907,7 @@
       "age": 30,
       "years_exp": 7,
       "depth_chart_position": null,
-      "depth_chart_order": 6
+      "depth_chart_order": 7
     },
     {
       "player_id": "12497",
@@ -38911,6 +38890,18 @@
       "depth_chart_order": null
     },
     {
+      "player_id": "11056",
+      "name": "Jared Wayne",
+      "position": "WR",
+      "team": null,
+      "status": "Active",
+      "injury_status": "Questionable",
+      "age": 26,
+      "years_exp": 3,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "1215",
       "name": "Jarius Wright",
       "position": "WR",
@@ -41383,6 +41374,18 @@
       "depth_chart_order": null
     },
     {
+      "player_id": "14058",
+      "name": "Malick Meiga",
+      "position": "WR",
+      "team": null,
+      "status": "Active",
+      "injury_status": null,
+      "age": 25,
+      "years_exp": 0,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "10860",
       "name": "Malik Cunningham",
       "position": "WR",
@@ -41415,18 +41418,6 @@
       "injury_status": null,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "11210",
-      "name": "Malik Heath",
-      "position": "WR",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 26,
-      "years_exp": 3,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
@@ -45568,7 +45559,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "TE",
-      "depth_chart_order": 7
+      "depth_chart_order": 8
     },
     {
       "player_id": "8225",
@@ -45856,7 +45847,7 @@
       "age": 23,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "8177",
@@ -45892,7 +45883,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "TE",
-      "depth_chart_order": 7
+      "depth_chart_order": 8
     },
     {
       "player_id": "12389",
@@ -46096,7 +46087,7 @@
       "age": 22,
       "years_exp": 0,
       "depth_chart_position": "TE",
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "8219",
@@ -46205,6 +46196,18 @@
       "years_exp": 0,
       "depth_chart_position": "TE",
       "depth_chart_order": 3
+    },
+    {
+      "player_id": "13312",
+      "name": "Josh Kattus",
+      "position": "TE",
+      "team": "MIN",
+      "status": "Active",
+      "injury_status": null,
+      "age": 22,
+      "years_exp": 0,
+      "depth_chart_position": null,
+      "depth_chart_order": null
     },
     {
       "player_id": "5973",
@@ -46370,6 +46373,18 @@
       "status": "Active",
       "injury_status": null,
       "age": 24,
+      "years_exp": 0,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
+      "player_id": "13357",
+      "name": "Lance Mason",
+      "position": "TE",
+      "team": "NE",
+      "status": "Active",
+      "injury_status": null,
+      "age": null,
       "years_exp": 0,
       "depth_chart_position": null,
       "depth_chart_order": null
@@ -46743,6 +46758,18 @@
       "injury_status": "IR",
       "age": 27,
       "years_exp": 3,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 5
+    },
+    {
+      "player_id": "12267",
+      "name": "Qadir Ismail",
+      "position": "TE",
+      "team": "CHI",
+      "status": "Active",
+      "injury_status": null,
+      "age": 26,
+      "years_exp": 2,
       "depth_chart_position": "TE",
       "depth_chart_order": 5
     },
@@ -49759,18 +49786,6 @@
       "depth_chart_order": null
     },
     {
-      "player_id": "13312",
-      "name": "Josh Kattus",
-      "position": "TE",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 22,
-      "years_exp": 0,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
       "player_id": "12300",
       "name": "Joshua Lingenfelter",
       "position": "TE",
@@ -50043,18 +50058,6 @@
       "injury_status": null,
       "age": 33,
       "years_exp": 11,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "13357",
-      "name": "Lance Mason",
-      "position": "TE",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": null,
-      "years_exp": 0,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
