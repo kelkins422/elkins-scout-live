@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-17T14:38:46.992762Z",
+  "generated_at_utc": "2026-12-17T19:23:02.299431Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -1824,7 +1824,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7569",
@@ -2208,7 +2208,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8188",
@@ -18940,7 +18940,7 @@
             "position": "WR",
             "team": "GB",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -25858,6 +25858,18 @@
       "depth_chart_order": null
     },
     {
+      "player_id": "8116",
+      "name": "Pierre Strong Jr.",
+      "position": "RB",
+      "team": "PIT",
+      "status": "Active",
+      "injury_status": null,
+      "age": 28,
+      "years_exp": 4,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "11570",
       "name": "Rasheen Ali",
       "position": "RB",
@@ -30108,18 +30120,6 @@
     {
       "player_id": "5170",
       "name": "Phillip Lindsay",
-      "position": "RB",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 28,
-      "years_exp": 4,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "8116",
-      "name": "Pierre Strong Jr.",
       "position": "RB",
       "team": null,
       "status": "Active",
@@ -46311,7 +46311,7 @@
       "position": "TE",
       "team": "BUF",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "TE",
