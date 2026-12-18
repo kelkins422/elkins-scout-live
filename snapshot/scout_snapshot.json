@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-18T08:19:00.162911Z",
+  "generated_at_utc": "2026-12-18T15:13:44.236996Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -76,10 +76,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1353413006104485888",
-    "shard": 620,
-    "season": "2026",
-    "season_type": "regular",
     "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 620,
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -210,21 +210,23 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "last_message_id": "1439498468262432768",
-    "last_author_avatar": "484bdce177721551758a27e423ab4652",
-    "last_author_display_name": "ealvarezz",
-    "last_author_id": "871280621559926784",
-    "last_author_is_bot": false,
+    "last_message_id": "1439588153877893120",
+    "draft_id": "1353413007752839168",
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797565688723,
+    "last_message_time": 1797587071441,
     "last_pinned_message_id": "1438405199872933888",
     "last_read_id": null,
-    "draft_id": "1353413007752839168",
     "previous_league_id": null,
     "bracket_id": 1438824514732457984,
     "bracket_overrides_id": null,
     "group_id": null,
+    "loser_bracket_id": 1438824514736652288,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -251,8 +253,6 @@
       "BN",
       "BN"
     ],
-    "loser_bracket_id": 1438824514736652288,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "nfl_state": {
@@ -1006,14 +1006,6 @@
           "team": "CIN",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "13402",
-          "name": "Skyler Bell",
-          "position": "WR",
-          "team": "BUF",
-          "status": "Active",
-          "injury_status": null
         }
       ],
       "injured_reserve": [
@@ -1136,14 +1128,6 @@
           "name": "Reggie Virgil",
           "position": "WR",
           "team": "ARI",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "13402",
-          "name": "Skyler Bell",
-          "position": "WR",
-          "team": "BUF",
           "status": "Active",
           "injury_status": null
         },
@@ -7097,6 +7081,34 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1439588153760423936",
+      "type": "free_agent",
+      "status": "complete",
+      "week": 15,
+      "created_utc": "2026-12-18T09:44:31.412000Z",
+      "teams": [
+        "tony pollard he’s the man"
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "13402",
+            "name": "Skyler Bell",
+            "position": "WR",
+            "team": "BUF",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 2,
+          "team": "tony pollard he’s the man"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": null
+    },
     {
       "transaction_id": "1439410443226476544",
       "type": "waiver",
@@ -21422,11 +21434,11 @@
     }
   ],
   "free_agent_summary": {
-    "total": 2537,
+    "total": 2538,
     "by_position": {
       "QB": 291,
       "RB": 558,
-      "WR": 1141,
+      "WR": 1142,
       "TE": 547
     },
     "note": "Unrostered QB/RB/WR/TE players from Sleeper's current NFL player database."
@@ -33406,7 +33418,7 @@
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 8
+      "depth_chart_order": 5
     },
     {
       "player_id": "11650",
@@ -33887,6 +33899,18 @@
       "years_exp": 5,
       "depth_chart_position": "SWR",
       "depth_chart_order": 3
+    },
+    {
+      "player_id": "13402",
+      "name": "Skyler Bell",
+      "position": "WR",
+      "team": "BUF",
+      "status": "Active",
+      "injury_status": null,
+      "age": 24,
+      "years_exp": 0,
+      "depth_chart_position": "SWR",
+      "depth_chart_order": 6
     },
     {
       "player_id": "8168",
@@ -46678,7 +46702,7 @@
       "age": 23,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "4054",
