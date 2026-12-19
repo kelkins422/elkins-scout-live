@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-19T08:29:18.382910Z",
+  "generated_at_utc": "2026-12-19T18:52:19.149665Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -978,8 +978,8 @@
           "name": "Malik Willis",
           "position": "QB",
           "team": "MIA",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "status": "Active",
+          "injury_status": null
         },
         {
           "player_id": "9511",
@@ -1200,8 +1200,8 @@
           "name": "Malik Willis",
           "position": "QB",
           "team": "MIA",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "status": "Active",
+          "injury_status": null
         },
         {
           "player_id": "8172",
@@ -3266,10 +3266,10 @@
       "co_owners": [],
       "starters": [
         {
-          "player_id": "4972",
-          "name": "Mason Rudolph",
+          "player_id": "11562",
+          "name": "Spencer Rattler",
           "position": "QB",
-          "team": "PIT",
+          "team": "NO",
           "status": "Active",
           "injury_status": null
         },
@@ -3352,14 +3352,6 @@
           "name": "Xavier Hutchinson",
           "position": "WR",
           "team": "HOU",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "11562",
-          "name": "Spencer Rattler",
-          "position": "QB",
-          "team": "NO",
           "status": "Active",
           "injury_status": null
         },
@@ -3448,6 +3440,14 @@
           "name": "Kaytron Allen",
           "position": "RB",
           "team": "MIA",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "4972",
+          "name": "Mason Rudolph",
+          "position": "QB",
+          "team": "PIT",
           "status": "Active",
           "injury_status": null
         },
@@ -19409,8 +19409,8 @@
             "name": "Malik Willis",
             "position": "QB",
             "team": "MIA",
-            "status": "Inactive",
-            "injury_status": "IR"
+            "status": "Active",
+            "injury_status": null
           }
         },
         {
@@ -31830,18 +31830,6 @@
       "depth_chart_order": 9
     },
     {
-      "player_id": "12889",
-      "name": "Beaux Collins",
-      "position": "WR",
-      "team": "ATL",
-      "status": "Active",
-      "injury_status": null,
-      "age": 24,
-      "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
       "player_id": "7757",
       "name": "Ben Skowronek",
       "position": "WR",
@@ -35053,6 +35041,18 @@
       "status": "Active",
       "injury_status": null,
       "age": null,
+      "years_exp": 1,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
+      "player_id": "12889",
+      "name": "Beaux Collins",
+      "position": "WR",
+      "team": null,
+      "status": "Active",
+      "injury_status": null,
+      "age": 24,
       "years_exp": 1,
       "depth_chart_position": null,
       "depth_chart_order": null
@@ -45519,7 +45519,7 @@
       "age": 26,
       "years_exp": 5,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "11593",
@@ -45579,7 +45579,7 @@
       "age": 26,
       "years_exp": 2,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "12933",
@@ -47290,8 +47290,8 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "status": "Active",
-      "injury_status": "Out",
+      "status": "Inactive",
+      "injury_status": "IR",
       "age": 27,
       "years_exp": 3,
       "depth_chart_position": "TE",
