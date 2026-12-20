@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-19T21:56:03.771763Z",
+  "generated_at_utc": "2026-12-20T00:37:03.923042Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -224,9 +224,6 @@
     "previous_league_id": null,
     "bracket_id": 1438824514732457984,
     "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438824514736652288,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -253,6 +250,9 @@
       "BN",
       "BN"
     ],
+    "group_id": null,
+    "loser_bracket_id": 1438824514736652288,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "nfl_state": {
@@ -979,7 +979,7 @@
           "position": "QB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9511",
@@ -1201,7 +1201,7 @@
           "position": "QB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8172",
@@ -1382,7 +1382,7 @@
           "position": "WR",
           "team": "PHI",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11563",
@@ -1693,7 +1693,7 @@
           "position": "WR",
           "team": "PHI",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7526",
@@ -2385,7 +2385,7 @@
           "name": "Devontez Walker",
           "position": "WR",
           "team": "BAL",
-          "status": "Active",
+          "status": "Inactive",
           "injury_status": "IR"
         },
         {
@@ -2527,7 +2527,7 @@
           "name": "Devontez Walker",
           "position": "WR",
           "team": "BAL",
-          "status": "Active",
+          "status": "Inactive",
           "injury_status": "IR"
         },
         {
@@ -2902,7 +2902,7 @@
           "position": "RB",
           "team": "PHI",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "4993",
@@ -3084,7 +3084,7 @@
           "position": "RB",
           "team": "PHI",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "4984",
@@ -7099,7 +7099,7 @@
             "position": "WR",
             "team": "BUF",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Out"
           },
           "roster_id": 2,
           "team": "tony pollard he’s the man"
@@ -7824,7 +7824,7 @@
             "player_id": "11439",
             "name": "Jaleel McLaughlin",
             "position": "RB",
-            "team": null,
+            "team": "LAC",
             "status": "Active",
             "injury_status": null
           },
@@ -7922,7 +7922,7 @@
             "position": "WR",
             "team": "PHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 3,
           "team": "Nix so big u waddle "
@@ -7936,7 +7936,7 @@
             "position": "WR",
             "team": "PHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -8238,7 +8238,7 @@
             "position": "RB",
             "team": "PHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Out"
           },
           "roster_id": 6,
           "team": "KELKINS KARTEL"
@@ -8264,7 +8264,7 @@
             "position": "RB",
             "team": "PHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Out"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -9411,7 +9411,7 @@
             "name": "Devontez Walker",
             "position": "WR",
             "team": "BAL",
-            "status": "Active",
+            "status": "Inactive",
             "injury_status": "IR"
           },
           "roster_id": 5,
@@ -12093,7 +12093,7 @@
             "player_id": "11439",
             "name": "Jaleel McLaughlin",
             "position": "RB",
-            "team": null,
+            "team": "LAC",
             "status": "Active",
             "injury_status": null
           },
@@ -12411,7 +12411,7 @@
             "position": "QB",
             "team": "CHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Out"
           },
           "roster_id": 8,
           "team": "ealvarezz"
@@ -13489,7 +13489,7 @@
             "position": "QB",
             "team": "CHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Out"
           },
           "roster_id": 8,
           "team": "ealvarezz"
@@ -14083,7 +14083,7 @@
             "position": "RB",
             "team": "PHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Out"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -14157,7 +14157,7 @@
             "position": "RB",
             "team": "PHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Out"
           },
           "roster_id": 9,
           "team": "Bower of London"
@@ -14337,7 +14337,7 @@
             "position": "QB",
             "team": "CHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Out"
           },
           "roster_id": 8,
           "team": "ealvarezz"
@@ -14974,7 +14974,7 @@
             "position": "WR",
             "team": "PHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -15024,7 +15024,7 @@
             "position": "WR",
             "team": "PHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 7,
           "team": "Josh Cameron lover"
@@ -18374,7 +18374,7 @@
             "position": "RB",
             "team": "PHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Out"
           }
         },
         {
@@ -18472,7 +18472,7 @@
             "position": "WR",
             "team": "PHI",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -19410,7 +19410,7 @@
             "position": "QB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -20530,7 +20530,7 @@
             "position": "WR",
             "team": "BUF",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Out"
           }
         },
         {
@@ -21647,7 +21647,7 @@
       "position": "QB",
       "team": "CHI",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "age": 38,
       "years_exp": 14,
       "depth_chart_position": "QB",
@@ -25590,6 +25590,18 @@
       "depth_chart_order": 2
     },
     {
+      "player_id": "11439",
+      "name": "Jaleel McLaughlin",
+      "position": "RB",
+      "team": "LAC",
+      "status": "Active",
+      "injury_status": null,
+      "age": 26,
+      "years_exp": 3,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "3868",
       "name": "Jalen Richard",
       "position": "RB",
@@ -26147,7 +26159,7 @@
       "position": "RB",
       "team": "CHI",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "age": 27,
       "years_exp": 6,
       "depth_chart_position": "RB",
@@ -28424,18 +28436,6 @@
     {
       "player_id": "7771",
       "name": "Jake Funk",
-      "position": "RB",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 26,
-      "years_exp": 3,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "11439",
-      "name": "Jaleel McLaughlin",
       "position": "RB",
       "team": null,
       "status": "Active",
@@ -32028,7 +32028,7 @@
       "team": "TEN",
       "status": "Active",
       "injury_status": null,
-      "age": 31,
+      "age": 32,
       "years_exp": 8,
       "depth_chart_position": "LWR",
       "depth_chart_order": 4
@@ -33947,7 +33947,7 @@
       "position": "WR",
       "team": "BUF",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "SWR",
@@ -46079,7 +46079,7 @@
       "position": "TE",
       "team": "CHI",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "TE",
