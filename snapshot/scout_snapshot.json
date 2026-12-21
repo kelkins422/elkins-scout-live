@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-20T23:35:51.511258Z",
+  "generated_at_utc": "2026-12-21T02:42:07.003663Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -71,15 +71,11 @@
       "leg": 15,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 19
+      "daily_waivers_last_ran": 20
     },
     "avatar": null,
-    "league_id": "1353413006104485888",
     "company_id": null,
-    "shard": 620,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
+    "league_id": "1353413006104485888",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -210,18 +206,22 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "last_message_id": "1440518837211512832",
-    "last_author_avatar": "e7c7ad51367a2c3817e0fabb1564f219",
-    "last_author_display_name": "sleezycreesey69",
-    "last_author_id": "825521088418144256",
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
+    "last_message_id": "1440526052500701184",
+    "shard": 620,
+    "draft_id": "1353413007752839168",
+    "last_author_avatar": "d2f751e010284a50a6e4ae16e465303b",
+    "last_author_display_name": "coleellingworth2",
+    "last_author_id": "1376255902989963264",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797808963640,
+    "last_message_time": 1797810683897,
     "last_pinned_message_id": "1438405199872933888",
-    "draft_id": "1353413007752839168",
-    "last_read_id": null,
     "previous_league_id": null,
+    "last_read_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -2320,7 +2320,7 @@
           "position": "WR",
           "team": "DET",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "2216",
@@ -2688,7 +2688,7 @@
           "position": "WR",
           "team": "DET",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7553",
@@ -4749,7 +4749,7 @@
           "position": "TE",
           "team": "MIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8155",
@@ -5109,7 +5109,7 @@
           "position": "TE",
           "team": "MIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6806",
@@ -17800,7 +17800,7 @@
             "position": "WR",
             "team": "DET",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -20138,7 +20138,7 @@
             "position": "TE",
             "team": "MIN",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": null
           }
         },
         {
@@ -22079,7 +22079,7 @@
       "position": "QB",
       "team": "MIN",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": "QB",
@@ -32259,7 +32259,7 @@
       "age": 27,
       "years_exp": 4,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "7090",
@@ -32403,7 +32403,7 @@
       "age": 26,
       "years_exp": 4,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "6847",
@@ -32999,11 +32999,11 @@
       "position": "WR",
       "team": "MIN",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "age": 26,
       "years_exp": 2,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 8
     },
     {
       "player_id": "13173",
