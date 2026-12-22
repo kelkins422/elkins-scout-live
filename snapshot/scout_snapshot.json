@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-22T01:53:17.421042Z",
+  "generated_at_utc": "2026-12-22T08:36:29.846934Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -39,7 +39,7 @@
       "playoff_type": 1,
       "taxi_slots": 3,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 14,
+      "last_scored_leg": 15,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -68,14 +68,18 @@
       "trade_review_days": 2,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 15,
+      "leg": 16,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 20
+      "daily_waivers_last_ran": 21
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1353413006104485888",
+    "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 620,
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -206,22 +210,23 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 620,
-    "sport": "nfl",
-    "last_message_id": "1440832627991932928",
-    "last_author_avatar": null,
-    "last_author_display_name": "sys",
-    "last_author_id": "166666666666666666",
-    "last_author_is_bot": true,
+    "last_message_id": "1440957775705296896",
+    "draft_id": "1353413007752839168",
+    "last_author_avatar": "d55d1f7075eda01948318de4af616075",
+    "last_author_display_name": "Nolan0921",
+    "last_author_id": "1218752951078637568",
+    "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797883777190,
+    "last_message_time": 1797913614731,
     "last_pinned_message_id": "1438405199872933888",
     "last_read_id": null,
-    "draft_id": "1353413007752839168",
     "previous_league_id": null,
+    "bracket_id": 1438824514732457984,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438824514736652288,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -248,18 +253,13 @@
       "BN",
       "BN"
     ],
-    "group_id": null,
-    "bracket_id": 1438824514732457984,
-    "bracket_overrides_id": null,
-    "loser_bracket_id": 1438824514736652288,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "nfl_state": {
-    "week": 15,
-    "season_type": "regular",
+    "week": 16,
+    "leg": 16,
     "season": "2026",
-    "leg": 15,
+    "season_type": "regular",
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
@@ -759,7 +759,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 7
       },
       "metadata": {
@@ -878,14 +878,6 @@
       ],
       "bench": [
         {
-          "player_id": "11588",
-          "name": "Jawhar Jordan",
-          "position": "RB",
-          "team": "HOU",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11624",
           "name": "Xavier Worthy",
           "position": "WR",
@@ -930,6 +922,14 @@
           "name": "Max Klare",
           "position": "TE",
           "team": "LAR",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "13297",
+          "name": "Reggie Virgil",
+          "position": "WR",
+          "team": "ARI",
           "status": "Active",
           "injury_status": null
         },
@@ -1036,14 +1036,6 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "11588",
-          "name": "Jawhar Jordan",
-          "position": "RB",
-          "team": "HOU",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11624",
           "name": "Xavier Worthy",
           "position": "WR",
@@ -1128,6 +1120,14 @@
           "name": "Max Klare",
           "position": "TE",
           "team": "LAR",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "13297",
+          "name": "Reggie Virgil",
+          "position": "WR",
+          "team": "ARI",
           "status": "Active",
           "injury_status": null
         },
@@ -1262,7 +1262,7 @@
         "ppts_decimal": 31,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 128,
+        "waiver_budget_used": 140,
         "waiver_position": 10,
         "wins": 5
       },
@@ -1763,7 +1763,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 11
       },
       "metadata": {
@@ -1893,6 +1893,14 @@
           "injury_status": "Out"
         },
         {
+          "player_id": "12511",
+          "name": "Will Howard",
+          "position": "QB",
+          "team": "PIT",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12512",
           "name": "Quinshon Judkins",
           "position": "RB",
@@ -1947,14 +1955,6 @@
           "team": "BUF",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "8188",
-          "name": "Tyquan Thornton",
-          "position": "WR",
-          "team": "KC",
-          "status": "Inactive",
-          "injury_status": "IR"
         },
         {
           "player_id": "9502",
@@ -2049,6 +2049,14 @@
           "team": "MIA",
           "status": "Active",
           "injury_status": "Out"
+        },
+        {
+          "player_id": "12511",
+          "name": "Will Howard",
+          "position": "QB",
+          "team": "PIT",
+          "status": "Active",
+          "injury_status": null
         },
         {
           "player_id": "12512",
@@ -2195,14 +2203,6 @@
           "injury_status": null
         },
         {
-          "player_id": "8188",
-          "name": "Tyquan Thornton",
-          "position": "WR",
-          "team": "KC",
-          "status": "Inactive",
-          "injury_status": "IR"
-        },
-        {
           "player_id": "8228",
           "name": "Jaylen Warren",
           "position": "RB",
@@ -2245,8 +2245,8 @@
         "ppts_decimal": 44,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 13,
-        "waiver_position": 1,
+        "waiver_budget_used": 113,
+        "waiver_position": 9,
         "wins": 8
       },
       "metadata": {
@@ -2742,7 +2742,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 6
       },
       "metadata": {
@@ -3226,7 +3226,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 40,
-        "waiver_position": 3,
+        "waiver_position": 2,
         "wins": 10
       },
       "metadata": {
@@ -3717,7 +3717,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 148,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 5
       },
       "metadata": {
@@ -4201,7 +4201,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 134,
-        "waiver_position": 2,
+        "waiver_position": 1,
         "wins": 9
       },
       "metadata": {
@@ -4668,7 +4668,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 26,
-        "waiver_position": 5,
+        "waiver_position": 4,
         "wins": 6
       },
       "metadata": {
@@ -5171,7 +5171,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 4,
+        "waiver_position": 3,
         "wins": 3
       },
       "metadata": {
@@ -7066,6 +7066,47 @@
   ],
   "recent_transactions": [
     {
+      "transaction_id": "1440857987643097088",
+      "type": "waiver",
+      "status": "complete",
+      "week": 15,
+      "created_utc": "2026-12-21T21:50:23.402000Z",
+      "teams": [
+        "Mayek It Clap"
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "12511",
+            "name": "Will Howard",
+            "position": "QB",
+            "team": "PIT",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 4,
+          "team": "Mayek It Clap"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "8188",
+            "name": "Tyquan Thornton",
+            "position": "WR",
+            "team": "KC",
+            "status": "Inactive",
+            "injury_status": "IR"
+          },
+          "roster_id": 4,
+          "team": "Mayek It Clap"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 100
+    },
+    {
       "transaction_id": "1440832627845115904",
       "type": "free_agent",
       "status": "complete",
@@ -7092,6 +7133,75 @@
       "draft_picks": [],
       "waiver_budget": [],
       "waiver_bid": null
+    },
+    {
+      "transaction_id": "1440636823532478464",
+      "type": "waiver",
+      "status": "complete",
+      "week": 15,
+      "created_utc": "2026-12-21T07:11:33.769000Z",
+      "teams": [
+        "tony pollard he’s the man"
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "13297",
+            "name": "Reggie Virgil",
+            "position": "WR",
+            "team": "ARI",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 2,
+          "team": "tony pollard he’s the man"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11588",
+            "name": "Jawhar Jordan",
+            "position": "RB",
+            "team": "HOU",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 2,
+          "team": "tony pollard he’s the man"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 12
+    },
+    {
+      "transaction_id": "1440613620357541888",
+      "type": "waiver",
+      "status": "failed",
+      "week": 15,
+      "created_utc": "2026-12-21T05:39:21.702000Z",
+      "teams": [
+        "Jeantrification"
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "13297",
+            "name": "Reggie Virgil",
+            "position": "WR",
+            "team": "ARI",
+            "status": "Active",
+            "injury_status": null
+          },
+          "roster_id": 1,
+          "team": "Jeantrification"
+        }
+      ],
+      "drops": [],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 0
     },
     {
       "transaction_id": "1439588153760423936",
@@ -21489,8 +21599,8 @@
   "free_agent_summary": {
     "total": 2539,
     "by_position": {
-      "QB": 291,
-      "RB": 558,
+      "QB": 290,
+      "RB": 559,
       "WR": 1144,
       "TE": 546
     },
@@ -22324,18 +22434,6 @@
       "years_exp": 3,
       "depth_chart_position": "QB",
       "depth_chart_order": 3
-    },
-    {
-      "player_id": "12511",
-      "name": "Will Howard",
-      "position": "QB",
-      "team": "PIT",
-      "status": "Active",
-      "injury_status": null,
-      "age": 25,
-      "years_exp": 1,
-      "depth_chart_position": "QB",
-      "depth_chart_order": 2
     },
     {
       "player_id": "9999",
@@ -25650,6 +25748,18 @@
       "depth_chart_order": null
     },
     {
+      "player_id": "11588",
+      "name": "Jawhar Jordan",
+      "position": "RB",
+      "team": "HOU",
+      "status": "Active",
+      "injury_status": null,
+      "age": 27,
+      "years_exp": 2,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "13419",
       "name": "Jaydn Ott",
       "position": "RB",
@@ -26087,7 +26197,7 @@
       "position": "RB",
       "team": "NE",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "age": 29,
       "years_exp": 6,
       "depth_chart_position": "RB",
@@ -33858,18 +33968,6 @@
       "depth_chart_order": null
     },
     {
-      "player_id": "13297",
-      "name": "Reggie Virgil",
-      "position": "WR",
-      "team": "ARI",
-      "status": "Active",
-      "injury_status": null,
-      "age": 22,
-      "years_exp": 0,
-      "depth_chart_position": "RWR",
-      "depth_chart_order": 2
-    },
-    {
       "player_id": "12475",
       "name": "Ricky White III",
       "position": "WR",
@@ -34180,6 +34278,18 @@
       "years_exp": 3,
       "depth_chart_position": null,
       "depth_chart_order": null
+    },
+    {
+      "player_id": "8188",
+      "name": "Tyquan Thornton",
+      "position": "WR",
+      "team": "KC",
+      "status": "Inactive",
+      "injury_status": "IR",
+      "age": 26,
+      "years_exp": 4,
+      "depth_chart_position": "LWR",
+      "depth_chart_order": 6
     },
     {
       "player_id": "11377",
