@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-23T08:29:52.502226Z",
+  "generated_at_utc": "2026-12-23T15:57:55.115682Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -33027,7 +33027,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "8119",
@@ -34431,7 +34431,7 @@
       "age": 30,
       "years_exp": 6,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "8223",
