@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-26T18:40:48.771219Z",
+  "generated_at_utc": "2026-12-26T22:27:46.406410Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -79,6 +79,8 @@
     "sport": "nfl",
     "season_type": "regular",
     "season": "2026",
+    "last_message_id": "1442355263540559872",
+    "shard": 620,
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -209,8 +211,6 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "last_message_id": "1442355263540559872",
-    "shard": 620,
     "draft_id": "1353413007752839168",
     "last_author_avatar": "0386d3a727fa280267a0c477696b9f29",
     "last_author_display_name": "brettstalvey2528",
@@ -804,12 +804,12 @@
           "injury_status": null
         },
         {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
+          "player_id": "8154",
+          "name": "Brian Robinson Jr.",
           "position": "RB",
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "8132",
@@ -868,15 +868,23 @@
           "injury_status": null
         },
         {
+          "player_id": "8161",
+          "name": "Malik Willis",
+          "position": "QB",
+          "team": "MIA",
+          "status": "Active",
+          "injury_status": null
+        }
+      ],
+      "bench": [
+        {
           "player_id": "11566",
           "name": "Jayden Daniels",
           "position": "QB",
           "team": "WAS",
           "status": "Active",
           "injury_status": null
-        }
-      ],
-      "bench": [
+        },
         {
           "player_id": "11624",
           "name": "Xavier Worthy",
@@ -958,28 +966,20 @@
           "injury_status": "Out"
         },
         {
-          "player_id": "8154",
-          "name": "Brian Robinson Jr.",
-          "position": "RB",
-          "team": "ATL",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "8161",
-          "name": "Malik Willis",
-          "position": "QB",
-          "team": "MIA",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "8172",
           "name": "Greg Dulcich",
           "position": "TE",
           "team": "MIA",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "9509",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL",
+          "status": "Active",
+          "injury_status": "Out"
         },
         {
           "player_id": "9511",
@@ -2355,12 +2355,12 @@
           "injury_status": null
         },
         {
-          "player_id": "9224",
-          "name": "Chase Brown",
+          "player_id": "4147",
+          "name": "Samaje Perine",
           "position": "RB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11292",
@@ -2429,14 +2429,6 @@
           "injury_status": "Out"
         },
         {
-          "player_id": "4147",
-          "name": "Samaje Perine",
-          "position": "RB",
-          "team": "CIN",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "421",
           "name": "Matthew Stafford",
           "position": "QB",
@@ -2483,6 +2475,14 @@
           "team": "WAS",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "9224",
+          "name": "Chase Brown",
+          "position": "RB",
+          "team": "CIN",
+          "status": "Active",
+          "injury_status": "Out"
         }
       ],
       "taxi": [
@@ -2728,7 +2728,7 @@
           "position": "RB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         }
       ],
       "settings": {
@@ -4376,7 +4376,7 @@
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "6865",
@@ -4590,7 +4590,7 @@
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "6865",
@@ -13666,7 +13666,7 @@
             "position": "WR",
             "team": "NYG",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           },
           "roster_id": 3,
           "team": "Nix so big u waddle "
@@ -18354,7 +18354,7 @@
             "position": "RB",
             "team": "CIN",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           }
         },
         {
@@ -20020,7 +20020,7 @@
             "position": "WR",
             "team": "WAS",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           }
         },
         {
@@ -21588,7 +21588,7 @@
             "position": "WR",
             "team": "NYG",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           }
         },
         {
@@ -22395,7 +22395,7 @@
       "age": 26,
       "years_exp": 4,
       "depth_chart_position": "QB",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "10983",
@@ -22415,7 +22415,7 @@
       "position": "QB",
       "team": "IND",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "age": 28,
       "years_exp": 5,
       "depth_chart_position": "QB",
@@ -25982,8 +25982,8 @@
       "injury_status": null,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RB",
+      "depth_chart_order": 5
     },
     {
       "player_id": "11649",
@@ -26115,7 +26115,7 @@
       "age": 28,
       "years_exp": 4,
       "depth_chart_position": "RB",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "11581",
@@ -26278,8 +26278,8 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "status": "Active",
-      "injury_status": "Out",
+      "status": "Inactive",
+      "injury_status": "IR",
       "age": 29,
       "years_exp": 6,
       "depth_chart_position": "RB",
@@ -26519,11 +26519,11 @@
       "position": "RB",
       "team": "DAL",
       "status": "Inactive",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "age": 26,
       "years_exp": 4,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "11655",
@@ -32243,7 +32243,7 @@
       "position": "WR",
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "age": 22,
       "years_exp": 0,
       "depth_chart_position": "RWR",
@@ -32399,7 +32399,7 @@
       "position": "WR",
       "team": "CIN",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "LWR",
@@ -32475,7 +32475,7 @@
       "age": 27,
       "years_exp": 4,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "6149",
@@ -32495,7 +32495,7 @@
       "position": "WR",
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "age": 29,
       "years_exp": 6,
       "depth_chart_position": "SWR",
@@ -32510,8 +32510,8 @@
       "injury_status": null,
       "age": 31,
       "years_exp": 9,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "SWR",
+      "depth_chart_order": 5
     },
     {
       "player_id": "6154",
@@ -32655,7 +32655,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "12946",
@@ -33807,7 +33807,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": null,
-      "depth_chart_order": 10
+      "depth_chart_order": 7
     },
     {
       "player_id": "6819",
@@ -34370,8 +34370,8 @@
       "injury_status": null,
       "age": 25,
       "years_exp": 0,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RWR",
+      "depth_chart_order": 8
     },
     {
       "player_id": "13034",
@@ -45899,7 +45899,7 @@
       "position": "TE",
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "age": 34,
       "years_exp": 11,
       "depth_chart_position": "TE",
@@ -45987,7 +45987,7 @@
       "age": 25,
       "years_exp": 3,
       "depth_chart_position": "TE",
-      "depth_chart_order": 2
+      "depth_chart_order": 1
     },
     {
       "player_id": "1592",
@@ -46443,7 +46443,7 @@
       "age": 27,
       "years_exp": 4,
       "depth_chart_position": "TE",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "8170",
@@ -46491,7 +46491,7 @@
       "age": 22,
       "years_exp": 0,
       "depth_chart_position": "TE",
-      "depth_chart_order": 6
+      "depth_chart_order": 5
     },
     {
       "player_id": "8219",
@@ -47235,7 +47235,7 @@
       "age": 32,
       "years_exp": 9,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "6964",
