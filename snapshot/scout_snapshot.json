@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-27T01:50:20.120660Z",
+  "generated_at_utc": "2026-12-27T08:27:24.723284Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -71,15 +71,11 @@
       "leg": 16,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 25
+      "daily_waivers_last_ran": 26
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1353413006104485888",
-    "shard": 620,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -210,16 +206,20 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "last_message_id": "1442729909754531840",
-    "last_author_avatar": "4f4090e5e9c3941414db40a871e3e909",
-    "last_author_display_name": "TylerScheib123",
-    "last_author_id": "1136084549559496704",
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 620,
+    "sport": "nfl",
+    "last_message_id": "1442767125939765248",
+    "draft_id": "1353413007752839168",
+    "last_author_avatar": "0386d3a727fa280267a0c477696b9f29",
+    "last_author_display_name": "brettstalvey2528",
+    "last_author_id": "474981049038794752",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798336124412,
+    "last_message_time": 1798344997443,
     "last_pinned_message_id": "1438405199872933888",
-    "draft_id": "1353413007752839168",
     "last_read_id": null,
     "previous_league_id": null,
     "bracket_id": 1438824514732457984,
@@ -3774,12 +3774,12 @@
           "injury_status": null
         },
         {
-          "player_id": "7600",
-          "name": "Pat Freiermuth",
+          "player_id": "10236",
+          "name": "Dalton Kincaid",
           "position": "TE",
-          "team": "PIT",
+          "team": "BUF",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8148",
@@ -3798,12 +3798,12 @@
           "injury_status": null
         },
         {
-          "player_id": "10236",
-          "name": "Dalton Kincaid",
+          "player_id": "7600",
+          "name": "Pat Freiermuth",
           "position": "TE",
-          "team": "BUF",
+          "team": "PIT",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "9228",
@@ -26518,7 +26518,7 @@
       "name": "Tyler Goodson",
       "position": "RB",
       "team": "DAL",
-      "status": "Inactive",
+      "status": "Active",
       "injury_status": "Questionable",
       "age": 26,
       "years_exp": 4,
@@ -32242,7 +32242,7 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
-      "status": "Active",
+      "status": "Inactive",
       "injury_status": "IR",
       "age": 22,
       "years_exp": 0,
