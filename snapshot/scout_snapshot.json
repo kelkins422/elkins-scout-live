@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-27T08:27:24.723284Z",
+  "generated_at_utc": "2026-12-27T15:35:20.934372Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -76,6 +76,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1353413006104485888",
+    "shard": 620,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -206,27 +210,18 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 620,
-    "sport": "nfl",
-    "last_message_id": "1442767125939765248",
-    "draft_id": "1353413007752839168",
-    "last_author_avatar": "0386d3a727fa280267a0c477696b9f29",
-    "last_author_display_name": "brettstalvey2528",
-    "last_author_id": "474981049038794752",
+    "last_message_id": "1442931031253458944",
+    "last_author_avatar": "578c6b253dd7b4bab45382e1af102204",
+    "last_author_display_name": "kelkins81",
+    "last_author_id": "1362238574824546304",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798344997443,
+    "last_message_time": 1798384075515,
     "last_pinned_message_id": "1438405199872933888",
+    "draft_id": "1353413007752839168",
     "last_read_id": null,
     "previous_league_id": null,
-    "bracket_id": 1438824514732457984,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438824514736652288,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -253,6 +248,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438824514732457984,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438824514736652288,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "nfl_state": {
@@ -3322,12 +3322,12 @@
           "injury_status": null
         },
         {
-          "player_id": "11646",
-          "name": "Jalen Coker",
+          "player_id": "13281",
+          "name": "Jordyn Tyson",
           "position": "WR",
-          "team": "CAR",
+          "team": "NO",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13670",
@@ -3354,6 +3354,14 @@
           "team": "HOU",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "11646",
+          "name": "Jalen Coker",
+          "position": "WR",
+          "team": "CAR",
+          "status": "Active",
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11783",
@@ -3394,14 +3402,6 @@
           "team": "NO",
           "status": "Active",
           "injury_status": "Out"
-        },
-        {
-          "player_id": "13281",
-          "name": "Jordyn Tyson",
-          "position": "WR",
-          "team": "NO",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "13294",
@@ -25311,7 +25311,7 @@
       "age": 28,
       "years_exp": 3,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "12171",
@@ -26523,7 +26523,7 @@
       "age": 26,
       "years_exp": 4,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4
+      "depth_chart_order": 2
     },
     {
       "player_id": "11655",
@@ -32235,7 +32235,7 @@
       "age": 32,
       "years_exp": 8,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "13726",
@@ -32355,7 +32355,7 @@
       "age": 30,
       "years_exp": 9,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "3269",
@@ -34407,7 +34407,7 @@
       "age": 29,
       "years_exp": 4,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "13343",
@@ -45903,7 +45903,7 @@
       "age": 34,
       "years_exp": 11,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "6826",
@@ -47379,7 +47379,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "13249",
