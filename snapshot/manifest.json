@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "league_id": "1353413006104485888",
+  "season": "2026",
+  "checked_at_utc": "2026-12-29T17:39:11.624984Z",
+  "snapshot_generated_at_utc": "2026-12-29T17:39:07.805732Z",
+  "status": "ok",
+  "source": "Sleeper public read-only API",
+  "counts": {
+    "rosters": 10,
+    "transactions": 274,
+    "free_agents": 2540,
+    "matchup_weeks": 17
+  },
+  "files": {
+    "league.json": {
+      "bytes": 4888,
+      "sha256": "cae78715cef8a715b3c2afcd9d21fc94c01935fbb5e7f596b78bd2fccb3cdbcb"
+    },
+    "rosters.json": {
+      "bytes": 70793,
+      "sha256": "7ab6f078eb9598ed7491e7d6ecba79247893f5c7e362502b741d3daeec338eb2"
+    },
+    "draft_picks.json": {
+      "bytes": 84167,
+      "sha256": "71d36e6355e1eb7555cf3191b54715c7321da0053b22242a94ea892813e3a194"
+    },
+    "transactions.json": {
+      "bytes": 149572,
+      "sha256": "0efcf81d4e619f5f11632b27041290a4eadcf75a1bb88e13420b34348292039d"
+    },
+    "matchups.json": {
+      "bytes": 178648,
+      "sha256": "dbb09bc671a7b35e896d0f6c0f78df5e4644f097e89b2467c03d3a21ca32fd15"
+    },
+    "free_agents.json": {
+      "bytes": 476813,
+      "sha256": "11aa3486ed7cadac6018f178054acad3bb71115c4abcc0c4ec20d29388e45d3f"
+    },
+    "scout_snapshot.json": {
+      "bytes": 1243038,
+      "sha256": "42735ee4537542c46076c9cec160f10837e87e3a9ec3061062b5cb4e37e68351"
+    }
+  }
+}
