@@ -3,18 +3,25 @@ name: Refresh Scout Snapshot
 on:
   workflow_dispatch:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "7,22,37,52 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - scout_sync.py
+      - test_scout_sync.py
+      - .github/workflows/refresh.yml
 
 permissions:
   contents: write
 
 concurrency:
   group: scout-refresh
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Check out repo
         uses: actions/checkout@v4
@@ -24,17 +31,20 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Validate Scout
+        run: python -m unittest -v
+
       - name: Refresh Sleeper snapshot
         run: python scout_sync.py
 
       - name: Commit snapshot if changed
         run: |
-          if [ -z "$(git status --porcelain -- snapshot/scout_snapshot.json)" ]; then
+          if [ -z "$(git status --porcelain -- snapshot/)" ]; then
             echo "No snapshot changes to commit."
             exit 0
           fi
           git config user.name "Elkins Scout Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add snapshot/scout_snapshot.json
+          git add -A snapshot/
           git commit -m "Refresh Scout snapshot"
           git push

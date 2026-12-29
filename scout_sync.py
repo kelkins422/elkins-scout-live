@@ -1,5 +1,7 @@
 import copy
 import json
+import hashlib
+import os
 import time
 import urllib.error
 import urllib.request
@@ -203,9 +205,9 @@ def build_free_agents(players, rostered_ids):
     return free_agents
 
 
-def get_drafts(players, roster_names):
+def get_drafts(players, roster_names, league_id):
     drafts = []
-    for d in get_json(f"/league/{LEAGUE_ID}/drafts") or []:
+    for d in get_json(f"/league/{league_id}/drafts") or []:
         did = d.get("draft_id")
         picks = get_json(f"/draft/{did}/picks") if did else []
         drafts.append({
@@ -233,8 +235,8 @@ def load_old():
         return None
     try:
         return json.loads(OUT.read_text(encoding="utf-8"))
-    except Exception:
-        return None
+    except (OSError, ValueError) as exc:
+        raise RuntimeError("Existing snapshot is unreadable; refusing to reset history") from exc
 
 
 def stable_view(snapshot):
@@ -245,16 +247,165 @@ def stable_view(snapshot):
     return x
 
 
+def resolve_league(old, nfl_state, sleeper_user):
+    """Follow only a verified continuation of the existing league."""
+    current_id = str((old or {}).get("league", {}).get("league_id") or LEAGUE_ID)
+    current = get_json(f"/league/{current_id}")
+    if not isinstance(current, dict) or str(current.get("league_id")) != current_id:
+        raise RuntimeError("League identity could not be verified")
+    next_season = int(current["season"]) + 1
+    if int(nfl_state.get("league_create_season") or nfl_state.get("season") or 0) >= next_season:
+        candidates = get_json(f"/user/{sleeper_user['user_id']}/leagues/nfl/{next_season}")
+        if not isinstance(candidates, list):
+            raise RuntimeError("Invalid continuation lookup")
+        matches = [x for x in candidates if str(x.get("previous_league_id")) == current_id
+                   and str(x.get("season")) == str(next_season)]
+        if len(matches) > 1:
+            raise RuntimeError("Ambiguous league continuation; refusing to switch")
+        if matches:
+            successor = matches[0]
+            if successor.get("status") in {"pre_draft", "drafting", "in_season", "post_season"}:
+                new_league = get_json(f"/league/{successor['league_id']}")
+                if str(new_league.get("previous_league_id")) != current_id or str(new_league.get("season")) != str(next_season):
+                    raise RuntimeError("Continuation identity changed during lookup")
+                return new_league
+    return current
+
+
+def checked_list(path):
+    data = get_json(path)
+    if not isinstance(data, list):
+        raise RuntimeError(f"Invalid list response: {path}")
+    return data
+
+
+def collect_matchups(league, nfl_state, players, roster_names):
+    league_id = str(league["league_id"])
+    settings = league.get("settings") or {}
+    # Preserve the completed season even when the NFL state rolls into the next year.
+    last_scored = int(settings.get("last_scored_leg") or 0)
+    active_week = int(settings.get("leg") or 0)
+    if str(league["season"]) == str(nfl_state.get("season")) and league.get("status") in {"in_season", "post_season"}:
+        active_week = max(active_week, int(nfl_state.get("week") or 0))
+    through = min(18, max(last_scored, active_week, 0)) if league.get("status") in {"in_season", "post_season"} else 0
+    weeks = {}
+    for week in range(1, through + 1):
+        rows = checked_list(f"/league/{league_id}/matchups/{week}")
+        weeks[str(week)] = [{
+            "roster_id": r["roster_id"],
+            "team": team_label(r["roster_id"], roster_names),
+            "matchup_id": r.get("matchup_id"),
+            "points": r.get("points"),
+            "custom_points": r.get("custom_points"),
+            "starters": [{
+                "player_id": str(pid),
+                "name": player_view(pid, players)["name"] if pid not in (None, "0", 0) else None,
+                "points": (r.get("starters_points") or [])[i] if i < len(r.get("starters_points") or []) else None,
+            } for i, pid in enumerate(r.get("starters") or [])],
+            "players_points": r.get("players_points") or {},
+        } for r in rows]
+    brackets = {}
+    for key in ("winners_bracket", "losers_bracket"):
+        value = get_json(f"/league/{league_id}/{key}")
+        if value is None and through < int(settings.get("playoff_week_start") or 15):
+            value = []
+        if not isinstance(value, list):
+            raise RuntimeError(f"Invalid bracket response: {key}")
+        brackets[key] = value
+    return {"last_scored_week": last_scored, "fetched_through_week": through,
+            "weeks": weeks, **brackets}
+
+
+def write_json(path, data, pretty=False):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    payload = (json.dumps(data, ensure_ascii=False, indent=2 if pretty else None,
+                          separators=None if pretty else (",", ":")) + "\n").encode("utf-8")
+    if not path.exists() or path.read_bytes() != payload:
+        tmp = path.with_suffix(path.suffix + ".tmp")
+        tmp.write_bytes(payload)
+        os.replace(tmp, path)
+    return {"bytes": len(payload), "sha256": hashlib.sha256(payload).hexdigest()}
+
+
+def publish_sections(snapshot, matchup_data, checked_at):
+    root = OUT.parent
+    league = snapshot["league"]
+    identity = {"schema_version": 3, "league_id": str(league["league_id"]), "season": str(league["season"])}
+    sections = {
+        "league.json": {"league": league, "nfl_state": snapshot["nfl_state"], "user": snapshot["user"]},
+        "rosters.json": {"rosters": snapshot["rosters"]},
+        "draft_picks.json": {"future_picks": snapshot["future_picks"], "traded_picks": snapshot["traded_picks"], "drafts": snapshot["drafts"]},
+        "transactions.json": {"transactions": snapshot["recent_transactions"]},
+        "matchups.json": matchup_data,
+        "free_agents.json": {"summary": snapshot["free_agent_summary"], "free_agents": snapshot["free_agents"]},
+    }
+    # Keep every individual read under the Contents API threshold; use indexed chunks when needed.
+    files = {}
+    for name, data in sections.items():
+        doc = {**identity, **data}
+        size = len(json.dumps(doc, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+        if size > 850_000:
+            key = {"transactions.json": "transactions", "free_agents.json": "free_agents",
+                   "matchups.json": "weeks"}.get(name)
+            if key is None:
+                raise RuntimeError(f"Unexpected oversized section: {name}")
+            values = data[key]
+            iterable = list(values.items()) if isinstance(values, dict) else values
+            chunks = []
+            batch = []
+            batch_size = 0
+            for value in iterable:
+                item_size = len(json.dumps(value, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+                if item_size > 790_000:
+                    raise RuntimeError(f"Single item oversized in {name}")
+                if batch and batch_size + item_size > 790_000:
+                    chunks.append(batch)
+                    batch, batch_size = [], 0
+                batch.append(value)
+                batch_size += item_size + 1
+            if batch:
+                chunks.append(batch)
+            paths = []
+            for i, batch in enumerate(chunks, 1):
+                part = f"{Path(name).stem}.part-{i:03d}.json"
+                files[part] = write_json(root / part, {**identity, key: dict(batch) if isinstance(values, dict) else batch})
+                paths.append(part)
+            doc = {**identity, **{k: v for k, v in data.items() if k != key}, "chunked_key": key, "parts": paths}
+        files[name] = write_json(root / name, doc)
+    for path in root.glob("*.part-*.json"):
+        if path.name not in files:
+            path.unlink()
+    files[OUT.name] = {"bytes": OUT.stat().st_size, "sha256": hashlib.sha256(OUT.read_bytes()).hexdigest()}
+    manifest = {**identity, "checked_at_utc": checked_at,
+                "snapshot_generated_at_utc": snapshot["generated_at_utc"],
+                "status": "ok", "source": snapshot["source"],
+                "counts": {"rosters": len(snapshot["rosters"]), "transactions": len(snapshot["recent_transactions"]),
+                           "free_agents": len(snapshot["free_agents"]), "matchup_weeks": len(matchup_data["weeks"])},
+                "files": files}
+    write_json(root / "manifest.json", manifest, pretty=True)
+
+
 def main():
     old = load_old()
-
-    league = get_json(f"/league/{LEAGUE_ID}")
-    users = get_json(f"/league/{LEAGUE_ID}/users")
-    raw_rosters = get_json(f"/league/{LEAGUE_ID}/rosters")
-    traded_picks = get_json(f"/league/{LEAGUE_ID}/traded_picks") or []
     nfl_state = get_json("/state/nfl")
-    players = get_json("/players/nfl")
     sleeper_user = get_json(f"/user/{SLEEPER_USERNAME}")
+    league = resolve_league(old, nfl_state, sleeper_user)
+    league_id = str(league["league_id"])
+    rollover = old is not None and str(old["league"]["league_id"]) != league_id
+    users = checked_list(f"/league/{league_id}/users")
+    raw_rosters = checked_list(f"/league/{league_id}/rosters")
+    traded_picks = checked_list(f"/league/{league_id}/traded_picks")
+    players = get_json("/players/nfl")
+    if len(raw_rosters) != int(league.get("total_rosters") or league["settings"]["num_teams"]):
+        raise RuntimeError("Roster count does not match league configuration")
+    if not any(str(r.get("owner_id")) == str(sleeper_user["user_id"]) or
+               str(sleeper_user["user_id"]) in [str(x) for x in (r.get("co_owners") or [])] for r in raw_rosters):
+        raise RuntimeError("Scout user not present in selected league")
+    if not isinstance(players, dict) or not players:
+        raise RuntimeError("Invalid NFL player database")
+    prior = old if rollover else None
+    if rollover:
+        old = None
 
     rosters, roster_names = build_rosters(raw_rosters, users, players)
     rostered_ids = {
@@ -270,13 +421,13 @@ def main():
         if tx.get("transaction_id")
     }
 
-    current_week = int(nfl_state.get("week") or 1)
+    current_week = max(int(league.get("settings", {}).get("leg") or 1),
+                       int(league.get("settings", {}).get("last_scored_leg") or 0))
+    if str(league["season"]) == str(nfl_state.get("season")) and league.get("status") in {"in_season", "post_season"}:
+        current_week = max(current_week, int(nfl_state.get("week") or 1))
     max_round = min(18, max(1, current_week) + 1)
     for week in range(1, max_round + 1):
-        try:
-            raw_txs = get_json(f"/league/{LEAGUE_ID}/transactions/{week}") or []
-        except RuntimeError:
-            raw_txs = []
+        raw_txs = checked_list(f"/league/{league_id}/transactions/{week}")
         for tx in raw_txs:
             if tx.get("transaction_id"):
                 tx_by_id[tx["transaction_id"]] = transaction_view(tx, players, roster_names)
@@ -314,7 +465,7 @@ def main():
         "future_picks": build_future_picks(league, raw_rosters, traded_picks, roster_names),
         "traded_picks": traded_pick_views,
         "recent_transactions": recent_transactions,
-        "drafts": get_drafts(players, roster_names),
+        "drafts": get_drafts(players, roster_names, league_id),
         "free_agent_summary": {
             "total": len(free_agents),
             "by_position": {
@@ -326,12 +477,21 @@ def main():
         "free_agents": free_agents,
     }
 
+    matchup_data = collect_matchups(league, nfl_state, players, roster_names)
     OUT.parent.mkdir(parents=True, exist_ok=True)
+    if prior is not None:
+        archive = OUT.parent / "archive" / str(prior["league"]["league_id"])
+        archive.mkdir(parents=True, exist_ok=True)
+        for path in OUT.parent.glob("*.json"):
+            target = archive / path.name
+            if not target.exists():
+                target.write_bytes(path.read_bytes())
     if old is not None and stable_view(old) == stable_view(snapshot):
-        print("No substantive league changes; snapshot unchanged.")
-        return
-
-    OUT.write_text(json.dumps(snapshot, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        snapshot = old
+        print("No substantive legacy snapshot changes.")
+    else:
+        write_json(OUT, snapshot, pretty=True)
+    publish_sections(snapshot, matchup_data, utc_now())
     print(
         f"Wrote {OUT}: {len(rosters)} rosters, "
         f"{len(rostered_ids)} rostered players, "
@@ -342,3 +502,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
