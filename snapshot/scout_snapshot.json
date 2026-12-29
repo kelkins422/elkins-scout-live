@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-29T17:39:07.805732Z",
+  "generated_at_utc": "2026-12-29T22:53:09.572964Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -209,15 +209,15 @@
     "season": "2026",
     "season_type": "regular",
     "sport": "nfl",
-    "last_message_id": "1443689203303993344",
     "shard": 620,
-    "last_author_avatar": "4f4090e5e9c3941414db40a871e3e909",
-    "last_author_display_name": "TylerScheib123",
-    "last_author_id": "1136084549559496704",
+    "last_message_id": "1443764571989876736",
+    "last_author_avatar": "0386d3a727fa280267a0c477696b9f29",
+    "last_author_display_name": "brettstalvey2528",
+    "last_author_id": "474981049038794752",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798564837817,
+    "last_message_time": 1798582807113,
     "last_pinned_message_id": "1438405199872933888",
     "last_read_id": null,
     "draft_id": "1353413007752839168",
@@ -873,7 +873,7 @@
           "position": "QB",
           "team": "MIA",
           "status": "Inactive",
-          "injury_status": "Out"
+          "injury_status": "IR"
         }
       ],
       "bench": [
@@ -891,7 +891,7 @@
           "position": "WR",
           "team": "KC",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12482",
@@ -1041,7 +1041,7 @@
           "position": "WR",
           "team": "KC",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11625",
@@ -1201,7 +1201,7 @@
           "position": "QB",
           "team": "MIA",
           "status": "Inactive",
-          "injury_status": "Out"
+          "injury_status": "IR"
         },
         {
           "player_id": "8172",
@@ -3821,7 +3821,7 @@
           "position": "QB",
           "team": "NYG",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "11584",
@@ -3995,7 +3995,7 @@
           "position": "QB",
           "team": "NYG",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "11584",
@@ -15832,7 +15832,7 @@
             "player_id": "13400",
             "name": "Justin Joly",
             "position": "TE",
-            "team": null,
+            "team": "TEN",
             "status": "Active",
             "injury_status": null
           },
@@ -16259,7 +16259,7 @@
             "player_id": "13400",
             "name": "Justin Joly",
             "position": "TE",
-            "team": null,
+            "team": "TEN",
             "status": "Active",
             "injury_status": null
           },
@@ -16424,7 +16424,7 @@
             "player_id": "13400",
             "name": "Justin Joly",
             "position": "TE",
-            "team": null,
+            "team": "TEN",
             "status": "Active",
             "injury_status": null
           },
@@ -16658,7 +16658,7 @@
             "player_id": "13400",
             "name": "Justin Joly",
             "position": "TE",
-            "team": null,
+            "team": "TEN",
             "status": "Active",
             "injury_status": null
           },
@@ -19544,7 +19544,7 @@
             "position": "WR",
             "team": "KC",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -19614,7 +19614,7 @@
             "position": "QB",
             "team": "MIA",
             "status": "Inactive",
-            "injury_status": "Out"
+            "injury_status": "IR"
           }
         },
         {
@@ -20832,7 +20832,7 @@
             "position": "QB",
             "team": "NYG",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           }
         },
         {
@@ -21702,6 +21702,18 @@
       "depth_chart_order": 4
     },
     {
+      "player_id": "11065",
+      "name": "Adrian Martinez",
+      "position": "QB",
+      "team": "PHI",
+      "status": "Active",
+      "injury_status": null,
+      "age": 26,
+      "years_exp": 3,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "10866",
       "name": "Aidan O'Connell",
       "position": "QB",
@@ -21735,7 +21747,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "QB",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "11931",
@@ -22586,18 +22598,6 @@
       "injury_status": null,
       "age": 42,
       "years_exp": 21,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "11065",
-      "name": "Adrian Martinez",
-      "position": "QB",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 26,
-      "years_exp": 3,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
@@ -32034,6 +32034,18 @@
       "depth_chart_order": 6
     },
     {
+      "player_id": "12889",
+      "name": "Beaux Collins",
+      "position": "WR",
+      "team": "PHI",
+      "status": "Active",
+      "injury_status": null,
+      "age": 24,
+      "years_exp": 1,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "7757",
       "name": "Ben Skowronek",
       "position": "WR",
@@ -32703,7 +32715,7 @@
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "KR",
-      "depth_chart_order": 9
+      "depth_chart_order": 7
     },
     {
       "player_id": "11474",
@@ -33183,7 +33195,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": null,
-      "depth_chart_order": 12
+      "depth_chart_order": 9
     },
     {
       "player_id": "13392",
@@ -33519,7 +33531,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": null,
-      "depth_chart_order": 9
+      "depth_chart_order": 6
     },
     {
       "player_id": "8200",
@@ -33663,7 +33675,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": "PR",
-      "depth_chart_order": 11
+      "depth_chart_order": 8
     },
     {
       "player_id": "4177",
@@ -34275,7 +34287,7 @@
       "age": 30,
       "years_exp": 7,
       "depth_chart_position": null,
-      "depth_chart_order": 6
+      "depth_chart_order": 5
     },
     {
       "player_id": "12497",
@@ -35245,18 +35257,6 @@
       "status": "Active",
       "injury_status": null,
       "age": null,
-      "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "12889",
-      "name": "Beaux Collins",
-      "position": "WR",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 24,
       "years_exp": 1,
       "depth_chart_position": null,
       "depth_chart_order": null
@@ -46006,8 +46006,8 @@
       "name": "David Martin-Robinson",
       "position": "TE",
       "team": "TEN",
-      "status": "Active",
-      "injury_status": null,
+      "status": "Inactive",
+      "injury_status": "IR",
       "age": 27,
       "years_exp": 2,
       "depth_chart_position": "TE",
@@ -46334,6 +46334,18 @@
       "injury_status": null,
       "age": 24,
       "years_exp": 3,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
+      "player_id": "12975",
+      "name": "JJ Galbreath",
+      "position": "TE",
+      "team": "PIT",
+      "status": "Active",
+      "injury_status": null,
+      "age": 25,
+      "years_exp": 1,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
@@ -46696,6 +46708,18 @@
       "years_exp": 3,
       "depth_chart_position": "TE",
       "depth_chart_order": 6
+    },
+    {
+      "player_id": "13400",
+      "name": "Justin Joly",
+      "position": "TE",
+      "team": "TEN",
+      "status": "Active",
+      "injury_status": null,
+      "age": 22,
+      "years_exp": 0,
+      "depth_chart_position": null,
+      "depth_chart_order": null
     },
     {
       "player_id": "8088",
@@ -49542,18 +49566,6 @@
       "depth_chart_order": null
     },
     {
-      "player_id": "12975",
-      "name": "JJ Galbreath",
-      "position": "TE",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 25,
-      "years_exp": 1,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
       "player_id": "8884",
       "name": "JJ Howland",
       "position": "TE",
@@ -50234,18 +50246,6 @@
       "injury_status": null,
       "age": 25,
       "years_exp": 3,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
-      "player_id": "13400",
-      "name": "Justin Joly",
-      "position": "TE",
-      "team": null,
-      "status": "Active",
-      "injury_status": null,
-      "age": 22,
-      "years_exp": 0,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
