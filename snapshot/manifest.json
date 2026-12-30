@@ -2,8 +2,8 @@
   "schema_version": 3,
   "league_id": "1353413006104485888",
   "season": "2026",
-  "checked_at_utc": "2026-12-30T11:13:39.917185Z",
-  "snapshot_generated_at_utc": "2026-12-30T11:13:36.357775Z",
+  "checked_at_utc": "2026-12-30T18:34:21.442035Z",
+  "snapshot_generated_at_utc": "2026-12-30T18:34:20.019422Z",
   "status": "ok",
   "source": "Sleeper public read-only API",
   "counts": {
@@ -15,31 +15,31 @@
   "files": {
     "league.json": {
       "bytes": 4889,
-      "sha256": "2dcaf3e913c67a414a60fa2e089f55a2a829ba6eddce0d540eef84be1fde78c8"
+      "sha256": "064302afcfda4ec3699038832a2d3269950b48be4c91e5c577d1c762351fa88f"
     },
     "rosters.json": {
-      "bytes": 71067,
-      "sha256": "62209e8ba2d57fb07dbf6a76b1e5d8158a03d1fb123706562b53b7f55844aaf0"
+      "bytes": 71047,
+      "sha256": "db0da2967890f538fade4f86a91027b495fc1b17046f7ef52dc19697c7db0940"
     },
     "draft_picks.json": {
-      "bytes": 84265,
-      "sha256": "f39a27705dfcfaac3bac6ec8d017b9e01e325d3b05eff18f663bc485632f7971"
+      "bytes": 84255,
+      "sha256": "2e4a958e8e8d6465658322cbda47856f3bc9af879d0010a38c1a47c6762500da"
     },
     "transactions.json": {
       "bytes": 149824,
       "sha256": "e52d63cd3c088c3d4d5e8184a86a5c9036ff304f8e01b9e8d0eb8c2a0f1cc284"
     },
     "matchups.json": {
-      "bytes": 178595,
-      "sha256": "9272b9f6ab0456f945bdcadfd29fdaa7d0396d040d7f0a1638955c931f2d3d55"
+      "bytes": 178590,
+      "sha256": "c2c06de554e741fc696e09c360eb0a2b6bf7baa57a300bacb4a4bdd0d4c8c831"
     },
     "free_agents.json": {
-      "bytes": 476861,
-      "sha256": "5baa2b98881e5f247ed91b91b3fd0f52dfedbce0c8a683be429867bc2a044dad"
+      "bytes": 476860,
+      "sha256": "e8d82022f80127cb788c1d43f69b49352e10295fba8ac5cd976c301a56c02379"
     },
     "scout_snapshot.json": {
-      "bytes": 1243711,
-      "sha256": "91601120459184559f8f4d31a5b672ba4122307cc099b80b5d1bd8d1a84df246"
+      "bytes": 1243680,
+      "sha256": "48ba913269c3cb55f6fa705b202947a6602d7344d9fa96c6eb9bf49931c2c947"
     }
   }
 }
