@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-29T22:53:09.572964Z",
+  "generated_at_utc": "2026-12-30T03:28:23.500023Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -71,11 +71,15 @@
       "leg": 17,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 28
+      "daily_waivers_last_ran": 29
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1353413006104485888",
+    "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 620,
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -206,11 +210,8 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
-    "shard": 620,
     "last_message_id": "1443764571989876736",
+    "draft_id": "1353413007752839168",
     "last_author_avatar": "0386d3a727fa280267a0c477696b9f29",
     "last_author_display_name": "brettstalvey2528",
     "last_author_id": "474981049038794752",
@@ -220,7 +221,6 @@
     "last_message_time": 1798582807113,
     "last_pinned_message_id": "1438405199872933888",
     "last_read_id": null,
-    "draft_id": "1353413007752839168",
     "previous_league_id": null,
     "roster_positions": [
       "QB",
@@ -300,10 +300,10 @@
           "injury_status": null
         },
         {
-          "player_id": "9754",
-          "name": "Quentin Johnston",
+          "player_id": "9487",
+          "name": "Parker Washington",
           "position": "WR",
-          "team": "LAC",
+          "team": "JAX",
           "status": "Active",
           "injury_status": null
         },
@@ -332,10 +332,10 @@
           "injury_status": null
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
+          "player_id": "11628",
+          "name": "Marvin Harrison Jr.",
           "position": "WR",
-          "team": "JAX",
+          "team": "HOU",
           "status": "Active",
           "injury_status": null
         },
@@ -357,14 +357,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "11628",
-          "name": "Marvin Harrison Jr.",
-          "position": "WR",
-          "team": "HOU",
-          "status": "Active",
-          "injury_status": null
-        },
         {
           "player_id": "12472",
           "name": "Raheim Sanders",
@@ -466,6 +458,14 @@
           "name": "DeMario Douglas",
           "position": "WR",
           "team": "NE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "9754",
+          "name": "Quentin Johnston",
+          "position": "WR",
+          "team": "LAC",
           "status": "Active",
           "injury_status": null
         }
@@ -833,7 +833,7 @@
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12517",
@@ -1145,7 +1145,7 @@
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7002",
@@ -4407,8 +4407,8 @@
           "name": "Michael Mayer",
           "position": "TE",
           "team": "LV",
-          "status": "Active",
-          "injury_status": "Out"
+          "status": "Inactive",
+          "injury_status": "IR"
         }
       ],
       "taxi": [
@@ -4637,8 +4637,8 @@
           "name": "Michael Mayer",
           "position": "TE",
           "team": "LV",
-          "status": "Active",
-          "injury_status": "Out"
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "9753",
@@ -7508,7 +7508,7 @@
             "position": "RB",
             "team": "JAX",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -8721,7 +8721,7 @@
             "position": "RB",
             "team": "JAX",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -8759,7 +8759,7 @@
             "position": "RB",
             "team": "JAX",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 7,
           "team": "Josh Cameron lover"
@@ -16051,8 +16051,8 @@
             "name": "Michael Mayer",
             "position": "TE",
             "team": "LV",
-            "status": "Active",
-            "injury_status": "Out"
+            "status": "Inactive",
+            "injury_status": "IR"
           },
           "roster_id": 2,
           "team": "tony pollard he’s the man"
@@ -16079,8 +16079,8 @@
             "name": "Michael Mayer",
             "position": "TE",
             "team": "LV",
-            "status": "Active",
-            "injury_status": "Out"
+            "status": "Inactive",
+            "injury_status": "IR"
           },
           "roster_id": 9,
           "team": "Bower of London"
@@ -16120,8 +16120,8 @@
             "name": "Michael Mayer",
             "position": "TE",
             "team": "LV",
-            "status": "Active",
-            "injury_status": "Out"
+            "status": "Inactive",
+            "injury_status": "IR"
           },
           "roster_id": 9,
           "team": "Bower of London"
@@ -16148,8 +16148,8 @@
             "name": "Michael Mayer",
             "position": "TE",
             "team": "LV",
-            "status": "Active",
-            "injury_status": "Out"
+            "status": "Inactive",
+            "injury_status": "IR"
           },
           "roster_id": 6,
           "team": "KELKINS KARTEL"
@@ -16177,8 +16177,8 @@
             "name": "Michael Mayer",
             "position": "TE",
             "team": "LV",
-            "status": "Active",
-            "injury_status": "Out"
+            "status": "Inactive",
+            "injury_status": "IR"
           },
           "roster_id": 10,
           "team": "Justtindavis"
@@ -20664,7 +20664,7 @@
             "position": "WR",
             "team": "WAS",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -20762,7 +20762,7 @@
             "position": "RB",
             "team": "JAX",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -21335,8 +21335,8 @@
             "name": "Michael Mayer",
             "position": "TE",
             "team": "LV",
-            "status": "Active",
-            "injury_status": "Out"
+            "status": "Inactive",
+            "injury_status": "IR"
           }
         },
         {
@@ -21735,7 +21735,7 @@
       "age": 39,
       "years_exp": 15,
       "depth_chart_position": "QB",
-      "depth_chart_order": 3
+      "depth_chart_order": 1
     },
     {
       "player_id": "13557",
@@ -21747,7 +21747,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "QB",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "11931",
@@ -21852,7 +21852,7 @@
       "team": "MIN",
       "status": "Active",
       "injury_status": "Out",
-      "age": 33,
+      "age": 34,
       "years_exp": 10,
       "depth_chart_position": "QB",
       "depth_chart_order": 2
@@ -21927,7 +21927,7 @@
       "age": 33,
       "years_exp": 9,
       "depth_chart_position": "QB",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "12773",
@@ -22143,7 +22143,7 @@
       "age": 32,
       "years_exp": 11,
       "depth_chart_position": "QB",
-      "depth_chart_order": 2
+      "depth_chart_order": 1
     },
     {
       "player_id": "6136",
@@ -25379,7 +25379,7 @@
       "position": "RB",
       "team": "JAX",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "age": 27,
       "years_exp": 3,
       "depth_chart_position": "RB",
@@ -25431,7 +25431,7 @@
       "age": 30,
       "years_exp": 7,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "12471",
@@ -25863,7 +25863,7 @@
       "age": 23,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "4219",
@@ -26352,7 +26352,7 @@
       "team": "CHI",
       "status": "Active",
       "injury_status": "Out",
-      "age": 27,
+      "age": 28,
       "years_exp": 6,
       "depth_chart_position": "RB",
       "depth_chart_order": 2
@@ -26451,7 +26451,7 @@
       "age": 24,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 7
+      "depth_chart_order": 6
     },
     {
       "player_id": "7593",
@@ -32715,7 +32715,7 @@
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "KR",
-      "depth_chart_order": 7
+      "depth_chart_order": 9
     },
     {
       "player_id": "11474",
@@ -32895,7 +32895,7 @@
       "age": 22,
       "years_exp": 1,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "6920",
@@ -33195,7 +33195,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": null,
-      "depth_chart_order": 9
+      "depth_chart_order": 11
     },
     {
       "player_id": "13392",
@@ -33531,7 +33531,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": null,
-      "depth_chart_order": 6
+      "depth_chart_order": 9
     },
     {
       "player_id": "8200",
@@ -33615,7 +33615,7 @@
       "age": 31,
       "years_exp": 10,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 2
+      "depth_chart_order": 1
     },
     {
       "player_id": "13541",
@@ -33675,7 +33675,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": "PR",
-      "depth_chart_order": 8
+      "depth_chart_order": 10
     },
     {
       "player_id": "4177",
@@ -33687,7 +33687,7 @@
       "age": 33,
       "years_exp": 9,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "11617",
@@ -34287,7 +34287,7 @@
       "age": 30,
       "years_exp": 7,
       "depth_chart_position": null,
-      "depth_chart_order": 5
+      "depth_chart_order": 6
     },
     {
       "player_id": "12497",
@@ -34347,7 +34347,7 @@
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "9490",
@@ -45867,7 +45867,7 @@
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "8127",
@@ -45903,7 +45903,7 @@
       "age": 34,
       "years_exp": 11,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "6826",
@@ -45927,7 +45927,7 @@
       "age": 26,
       "years_exp": 4,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 4
     },
     {
       "player_id": "11942",
@@ -46011,7 +46011,7 @@
       "age": 27,
       "years_exp": 2,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "10214",
@@ -46263,7 +46263,7 @@
       "age": 28,
       "years_exp": 4,
       "depth_chart_position": "TE",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "6850",
@@ -46323,7 +46323,7 @@
       "age": 30,
       "years_exp": 8,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "5957",
@@ -46599,7 +46599,7 @@
       "age": 32,
       "years_exp": 9,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "4144",
@@ -47391,7 +47391,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "13249",
@@ -47475,7 +47475,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "12079",
