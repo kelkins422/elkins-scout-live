@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-31T14:22:10.958404Z",
+  "generated_at_utc": "2026-12-31T20:59:13.801939Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -324,10 +324,10 @@
           "injury_status": null
         },
         {
-          "player_id": "13276",
-          "name": "Omar Cooper Jr.",
+          "player_id": "13285",
+          "name": "Malachi Fields",
           "position": "WR",
-          "team": "NYJ",
+          "team": "NYG",
           "status": "Active",
           "injury_status": null
         },
@@ -366,10 +366,10 @@
           "injury_status": null
         },
         {
-          "player_id": "13285",
-          "name": "Malachi Fields",
+          "player_id": "13276",
+          "name": "Omar Cooper Jr.",
           "position": "WR",
-          "team": "NYG",
+          "team": "NYJ",
           "status": "Active",
           "injury_status": null
         },
@@ -891,7 +891,7 @@
           "position": "WR",
           "team": "KC",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12482",
@@ -963,7 +963,7 @@
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "8172",
@@ -1041,7 +1041,7 @@
           "position": "WR",
           "team": "KC",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "11625",
@@ -1185,7 +1185,7 @@
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "8154",
@@ -2410,7 +2410,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "2216",
@@ -2576,7 +2576,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13353",
@@ -3377,7 +3377,7 @@
           "position": "RB",
           "team": "HOU",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12498",
@@ -3543,7 +3543,7 @@
           "position": "RB",
           "team": "HOU",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12498",
@@ -4376,7 +4376,7 @@
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "6865",
@@ -4590,7 +4590,7 @@
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "6865",
@@ -8774,7 +8774,7 @@
             "position": "RB",
             "team": "HOU",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 7,
           "team": "Josh Cameron lover"
@@ -8788,7 +8788,7 @@
             "position": "RB",
             "team": "HOU",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 1,
           "team": "Jeantrification"
@@ -8993,7 +8993,7 @@
             "position": "WR",
             "team": "WAS",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           },
           "roster_id": 2,
           "team": "tony pollard he’s the man"
@@ -19445,7 +19445,7 @@
             "position": "WR",
             "team": "CLE",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -19585,7 +19585,7 @@
             "position": "WR",
             "team": "KC",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           }
         },
         {
@@ -19991,7 +19991,7 @@
             "position": "RB",
             "team": "HOU",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -20061,7 +20061,7 @@
             "position": "WR",
             "team": "WAS",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Out"
           }
         },
         {
@@ -21720,11 +21720,11 @@
     }
   ],
   "free_agent_summary": {
-    "total": 2540,
+    "total": 2541,
     "by_position": {
       "QB": 290,
       "RB": 559,
-      "WR": 1143,
+      "WR": 1144,
       "TE": 548
     },
     "note": "Unrostered QB/RB/WR/TE players from Sleeper's current NFL player database."
@@ -21895,8 +21895,8 @@
       "injury_status": null,
       "age": 34,
       "years_exp": 10,
-      "depth_chart_position": "QB",
-      "depth_chart_order": 2
+      "depth_chart_position": null,
+      "depth_chart_order": null
     },
     {
       "player_id": "11851",
@@ -22352,7 +22352,7 @@
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": "QB",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "3976",
@@ -32135,18 +32135,6 @@
       "depth_chart_order": 6
     },
     {
-      "player_id": "8756",
-      "name": "Brandon Johnson",
-      "position": "WR",
-      "team": "PIT",
-      "status": "Active",
-      "injury_status": null,
-      "age": 28,
-      "years_exp": 4,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
       "player_id": "7865",
       "name": "Brandon Smith",
       "position": "WR",
@@ -32471,6 +32459,18 @@
       "depth_chart_order": null
     },
     {
+      "player_id": "13898",
+      "name": "Corey Rucker",
+      "position": "WR",
+      "team": "PHI",
+      "status": "Active",
+      "injury_status": null,
+      "age": 24,
+      "years_exp": 0,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "6453",
       "name": "D.J. Montgomery",
       "position": "WR",
@@ -32756,7 +32756,7 @@
       "age": 27,
       "years_exp": 5,
       "depth_chart_position": "KR",
-      "depth_chart_order": 9
+      "depth_chart_order": 8
     },
     {
       "player_id": "11474",
@@ -32810,13 +32810,13 @@
       "player_id": "13313",
       "name": "Emmanuel Henderson Jr.",
       "position": "WR",
-      "team": "SEA",
+      "team": "PHI",
       "status": "Active",
       "injury_status": null,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "RWR",
+      "depth_chart_order": 11
     },
     {
       "player_id": "13316",
@@ -33056,7 +33056,7 @@
       "age": 23,
       "years_exp": 0,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "8119",
@@ -33352,7 +33352,7 @@
       "position": "WR",
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "age": 25,
       "years_exp": 3,
       "depth_chart_position": "SWR",
@@ -33887,18 +33887,6 @@
       "depth_chart_order": null
     },
     {
-      "player_id": "11068",
-      "name": "Mitch Tinsley",
-      "position": "WR",
-      "team": "CIN",
-      "status": "Active",
-      "injury_status": null,
-      "age": 27,
-      "years_exp": 3,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
       "player_id": "13199",
       "name": "Montorie Foster Jr.",
       "position": "WR",
@@ -34343,18 +34331,6 @@
       "depth_chart_order": 4
     },
     {
-      "player_id": "13356",
-      "name": "Trebor Peña",
-      "position": "WR",
-      "team": "JAX",
-      "status": "Active",
-      "injury_status": null,
-      "age": 24,
-      "years_exp": 0,
-      "depth_chart_position": null,
-      "depth_chart_order": null
-    },
-    {
       "player_id": "5154",
       "name": "Trent Sherfield",
       "position": "WR",
@@ -34460,7 +34436,7 @@
       "age": 30,
       "years_exp": 6,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "8223",
@@ -35419,6 +35395,18 @@
       "injury_status": null,
       "age": null,
       "years_exp": 0,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
+      "player_id": "8756",
+      "name": "Brandon Johnson",
+      "position": "WR",
+      "team": null,
+      "status": "Active",
+      "injury_status": null,
+      "age": 28,
+      "years_exp": 4,
       "depth_chart_position": null,
       "depth_chart_order": null
     },
@@ -42623,6 +42611,18 @@
       "depth_chart_order": null
     },
     {
+      "player_id": "11068",
+      "name": "Mitch Tinsley",
+      "position": "WR",
+      "team": null,
+      "status": "Active",
+      "injury_status": null,
+      "age": 27,
+      "years_exp": 3,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "13227",
       "name": "Mitch Van Vooren",
       "position": "WR",
@@ -44891,6 +44891,18 @@
       "depth_chart_order": null
     },
     {
+      "player_id": "13356",
+      "name": "Trebor Peña",
+      "position": "WR",
+      "team": null,
+      "status": "Active",
+      "injury_status": null,
+      "age": 24,
+      "years_exp": 0,
+      "depth_chart_position": null,
+      "depth_chart_order": null
+    },
+    {
       "player_id": "2752",
       "name": "Trent Steelman",
       "position": "WR",
@@ -46936,7 +46948,7 @@
       "position": "TE",
       "team": "DAL",
       "status": "Inactive",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "age": 28,
       "years_exp": 3,
       "depth_chart_position": "TE",
