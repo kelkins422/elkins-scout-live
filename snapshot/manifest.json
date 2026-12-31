@@ -2,44 +2,44 @@
   "schema_version": 3,
   "league_id": "1353413006104485888",
   "season": "2026",
-  "checked_at_utc": "2026-12-30T23:59:49.284181Z",
-  "snapshot_generated_at_utc": "2026-12-30T23:59:46.305040Z",
+  "checked_at_utc": "2026-12-31T06:04:00.966450Z",
+  "snapshot_generated_at_utc": "2026-12-31T06:03:57.761017Z",
   "status": "ok",
   "source": "Sleeper public read-only API",
   "counts": {
     "rosters": 10,
-    "transactions": 274,
+    "transactions": 275,
     "free_agents": 2540,
     "matchup_weeks": 17
   },
   "files": {
     "league.json": {
-      "bytes": 4889,
-      "sha256": "f472c16e4d53383e6d1e09396bf6de1ffbd6b90fd65b983daa0d5e4f78ecb7a5"
+      "bytes": 4845,
+      "sha256": "a32fd3cb6ee8148e79c747baf21dd13785fdb852a58efa001330a900f988c105"
     },
     "rosters.json": {
-      "bytes": 71149,
-      "sha256": "ba9510e0c54d21050212f7e320dc44cd6f24597aacfb05556f54b1649687ccd3"
+      "bytes": 71167,
+      "sha256": "36c2a4fa40203d565465041804d5375d97b11021eb0889a50851384b74c4f5a7"
     },
     "draft_picks.json": {
-      "bytes": 84256,
-      "sha256": "c83069c5e44a3e09998d10eb4a7013d3d4418b7262fb12f08aea3ccc2727b803"
+      "bytes": 84266,
+      "sha256": "dbcc4714c726b4f1ec9b14e328440d97ef8cb115dd6e4c1d146154a736dd0638"
     },
     "transactions.json": {
-      "bytes": 150010,
-      "sha256": "1b23d9a65f0e2445de5533d48c2a625e2ed4ad543617495fd411e9e51f2d3890"
+      "bytes": 150560,
+      "sha256": "786faa62a81ffead17a08b4f458583bb26159b14242966e57a0b7e08fac10232"
     },
     "matchups.json": {
       "bytes": 178590,
-      "sha256": "b2dbae6104728b8778835f9aad5f43fb50e927601bf01841d63495e484d9e58b"
+      "sha256": "cf06aa368b8cafb74aba16f90d8f4bfaca8954fe43852cde9f7e1398807423c7"
     },
     "free_agents.json": {
-      "bytes": 476895,
-      "sha256": "0275774b69be81207cdedb01d5b8d0f49b4a08bd7fe2fc46928725b98eca647c"
+      "bytes": 476899,
+      "sha256": "919fe6aecc0b35cb10d4ef002380e99c296a2e72a43b392e4e0c0f579a5b8342"
     },
     "scout_snapshot.json": {
-      "bytes": 1244004,
-      "sha256": "f53f4035ca9a840f012266af7617c9d5620efe3b56e2111abde1fabe15781ad9"
+      "bytes": 1244968,
+      "sha256": "c58b004df79450af581b5a182642455b7657513130fbe6a030eab270956dcb03"
     }
   }
 }
