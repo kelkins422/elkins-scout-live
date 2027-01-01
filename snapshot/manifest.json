@@ -2,8 +2,8 @@
   "schema_version": 3,
   "league_id": "1353413006104485888",
   "season": "2026",
-  "checked_at_utc": "2027-01-01T17:47:05.665836Z",
-  "snapshot_generated_at_utc": "2027-01-01T17:47:02.448246Z",
+  "checked_at_utc": "2027-01-01T22:56:13.176510Z",
+  "snapshot_generated_at_utc": "2027-01-01T22:56:09.515609Z",
   "status": "ok",
   "source": "Sleeper public read-only API",
   "counts": {
@@ -18,28 +18,28 @@
       "sha256": "d4d3df7388667b1d5e136c476da13a160c7efb2af7c9ef008a33d082b8af1e37"
     },
     "rosters.json": {
-      "bytes": 71123,
-      "sha256": "07ec15f4cc0994f8b2723a61b61db437b9134bd0cf84076ff9c4112ca4d2962b"
+      "bytes": 70829,
+      "sha256": "e5761e661d5452ab8256eebdb4d6ee8fd08c1504e7fa5dad139fdf9e691d316b"
     },
     "draft_picks.json": {
-      "bytes": 84282,
-      "sha256": "096e58051e0151ec79d791566fb5bc74f86a4367eeab672b2b10da0137a4fe1a"
+      "bytes": 84163,
+      "sha256": "151556c99165f5537e51124dc4164f8b98a7fe5cbee79c5363abb29962448d9a"
     },
     "transactions.json": {
-      "bytes": 150500,
-      "sha256": "2f7ecdbad15c1402e60d3277c60a2b2e6e10e50fddb08cd9f7008b9b5c59daf8"
+      "bytes": 150298,
+      "sha256": "c061c344879c5840715caf39e9a1f8ecd373ec9ea4a92be292764ea26a6cd5f1"
     },
     "matchups.json": {
       "bytes": 178608,
       "sha256": "90c93cbfcbff9167576d0f3d47c5919823f6de06bf15d2d33ea820523ad96980"
     },
     "free_agents.json": {
-      "bytes": 477084,
-      "sha256": "3d84ecc24a9f77215e1645ac9ea81be7d543ad38a667641ffa9f3fcf0315a60b"
+      "bytes": 477026,
+      "sha256": "01a22b02b82f029852ec1c6b8f232f91c6145d44511c878d6f673e8e131cb951"
     },
     "scout_snapshot.json": {
-      "bytes": 1245199,
-      "sha256": "ce2cefb3932817dac17d63f6782e8d697b8e562fcb5e7a2ca5ec143e73d55b46"
+      "bytes": 1244526,
+      "sha256": "e6ae3e989560c3277b835117e47a88b1725e38969778a0d6a30a03d6409a315d"
     }
   }
 }
