@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2027-01-01T22:56:09.515609Z",
+  "generated_at_utc": "2027-01-02T03:21:59.867065Z",
   "source": "Sleeper public read-only API",
   "user": {
     "username": "kelkins81",
@@ -71,7 +71,7 @@
       "leg": 17,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 31
+      "daily_waivers_last_ran": 1
     },
     "avatar": null,
     "company_id": null,
@@ -79,6 +79,7 @@
     "sport": "nfl",
     "season_type": "regular",
     "season": "2026",
+    "last_message_id": "1444584343132450816",
     "shard": 620,
     "scoring_settings": {
       "sack": 1.0,
@@ -210,9 +211,6 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 0.0
     },
-    "last_message_id": "1444584343132450816",
-    "draft_id": "1353413007752839168",
-    "previous_league_id": null,
     "last_author_avatar": "0386d3a727fa280267a0c477696b9f29",
     "last_author_display_name": "brettstalvey2528",
     "last_author_id": "474981049038794752",
@@ -221,7 +219,9 @@
     "last_message_text_map": null,
     "last_message_time": 1798778255784,
     "last_pinned_message_id": "1438405199872933888",
+    "draft_id": "1353413007752839168",
     "last_read_id": null,
+    "previous_league_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -1377,12 +1377,12 @@
           "injury_status": null
         },
         {
-          "player_id": "7525",
-          "name": "DeVonta Smith",
+          "player_id": "11762",
+          "name": "Anthony Gould",
           "position": "WR",
-          "team": "PHI",
+          "team": "IND",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "6797",
@@ -1435,14 +1435,6 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "11762",
-          "name": "Anthony Gould",
-          "position": "WR",
-          "team": "IND",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "12718",
           "name": "Konata Mumpfield",
           "position": "WR",
@@ -1479,6 +1471,14 @@
           "name": "DJ Moore",
           "position": "WR",
           "team": "BUF",
+          "status": "Active",
+          "injury_status": "Out"
+        },
+        {
+          "player_id": "7525",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI",
           "status": "Active",
           "injury_status": "Out"
         },
@@ -3845,7 +3845,7 @@
           "position": "QB",
           "team": "ARI",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12494",
@@ -4019,7 +4019,7 @@
           "position": "QB",
           "team": "ARI",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12494",
@@ -8924,7 +8924,7 @@
             "position": "QB",
             "team": "ARI",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           },
           "roster_id": 7,
           "team": "Josh Cameron lover"
@@ -8952,7 +8952,7 @@
             "position": "QB",
             "team": "ARI",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           },
           "roster_id": 8,
           "team": "ealvarezz"
@@ -9159,7 +9159,7 @@
             "position": "QB",
             "team": "ARI",
             "status": "Active",
-            "injury_status": "Questionable"
+            "injury_status": "Out"
           },
           "roster_id": 7,
           "team": "Josh Cameron lover"
@@ -17038,7 +17038,7 @@
             "position": "QB",
             "team": "SEA",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           },
           "roster_id": 3,
           "team": "Nix so big u waddle "
@@ -20789,7 +20789,7 @@
             "position": "QB",
             "team": "SEA",
             "status": "Active",
-            "injury_status": null
+            "injury_status": "Questionable"
           }
         },
         {
@@ -21895,8 +21895,8 @@
       "injury_status": null,
       "age": 34,
       "years_exp": 10,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "QB",
+      "depth_chart_order": 2
     },
     {
       "player_id": "11851",
@@ -22144,7 +22144,7 @@
       "position": "QB",
       "team": "SEA",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "QB",
@@ -25460,7 +25460,7 @@
       "age": 27,
       "years_exp": 4,
       "depth_chart_position": "RB",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "12491",
@@ -25553,7 +25553,7 @@
       "team": "NYJ",
       "status": "Inactive",
       "injury_status": null,
-      "age": 24,
+      "age": 25,
       "years_exp": 0,
       "depth_chart_position": "RB",
       "depth_chart_order": 6
@@ -25616,7 +25616,7 @@
       "age": 27,
       "years_exp": 2,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "4263",
@@ -25940,7 +25940,7 @@
       "age": 22,
       "years_exp": 1,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "6167",
@@ -26312,7 +26312,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "12656",
@@ -26536,7 +26536,7 @@
       "position": "RB",
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "age": 26,
       "years_exp": 4,
       "depth_chart_position": "RB",
@@ -32059,8 +32059,8 @@
       "injury_status": null,
       "age": 28,
       "years_exp": 5,
-      "depth_chart_position": null,
-      "depth_chart_order": null
+      "depth_chart_position": "LWR",
+      "depth_chart_order": 6
     },
     {
       "player_id": "13533",
@@ -32132,7 +32132,7 @@
       "age": 33,
       "years_exp": 12,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 5
     },
     {
       "player_id": "7865",
@@ -32180,7 +32180,7 @@
       "age": 29,
       "years_exp": 4,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "13420",
@@ -32276,7 +32276,7 @@
       "age": 32,
       "years_exp": 8,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "13726",
@@ -32420,7 +32420,7 @@
       "age": 30,
       "years_exp": 8,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 8
+      "depth_chart_order": 7
     },
     {
       "player_id": "7039",
@@ -32528,7 +32528,7 @@
       "age": 27,
       "years_exp": 4,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "6149",
@@ -32636,7 +32636,7 @@
       "age": 32,
       "years_exp": 10,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 2
     },
     {
       "player_id": "10234",
@@ -32708,7 +32708,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 8
     },
     {
       "player_id": "12946",
@@ -32780,7 +32780,7 @@
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "5744",
@@ -32816,7 +32816,7 @@
       "age": 26,
       "years_exp": 5,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "13313",
@@ -32888,7 +32888,7 @@
       "age": 28,
       "years_exp": 7,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 5
     },
     {
       "player_id": "6699",
@@ -33044,7 +33044,7 @@
       "age": 25,
       "years_exp": 2,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 7
+      "depth_chart_order": 4
     },
     {
       "player_id": "13904",
@@ -33149,7 +33149,7 @@
       "team": "MIA",
       "status": "Active",
       "injury_status": null,
-      "age": 27,
+      "age": 28,
       "years_exp": 6,
       "depth_chart_position": "RWR",
       "depth_chart_order": 5
@@ -33404,7 +33404,7 @@
       "age": 24,
       "years_exp": 1,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 3
     },
     {
       "player_id": "11623",
@@ -33500,7 +33500,7 @@
       "age": 30,
       "years_exp": 4,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "8755",
@@ -33776,7 +33776,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 6
+      "depth_chart_order": 5
     },
     {
       "player_id": "13825",
@@ -33987,7 +33987,7 @@
       "name": "Nikko Remigio",
       "position": "WR",
       "team": "HOU",
-      "status": "Active",
+      "status": "Inactive",
       "injury_status": "IR",
       "age": 27,
       "years_exp": 3,
@@ -34208,7 +34208,7 @@
       "age": 24,
       "years_exp": 0,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 5
+      "depth_chart_order": 4
     },
     {
       "player_id": "8168",
@@ -45920,7 +45920,7 @@
       "age": 25,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "8127",
@@ -46388,7 +46388,7 @@
       "age": 30,
       "years_exp": 8,
       "depth_chart_position": "TE",
-      "depth_chart_order": 2
+      "depth_chart_order": 3
     },
     {
       "player_id": "5957",
@@ -46424,7 +46424,7 @@
       "age": 23,
       "years_exp": 2,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4
+      "depth_chart_order": 3
     },
     {
       "player_id": "1706",
@@ -47036,7 +47036,7 @@
       "age": 23,
       "years_exp": 1,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3
+      "depth_chart_order": 2
     },
     {
       "player_id": "4054",

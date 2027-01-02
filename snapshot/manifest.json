@@ -2,8 +2,8 @@
   "schema_version": 3,
   "league_id": "1353413006104485888",
   "season": "2026",
-  "checked_at_utc": "2027-01-01T22:56:13.176510Z",
-  "snapshot_generated_at_utc": "2027-01-01T22:56:09.515609Z",
+  "checked_at_utc": "2027-01-02T03:22:01.860150Z",
+  "snapshot_generated_at_utc": "2027-01-02T03:21:59.867065Z",
   "status": "ok",
   "source": "Sleeper public read-only API",
   "counts": {
@@ -14,32 +14,32 @@
   },
   "files": {
     "league.json": {
-      "bytes": 4889,
-      "sha256": "d4d3df7388667b1d5e136c476da13a160c7efb2af7c9ef008a33d082b8af1e37"
+      "bytes": 4888,
+      "sha256": "a697c534b4ed0221def8b3709be5b91339eb8f4b3e5623bb4d1d3151ee6b3674"
     },
     "rosters.json": {
-      "bytes": 70829,
-      "sha256": "e5761e661d5452ab8256eebdb4d6ee8fd08c1504e7fa5dad139fdf9e691d316b"
+      "bytes": 70811,
+      "sha256": "1666280a198315204829a1670ee77b00a36fa6abe928ce37e369f38fe0dc85b9"
     },
     "draft_picks.json": {
-      "bytes": 84163,
-      "sha256": "151556c99165f5537e51124dc4164f8b98a7fe5cbee79c5363abb29962448d9a"
+      "bytes": 84173,
+      "sha256": "f10cd263e5c659adae71b7834ccf00e89d4d3259ad948b693c9b7a80622e2301"
     },
     "transactions.json": {
-      "bytes": 150298,
-      "sha256": "c061c344879c5840715caf39e9a1f8ecd373ec9ea4a92be292764ea26a6cd5f1"
+      "bytes": 150281,
+      "sha256": "4dfd82b1991e85e827fe48f3f2b5f60fb1721e91db65a7a869b9554da2716f66"
     },
     "matchups.json": {
-      "bytes": 178608,
-      "sha256": "90c93cbfcbff9167576d0f3d47c5919823f6de06bf15d2d33ea820523ad96980"
+      "bytes": 178609,
+      "sha256": "fd99eee0d29d1db997571b8c95b38d61066cbe86335e36dfac2ab5d011c1ceb7"
     },
     "free_agents.json": {
-      "bytes": 477026,
-      "sha256": "01a22b02b82f029852ec1c6b8f232f91c6145d44511c878d6f673e8e131cb951"
+      "bytes": 477023,
+      "sha256": "06b698b0cf0b2d8878f1ae76936a780b9ce4f3f7caa206a0a86bb2abd3ef3a5f"
     },
     "scout_snapshot.json": {
-      "bytes": 1244526,
-      "sha256": "e6ae3e989560c3277b835117e47a88b1725e38969778a0d6a30a03d6409a315d"
+      "bytes": 1244497,
+      "sha256": "245d8394d61d773a3a6feb3b018fd21a22a26021a7e10a49cc7a4461ce150639"
     }
   }
 }
